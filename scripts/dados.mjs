@@ -16,9 +16,17 @@ const PALAVRAS_COMUNS = new Set([
   'sao', 'santo', 'santa', 'rio', 'monte', 'grande', 'rei', 'dom',
 ])
 
+// "O Rei Leão" e "Rei Leão (o filme)" são a mesma resposta.
+const chaveResposta = (texto) =>
+  normalizar(texto.replace(/\(.*?\)/g, ''))
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim()
+    .replace(/^(o|a|os|as|the) /, '')
+
 const erros = []
 const avisos = []
 const ids = new Map()
+const respostas = new Map()
 const temas = []
 
 const arquivos = readdirSync(join(PASTA, 'temas')).filter((a) => a.endsWith('.json')).sort()
@@ -44,6 +52,11 @@ for (const arquivo of arquivos) {
     if (!CATEGORIAS.includes(carta.categoria)) erros.push(`${onde}: categoria inválida "${carta.categoria}"`)
     else porCategoria[carta.categoria]++
     if (!carta.resposta?.trim()) erros.push(`${onde}: resposta vazia`)
+    else {
+      const chave = chaveResposta(carta.resposta)
+      if (respostas.has(chave)) erros.push(`${onde}: resposta repetida (já em ${respostas.get(chave)})`)
+      else respostas.set(chave, `${caminho} carta ${i + 1}`)
+    }
     if (!Array.isArray(carta.dicas) || carta.dicas.length !== 20) {
       erros.push(`${onde}: precisa de exatamente 20 dicas (tem ${carta.dicas?.length ?? 0})`)
       continue
@@ -56,6 +69,21 @@ for (const arquivo of arquivos) {
       vistas.add(chave)
       if (dica.length > 140) avisos.push(`${onde}: dica ${n + 1} longa (${dica.length} caracteres)`)
     })
+    // Toda dica precisa de fonte.
+    if (!Array.isArray(carta.fontes) || !carta.fontes.length) erros.push(`${onde}: falta "fontes"`)
+    else {
+      const cobertas = new Set()
+      for (const fonte of carta.fontes) {
+        if (!/^https?:\/\/\S+$/.test(fonte?.url ?? '')) erros.push(`${onde}: fonte com endereço inválido "${fonte?.url}"`)
+        if (!Array.isArray(fonte?.dicas) || !fonte.dicas.length) erros.push(`${onde}: fonte sem números de dicas (${fonte?.url})`)
+        for (const n of fonte?.dicas ?? []) {
+          if (!Number.isInteger(n) || n < 1 || n > 20) erros.push(`${onde}: fonte aponta para a dica ${n}, que não existe`)
+          cobertas.add(n)
+        }
+      }
+      const semFonte = carta.dicas.map((_, n) => n + 1).filter((n) => !cobertas.has(n))
+      if (semFonte.length) erros.push(`${onde}: dicas sem fonte: ${semFonte.join(', ')}`)
+    }
     // A dica não pode entregar a resposta escrita.
     // O que vem entre parênteses só explica a resposta (ex.: "Titanic (o filme)").
     const palavras = normalizar((carta.resposta ?? '').replace(/\(.*?\)/g, ''))

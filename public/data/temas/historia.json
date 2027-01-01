@@ -7,560 +7,1513 @@
       "categoria": "pessoa",
       "resposta": "Napoleão Bonaparte",
       "dicas": [
-        "Nasci na Córsega, em 1769.",
-        "Ganhei fama como oficial de artilharia no cerco de Toulon, em 1793.",
-        "Fui derrotado na Batalha de Waterloo, em 1815.",
-        "Minha invasão a Portugal fez a família real portuguesa fugir para o Brasil.",
-        "Dei um golpe de Estado em 1799, conhecido como 18 de Brumário.",
-        "Fui coroado imperador dos franceses em 1804, na Catedral de Notre-Dame.",
-        "Casei com Josefina, uma viúva que já tinha dois filhos.",
-        "Vendi a Louisiana aos Estados Unidos em 1803.",
-        "Fui exilado na ilha de Elba.",
-        "Meu código civil, de 1804, influenciou as leis de vários países.",
-        "Invadi a Rússia em 1812 e perdi a maior parte do meu exército na retirada.",
-        "Venci austríacos e russos na Batalha de Austerlitz, em 1805.",
-        "Costumo ser retratado com a mão enfiada dentro do casaco.",
-        "Fiz uma campanha militar no Egito no fim do século 18.",
-        "Fui primeiro-cônsul da França antes de virar imperador.",
-        "Meu sobrinho também governou a França como imperador.",
-        "Morri na ilha de Santa Helena, no Atlântico Sul, em 1821.",
-        "Há um mito de que eu era muito baixo, mas minha altura era comum para a época.",
-        "Voltei do exílio e governei de novo por cerca de cem dias.",
-        "Meu túmulo fica no Hôtel des Invalides, em Paris."
+        "Morri preso na ilha de Santa Helena, no Atlântico.",
+        "Nasci numa ilha que a república de Gênova tinha cedido à França um ano antes.",
+        "Levei 167 cientistas comigo numa expedição militar, e entre os achados estava a Pedra de Roseta.",
+        "Ganhei fama comandando a artilharia na retomada do porto de Toulon.",
+        "Invadi a Rússia com um exército de centenas de milhares de soldados.",
+        "Quando jovem, escrevi uma novela romântica sobre um soldado e a sua amada.",
+        "Além de imperador, me coroei rei da Itália com a Coroa de Ferro, em Milão.",
+        "Vendi a Louisiana e dobrei o tamanho dos Estados Unidos.",
+        "Fui mandado para a ilha de Elba.",
+        "Fui eleito membro da Academia Francesa de Ciências.",
+        "Depois de me separar da minha primeira mulher, casei com uma princesa austríaca.",
+        "Muita gente acha que eu era baixinho, mas eu tinha altura média para a época.",
+        "Meu filho, ao nascer, recebeu o título de Rei de Roma.",
+        "Minha primeira mulher tinha nascido nas Antilhas.",
+        "Fui primeiro-cônsul antes de ser imperador.",
+        "Tive um segundo e curto governo, conhecido como os Cem Dias.",
+        "Aos 9 anos, fui estudar no continente para melhorar o francês, e nunca perdi o sotaque.",
+        "Na minha coroação, o papa estava lá, mas quem pôs a coroa na minha cabeça fui eu.",
+        "Muitos retratos me mostram com a mão enfiada no colete.",
+        "Tomei o poder num golpe no dia 18 Brumário."
       ],
-      "etiquetas": ["frança", "idade moderna", "militar"]
+      "etiquetas": [
+        "frança",
+        "idade moderna",
+        "militar"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Napoleon",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        }
+      ]
     },
     {
       "id": "historia-tiradentes",
       "categoria": "pessoa",
       "resposta": "Tiradentes",
       "dicas": [
-        "Nasci em Minas Gerais, no século 18.",
+        "Uma lei de 1965 me declarou patrono cívico da nação brasileira.",
+        "Fui criado sob a tutela de um tio e padrinho que era cirurgião.",
+        "Nenhum retrato feito na minha época sobreviveu, e ninguém sabe como era meu rosto.",
+        "Nasci numa fazenda chamada Pombal.",
+        "Sou o patrono da Polícia Militar no Brasil.",
+        "Uma vila chamada São José ganhou meu apelido como um dos primeiros atos da República.",
+        "Meu movimento esperava estourar quando a Coroa cobrasse à força os impostos atrasados, a derrama.",
+        "Fui o quarto de sete filhos.",
+        "Costumo ser pintado com barba longa, parecido com Jesus Cristo.",
+        "A rainha Maria I livrou da morte meus companheiros condenados, mas não a mim.",
+        "Depois de morto, fui esquartejado e partes do meu corpo foram expostas ao longo do Caminho Novo.",
+        "Antes da execução, fiquei preso numa fortaleza numa ilha da baía de Guanabara, a Ilha das Cobras.",
+        "Com o que aprendi sobre minerais, fui trabalhar no serviço público medindo terrenos.",
         "Fui denunciado por Joaquim Silvério dos Reis.",
-        "Fui enforcado no Rio de Janeiro, em 21 de abril de 1792.",
-        "Fui alferes, um posto militar, num regimento de cavalaria de Minas.",
+        "Fui enforcado no Rio de Janeiro.",
+        "O lema do meu movimento, tirado de um verso do poeta romano Virgílio, está hoje na bandeira de um estado.",
         "Meu apelido vem de um ofício que eu também exercia.",
-        "Fui preso no Rio de Janeiro em 1789.",
-        "Participei de um movimento contra a cobrança de impostos da Coroa portuguesa.",
-        "Meu corpo foi esquartejado e partes dele foram expostas no caminho até Minas.",
-        "O dia da minha morte é feriado nacional no Brasil.",
-        "Fiquei preso quase três anos antes da execução.",
-        "Fui o único do meu grupo executado; os outros tiveram a pena de morte trocada.",
-        "A derrama, cobrança forçada de impostos atrasados, foi o estopim do meu movimento.",
-        "Meu nome de batismo era Joaquim José da Silva Xavier.",
-        "Nenhum retrato meu foi feito em vida, então ninguém sabe como era meu rosto.",
-        "Costumo ser retratado com barba e cabelo compridos, parecido com imagens de Jesus.",
-        "Uma cidade mineira perto de São João del-Rei leva o meu apelido.",
-        "Meu movimento sonhava com uma república independente em Minas.",
-        "O lema do meu movimento está hoje na bandeira de Minas Gerais.",
-        "Meu movimento nasceu em Vila Rica, a atual Ouro Preto.",
-        "Uma lei de 1965 me declarou patrono da nação brasileira."
+        "Participei de uma conspiração em Vila Rica que queria uma república independente.",
+        "Fui alferes na unidade dos Dragões, que vigiava o caminho entre as minas e o porto do Rio.",
+        "O dia da minha morte virou feriado nacional."
       ],
-      "etiquetas": ["brasil", "brasil colônia", "inconfidência"]
+      "etiquetas": [
+        "brasil",
+        "brasil colônia",
+        "inconfidência"
+      ],
+      "fontes": [
+        {
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-4897-9-dezembro-1965-368995-publicacaooriginal-1-pl.html",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tiradentes",
+          "dicas": [
+            2,
+            3,
+            4,
+            9,
+            10,
+            11,
+            12,
+            14,
+            15,
+            17,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Tiradentes",
+          "dicas": [
+            5,
+            8,
+            13
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tiradentes_(Minas_Gerais)",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Inconfidência_Mineira",
+          "dicas": [
+            7,
+            18
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bandeira_de_Minas_Gerais",
+          "dicas": [
+            16
+          ]
+        }
+      ]
     },
     {
       "id": "historia-princesa-isabel",
       "categoria": "pessoa",
       "resposta": "Princesa Isabel",
       "dicas": [
-        "Sou filha do imperador Dom Pedro II.",
-        "Minha mãe era Teresa Cristina, nascida no Reino das Duas Sicílias.",
-        "Fui regente do Brasil três vezes, enquanto meu pai viajava ao exterior.",
-        "Recebi do papa Leão XIII a Rosa de Ouro.",
-        "Assinei a lei que acabou com a escravidão no Brasil.",
-        "Casei com um nobre francês, o Conde d'Eu.",
-        "Nasci no Rio de Janeiro, em 1846.",
-        "Meus dois irmãos homens morreram ainda crianças.",
-        "Assinei a Lei do Ventre Livre, em 1871.",
-        "Com a Proclamação da República, minha família foi expulsa do país.",
-        "Minha irmã mais nova se chamava Leopoldina.",
-        "Eu seria a herdeira do trono se a monarquia não tivesse caído.",
-        "Meu marido comandou as tropas brasileiras no fim da Guerra do Paraguai.",
+        "Quando o banimento da minha família foi suspenso, eu já estava doente demais para voltar.",
+        "A morte dos meus irmãos homens, ainda crianças, fez de mim a herdeira do trono.",
+        "Uma grande missa campal, no Campo de São Cristóvão, celebrou meu feito de 1888.",
+        "Quando parti, ex-escravos do Maranhão protestaram, temendo pela minha segurança, e alguns foram mortos.",
+        "Um quilombo no Leblon, que eu protegia, me mandava camélias, o símbolo dos abolicionistas.",
+        "Em 1871, assinei a Lei do Ventre Livre.",
+        "Recebi do Vaticano a Rosa de Ouro.",
+        "Aprendi a ler e escrever com um professor que era republicano confesso.",
+        "Depois que a monarquia caiu, fui para o exílio com a minha família.",
+        "Em 2013, chegou ao arcebispo do Rio um pedido para abrir o processo da minha beatificação.",
+        "Meu marido foi comandante-chefe dos exércitos aliados na fase final da Guerra do Paraguai.",
+        "Meus restos mortais foram trazidos de volta e hoje estão numa catedral em Petrópolis.",
         "A lei mais famosa que assinei tinha só dois artigos.",
-        "Morri na França, em 1921, ainda no exílio.",
-        "Vivi parte da infância no Palácio de São Cristóvão, na Quinta da Boa Vista.",
-        "A lei mais famosa que assinei é de um 13 de maio.",
-        "Tive três filhos que chegaram à idade adulta, todos homens.",
-        "Minha família deixou o Brasil de navio em novembro de 1889.",
-        "Meus restos mortais estão na catedral de Petrópolis."
+        "Sou filha de Dom Pedro II.",
+        "Morri na França, em 1921.",
+        "Três vezes governei o Brasil como regente.",
+        "Além do português, eu falava francês, inglês e alemão.",
+        "Nasci no Rio de Janeiro em 1846.",
+        "Casei com um nobre francês, o Conde d'Eu.",
+        "Ganhei de um abolicionista uma pena de ouro, que eu usaria na assinatura mais famosa da minha vida."
       ],
-      "etiquetas": ["brasil", "brasil império", "abolição"]
+      "etiquetas": [
+        "brasil",
+        "brasil império",
+        "abolição"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Isabel,_Princesa_Imperial_do_Brasil",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            7,
+            8,
+            9,
+            10,
+            12,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Quilombo_do_Leblon",
+          "dicas": [
+            5,
+            20
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Lei_do_Ventre_Livre",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Prince_Gaston,_Count_of_Eu",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Lei_Áurea",
+          "dicas": [
+            13
+          ]
+        }
+      ]
     },
     {
       "id": "historia-getulio-vargas",
       "categoria": "pessoa",
       "resposta": "Getúlio Vargas",
       "dicas": [
-        "Cheguei ao poder pela Revolução de 1930.",
-        "Nasci em São Borja, no Rio Grande do Sul.",
-        "Fui ministro da Fazenda do presidente Washington Luís.",
-        "Criei a CLT, a Consolidação das Leis do Trabalho.",
-        "Perdi a eleição de 1930 para Júlio Prestes.",
-        "Governei o país durante o Estado Novo, uma ditadura.",
-        "Enfrentei a Revolução Constitucionalista de São Paulo, em 1932.",
-        "Tirei a própria vida no Palácio do Catete, em 1954.",
-        "Criei a Companhia Siderúrgica Nacional, em Volta Redonda.",
-        "Fui chamado de \"pai dos pobres\".",
-        "O atentado contra Carlos Lacerda, na Rua Tonelero, abalou meu último governo.",
-        "Criei a Petrobras em 1953.",
-        "Fui deposto pelos militares em 1945.",
-        "Governei o Rio Grande do Sul antes de governar o país.",
-        "Voltei à presidência eleito pelo voto direto em 1950.",
-        "Deixei uma carta-testamento com a frase \"saio da vida para entrar na história\".",
-        "Na primeira vez, fiquei cerca de 15 anos seguidos no poder.",
-        "Criei o salário mínimo no Brasil.",
-        "Meu governo mandou tropas brasileiras lutar na Itália, na Segunda Guerra.",
-        "Costumo ser lembrado com um charuto na boca."
+        "Perdi a eleição de 1930 para Júlio Prestes, mas ele nunca tomou posse.",
+        "Quando jovem, alterei documentos para parecer um ano mais novo.",
+        "Foi no meu governo que o salário mínimo começou a valer.",
+        "Pouco depois de ser deposto, em 1945, fui eleito senador por dois estados ao mesmo tempo.",
+        "Criei a siderúrgica que tem sua grande usina em Volta Redonda.",
+        "Em 1953, no meu governo, foi criada a Petrobras.",
+        "Fui eleito para a Academia Brasileira de Letras.",
+        "Deixei uma carta-testamento antes de morrer, no Palácio do Catete.",
+        "Enfrentei a Revolução Constitucionalista de São Paulo.",
+        "No meu governo, o Brasil mandou para a Itália a força do distintivo da cobra fumante.",
+        "Depois de ser afastado, voltei à presidência eleito pelo voto.",
+        "Governei como ditador no período chamado Estado Novo.",
+        "Nasci em São Borja, na fronteira do Rio Grande do Sul com a Argentina.",
+        "Mandei queimar as bandeiras dos estados.",
+        "Meu pijama e o revólver da minha última madrugada estão num museu.",
+        "Na juventude, deixei uma escola militar em solidariedade a colegas que tinham sido expulsos.",
+        "Assinei o decreto que juntou as leis trabalhistas na CLT.",
+        "O chefe da minha guarda pessoal, Gregório, foi acusado de mandar atirar num jornalista.",
+        "No meu governo nasceu o programa de rádio que depois se chamaria Hora do Brasil.",
+        "Fui ministro da Fazenda do presidente Washington Luís."
       ],
-      "etiquetas": ["brasil", "era vargas", "política"]
+      "etiquetas": [
+        "brasil",
+        "era vargas",
+        "política"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Getúlio_Vargas",
+          "dicas": [
+            1,
+            2,
+            4,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            20
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Salário_mínimo",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Companhia_Siderúrgica_Nacional",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Força_Expedicionária_Brasileira",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Consolidação_das_Leis_do_Trabalho",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/A_Voz_do_Brasil",
+          "dicas": [
+            19
+          ]
+        }
+      ]
     },
     {
       "id": "historia-cleopatra",
       "categoria": "pessoa",
       "resposta": "Cleópatra",
       "dicas": [
+        "Numa cerimônia num ginásio, apareci vestida como a deusa Ísis e me declarei Rainha dos Reis.",
+        "Fui a primeira da minha dinastia de que se tem notícia a aprender a língua do próprio país que governava.",
+        "Minha família descendia de um general macedônio companheiro de Alexandre, o Grande.",
         "Fui rainha do Egito.",
-        "Fui a última rainha da dinastia ptolomaica.",
-        "Meu pai foi o faraó Ptolomeu XII.",
-        "Tive um filho com Júlio César, chamado Cesarião.",
-        "Nasci por volta de 69 a.C.",
-        "Diz a tradição que morri picada por uma cobra.",
-        "Fui derrotada ao lado do meu amante romano na Batalha de Áccio, em 31 a.C.",
-        "Governei a partir de Alexandria.",
-        "Minha família era de origem grega e descendia de um general de Alexandre, o Grande.",
-        "Vivi mais perto no tempo da chegada do homem à Lua do que da construção da Grande Pirâmide.",
-        "Os historiadores me numeram como a sétima com o meu nome na dinastia.",
-        "Tive um romance e três filhos com Marco Antônio.",
-        "Segundo Plutarco, falava muitas línguas e fui a primeira da família a falar egípcio.",
-        "Uma lenda diz que cheguei até Júlio César enrolada num tapete.",
-        "Depois da minha morte, o Egito virou província romana.",
-        "Elizabeth Taylor me interpretou no cinema em 1963.",
-        "Governei ao lado de irmãos com quem era casada, como mandava a tradição da família.",
-        "Meu adversário Otaviano virou depois o imperador Augusto.",
-        "Morei em Roma como hóspede de Júlio César.",
-        "Shakespeare escreveu uma peça sobre mim e meu amante romano."
+        "Shakespeare escreveu uma tragédia sobre o meu romance.",
+        "Quando nasci, a Grande Pirâmide já tinha mais de dois mil anos.",
+        "Fui a primeira rainha estrangeira a aparecer no dinheiro de Roma.",
+        "Diz a crença popular que morri picada por uma serpente.",
+        "Hospedei-me numa casa de campo de Júlio César quando visitei Roma.",
+        "Elizabeth Taylor fez o meu papel num filme de 1963.",
+        "Meu grande amor no fim da vida foi Marco Antônio.",
+        "Comecei a reinar ao lado do meu irmão, e acabamos em guerra civil.",
+        "Numa seca no começo do meu reinado, mandei os celeiros reais distribuírem comida.",
+        "Tive um filho atribuído a Júlio César.",
+        "Dois obeliscos com o meu nome, hoje em Londres e Nova York, são muito mais antigos do que eu.",
+        "Depois da minha morte, o Egito passou para as mãos de Roma.",
+        "Num papiro, há uma anotação em grego, um \"faça-se\", que talvez seja da minha própria letra.",
+        "Nasci em Alexandria, filha de Ptolomeu XII.",
+        "Comandei 60 navios na batalha de Áccio.",
+        "Como primeiro ato no trono, viajei para instalar um novo touro sagrado."
       ],
-      "etiquetas": ["egito", "antiguidade", "roma"]
+      "etiquetas": [
+        "egito",
+        "antiguidade",
+        "roma"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cleopatra",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Antony_and_Cleopatra",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cleopatra_(1963_film)",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cleopatra's_Needle",
+          "dicas": [
+            15
+          ]
+        }
+      ]
     },
     {
       "id": "historia-joana-darc",
       "categoria": "pessoa",
       "resposta": "Joana d'Arc",
       "dicas": [
-        "Lutei na Guerra dos Cem Anos contra os ingleses.",
-        "Nasci na aldeia de Domrémy, numa família de camponeses.",
-        "Dizia ouvir vozes de santos que me mandavam ajudar o rei da França.",
-        "Levei Carlos VII para ser coroado em Reims.",
-        "Fui queimada viva numa fogueira em Ruão, em 1431.",
-        "Fui capturada pelos borgonheses e entregue aos ingleses.",
-        "Ajudei a libertar Orléans do cerco inglês, em 1429.",
-        "O bispo Pierre Cauchon presidiu meu julgamento.",
-        "Sou representada de armadura, com estandarte, montada a cavalo.",
-        "Fui condenada por heresia num julgamento da Igreja.",
-        "Um novo julgamento anulou minha condenação cerca de 25 anos depois.",
-        "Comandei tropas sendo ainda adolescente.",
-        "Fui ferida por uma flecha em Orléans e continuei lutando.",
-        "Nasci por volta de 1412.",
-        "Usava roupas masculinas, e isso pesou no meu julgamento.",
-        "Tinha uns 19 anos quando morri.",
-        "Venci os ingleses na Batalha de Patay, em 1429.",
-        "Fui canonizada pela Igreja Católica em 1920.",
-        "A França tem uma festa nacional em minha homenagem em maio.",
-        "Sou uma das padroeiras da França."
+        "Fui capturada pelos borgonheses perto de Compiègne.",
+        "Eu e a minha família ganhamos título de nobreza como recompensa do rei.",
+        "Uma flecha me acertou entre o pescoço e o ombro, e mesmo assim voltei para a luta.",
+        "Napoleão autorizou que voltasse a festa em minha homenagem, suspensa na Revolução.",
+        "Na infância não aprendi a ler nem a escrever, por isso ditava as minhas cartas.",
+        "Sou uma das padroeiras da França.",
+        "Aos treze anos, vi no jardim um arcanjo cercado de anjos.",
+        "Quando morri, pedi para ver uma cruz, e um soldado inimigo fez uma para mim com um graveto.",
+        "Nasci numa família de camponeses na aldeia de Domrémy.",
+        "Cerca de 25 anos depois da minha morte, um novo julgamento anulou a minha condenação.",
+        "Morri queimada em Ruão.",
+        "Levei o herdeiro do trono até Reims para ser coroado.",
+        "O bispo Pierre Cauchon conduziu o meu julgamento.",
+        "Mandei buscar uma espada que estava enterrada sob o altar de uma igreja.",
+        "Usei armadura e fui para a guerra com um estandarte que eu mesma desenhei.",
+        "Lutei na Guerra dos Cem Anos.",
+        "Presa, pulei da janela de uma torre tentando fugir, caí num fosso seco e sobrevivi.",
+        "Fui transformada em santa pela Igreja Católica.",
+        "Fui acusada, entre outras coisas, de usar roupas de homem.",
+        "Tinha por volta de dezenove anos quando morri."
       ],
-      "etiquetas": ["frança", "idade média", "religião"]
+      "etiquetas": [
+        "frança",
+        "idade média",
+        "religião"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Joan_of_Arc",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        }
+      ]
     },
     {
       "id": "historia-nelson-mandela",
       "categoria": "pessoa",
       "resposta": "Nelson Mandela",
       "dicas": [
-        "Lutei contra o apartheid.",
-        "Pertencia ao povo xhosa.",
-        "Fiquei 27 anos preso.",
-        "Fui condenado à prisão perpétua no Julgamento de Rivonia, em 1964.",
-        "Fui eleito presidente do meu país em 1994.",
-        "Passei boa parte da prisão na Ilha Robben.",
-        "O dia do meu aniversário, 18 de julho, é um dia internacional da ONU.",
-        "Fui o primeiro presidente negro da África do Sul.",
-        "Nasci em 1918, numa aldeia da região do Transkei.",
-        "Ganhei o Nobel da Paz em 1993, junto com Frederik de Klerk.",
-        "Fui solto em 1990.",
-        "Meu nome de nascimento era Rolihlahla; uma professora me deu um nome inglês.",
-        "Fui líder do Congresso Nacional Africano, o CNA.",
-        "Cumpri só um mandato como presidente, por escolha.",
-        "Com Oliver Tambo, abri o primeiro escritório de advocacia de negros do país.",
-        "Meu rosto aparece nas notas de rand.",
-        "Fui casado com Winnie, também ativista.",
-        "O filme \"Invictus\" mostra meu apoio à seleção de rúgbi do meu país em 1995.",
-        "Morri em 2013, aos 95 anos.",
-        "A final da Copa de 2010, no meu país, foi uma das minhas últimas aparições públicas."
+        "Na clandestinidade, eu me disfarçava de motorista, e a imprensa me deu o apelido de um herói de romance.",
+        "Minha autobiografia se chama, em português, algo como \"Longo Caminho para a Liberdade\".",
+        "Na prisão, estudei a língua africâner para tentar conquistar os carcereiros.",
+        "Fui condenado no Julgamento de Rivonia.",
+        "A ONU transformou o dia do meu aniversário numa data internacional com o meu sobrenome.",
+        "Só em 2008 os Estados Unidos tiraram o meu nome da lista de vigilância de terroristas.",
+        "Convenci a Fifa a levar uma Copa do Mundo para a minha terra.",
+        "Meu primeiro nome, em xhosa, quer dizer algo como \"encrenqueiro\".",
+        "Casei pela terceira vez no dia em que fiz 80 anos.",
+        "A professora da minha primeira escola me deu um nome inglês, como era costume.",
+        "Dividi o Nobel da Paz.",
+        "Ganhei o Prêmio Lenin da Paz, da União Soviética.",
+        "Fugindo de um casamento arranjado, fui para a cidade grande e trabalhei de vigia noturno numa mina.",
+        "Abri com Oliver Tambo um escritório de advocacia em Joanesburgo.",
+        "O filme Invictus mostra como usei o rúgbi para unir o meu povo.",
+        "Quebrei pedras numa pedreira de cal numa ilha onde fiquei preso por 18 anos.",
+        "Lutei contra o regime do apartheid.",
+        "Saí da prisão em 1990, libertado pelo presidente De Klerk.",
+        "Mesmo sendo presidente, eu arrumava a minha própria cama.",
+        "Fui o primeiro presidente negro do meu país."
       ],
-      "etiquetas": ["áfrica", "século 20", "política"]
+      "etiquetas": [
+        "áfrica",
+        "século 20",
+        "política"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nelson_Mandela",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Invictus_(film)",
+          "dicas": [
+            15
+          ]
+        }
+      ]
     },
     {
       "id": "historia-magna-carta",
       "categoria": "coisa",
       "resposta": "Magna Carta",
       "dicas": [
-        "Sou um documento medieval inglês.",
+        "Fracassei como tratado de paz: em menos de três meses, estourou a guerra dos barões.",
+        "Fui o primeiro documento a citar lado a lado as leis da Inglaterra e do País de Gales.",
+        "Ganhei um documento irmão, dedicado às florestas.",
+        "Em 2009, as minhas cópias sobreviventes ganharam um reconhecimento de patrimônio da ONU.",
+        "Quem me impôs ao rei esperava que ele também tivesse de obedecer à lei.",
+        "Em 2025, descobriram que uma \"cópia\" que Harvard tinha comprado por 27 dólares e meio era um original.",
+        "Uma cláusula minha criava um conselho de 25 barões para vigiar o rei.",
+        "Só restam quatro exemplares originais do ano em que nasci.",
+        "Quem primeiro me redigiu foi o arcebispo de Cantuária, Stephen Langton.",
+        "O papa Inocêncio III foi chamado a intervir, e o rei apelou a ele para se livrar de mim.",
+        "Em 2007, uma cópia minha foi vendida num leilão por 21,3 milhões de dólares.",
+        "Hoje os historiadores veem como mito a ideia de que eu garantia direitos universais.",
         "Fui selada em 1215.",
-        "Fui aceita em Runnymede, um campo à beira do Tâmisa.",
-        "O rei João Sem-Terra foi obrigado a me aceitar.",
-        "O papa Inocêncio III me anulou no mesmo ano em que fui feita.",
-        "Fui imposta ao rei por um grupo de barões rebeldes.",
-        "Fui escrita em latim.",
-        "Só quatro das minhas cópias originais de 1215 sobreviveram.",
-        "Limitei o poder do rei da Inglaterra por escrito.",
-        "Sou considerada uma das bases do direito constitucional.",
-        "Tinha 63 cláusulas na versão original.",
-        "O rei que me aceitou era irmão de Ricardo Coração de Leão.",
-        "Não fui assinada: fui selada com o selo real.",
-        "Sou citada como origem da ideia de que ninguém pode ser preso sem julgamento legal.",
-        "Fui reeditada várias vezes ao longo do século 13.",
-        "Completei 800 anos em 2015.",
-        "A Primeira Guerra dos Barões estourou logo depois de mim.",
-        "Fui escrita em pergaminho.",
-        "Garanti direitos principalmente aos barões e à Igreja, não ao povo comum.",
-        "Influenciei a Constituição dos Estados Unidos."
+        "Depois de 1969, só três das minhas cláusulas continuaram valendo na Inglaterra e no País de Gales.",
+        "Quem me aceitou foi o rei João da Inglaterra.",
+        "Já fui apontada como a origem do julgamento por júri.",
+        "A primeira edição impressa de mim em máquina saiu, provavelmente, em 1508.",
+        "Fui acertada em Runnymede, um prado à beira do Tâmisa.",
+        "Meu nome está em latim.",
+        "O filho do rei que me aceitou me reeditou várias vezes, começando em 1216."
       ],
-      "etiquetas": ["inglaterra", "idade média", "documento"]
-    },
-    {
-      "id": "historia-titanic",
-      "categoria": "coisa",
-      "resposta": "Titanic",
-      "dicas": [
-        "Bati num iceberg no Atlântico Norte.",
-        "Pertencia à companhia White Star Line.",
-        "Saí de Southampton, na Inglaterra, rumo a Nova York.",
-        "Mais de 1.500 pessoas morreram no meu naufrágio.",
-        "Fui construído em Belfast, no estaleiro Harland and Wolff.",
-        "Diziam que eu era praticamente inafundável.",
-        "Meu capitão, Edward Smith, morreu no naufrágio.",
-        "Um filme de 1997 sobre mim ganhou 11 Oscars.",
-        "Não tinha botes salva-vidas para todos a bordo.",
-        "Tinha um navio irmão chamado Olympic.",
-        "Afundei na madrugada de 15 de abril.",
-        "Meus destroços foram encontrados em 1985.",
-        "Parei na França e na Irlanda antes de seguir para a América.",
-        "Afundei na minha viagem inaugural, em 1912.",
-        "Levei cerca de duas horas e quarenta minutos para afundar depois da colisão.",
-        "O navio Carpathia resgatou meus sobreviventes.",
-        "Fui um navio de passageiros britânico.",
-        "Meus destroços estão a quase 4 mil metros de profundidade.",
-        "Segundo relatos, minha orquestra continuou tocando enquanto eu afundava.",
-        "Me parti em dois pedaços antes de afundar."
+      "etiquetas": [
+        "inglaterra",
+        "idade média",
+        "documento"
       ],
-      "etiquetas": ["século 20", "naufrágio", "transporte"]
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Magna_Carta",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://hls.harvard.edu/today/harvard-law-schools-copy-of-magna-carta-revealed-as-original/",
+          "dicas": [
+            6
+          ]
+        }
+      ]
     },
     {
       "id": "historia-carta-de-pero-vaz-de-caminha",
       "categoria": "coisa",
       "resposta": "Carta de Pero Vaz de Caminha",
       "dicas": [
-        "Sou um documento do descobrimento do Brasil.",
-        "Fui endereçada ao rei de Portugal, Dom Manuel I.",
-        "Estou guardada na Torre do Tombo, em Lisboa.",
-        "Meu autor era o escrivão da frota de Cabral.",
-        "Descrevo os indígenas andando nus, sem vergonha disso.",
-        "Só fui publicada no século 19.",
-        "Conto como foi a primeira missa celebrada na nova terra.",
-        "Fui escrita em 1500.",
-        "Peço ao rei, no fim, um favor para o meu genro.",
-        "Sou considerada a certidão de nascimento do Brasil.",
-        "Digo que ainda não sabíamos se ali havia ouro ou prata.",
-        "Meu autor morreu meses depois, na Índia.",
-        "Narro o avistamento de um monte que os portugueses chamaram de Pascoal.",
-        "Sou um dos textos mais antigos escritos sobre o Brasil.",
-        "Fui levada a Portugal por um navio que voltou com a notícia.",
-        "Descrevo o primeiro contato entre portugueses e indígenas.",
-        "Tenho data de 1º de maio.",
-        "Digo que a terra é tão boa que, querendo aproveitá-la, tudo nela dará.",
-        "Termino datada de Porto Seguro, na terra que chamamos de Ilha de Vera Cruz.",
-        "Digo ao rei que o melhor fruto da terra seria salvar aquela gente."
+        "Digo que o melhor fruto que se pode tirar daquela terra é salvar a sua gente.",
+        "Conto que dois visitantes se deitaram de costas num tapete do navio e ali mesmo dormiram.",
+        "Fui enviada ao rei Dom Manuel I.",
+        "Fui escrita no ano de 1500.",
+        "Aviso que ainda não se sabia se havia ouro ou prata por ali.",
+        "Escrevo que a terra é tão graciosa que, querendo aproveitá-la, nela dará de tudo.",
+        "Conto que um dos nossos, Diogo Dias, levou um gaiteiro e dançou de mãos dadas com os nativos.",
+        "Conto que um rapaz condenado ao degredo foi mandado viver com os nativos para aprender seus costumes.",
+        "Conto que aquela gente não plantava como na Europa e comia muito inhame.",
+        "Narro a primeira missa celebrada naquela terra.",
+        "Quem me redigiu era o escrivão da armada de Cabral.",
+        "Termino com um pedido de favor: que meu destinatário mande trazer o genro do autor, que estava na ilha de São Tomé.",
+        "Fiquei inédita por muito tempo: só me publicaram em 1817.",
+        "Conto que mostraram uma galinha aos moradores da terra.",
+        "Descrevo pessoas pardas, nuas, sem nada que cobrisse suas vergonhas.",
+        "Meu original está guardado na Torre do Tombo, em Lisboa.",
+        "Meu autor morreu naquele mesmo ano, em Calecute, na Índia.",
+        "Fui assinada em Porto Seguro, num lugar que chamo de Ilha da Vera Cruz.",
+        "Conto que o capitão deu a um monte alto o nome de Pascoal.",
+        "Fui levada à Europa por Gaspar de Lemos, que comandava o navio de mantimentos."
       ],
-      "etiquetas": ["brasil", "brasil colônia", "documento"]
+      "etiquetas": [
+        "brasil",
+        "brasil colônia",
+        "documento"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikisource.org/wiki/Carta_a_El_Rei_D._Manuel_(ortografia_atualizada)",
+          "dicas": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            9,
+            14,
+            15,
+            18,
+            19
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Carta_de_Pero_Vaz_de_Caminha",
+          "dicas": [
+            3,
+            4,
+            10,
+            12,
+            13,
+            16,
+            20
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Pero_Vaz_de_Caminha",
+          "dicas": [
+            11,
+            17
+          ]
+        }
+      ]
     },
     {
       "id": "historia-prensa-de-gutenberg",
       "categoria": "coisa",
       "resposta": "Prensa de Gutenberg",
       "dicas": [
-        "Tornei os livros muito mais baratos e comuns na Europa.",
-        "Meu inventor era ourives.",
-        "Usava tipos móveis de metal.",
-        "Os tipos eram de uma liga de chumbo, estanho e antimônio.",
-        "Surgi no século 15.",
-        "A Bíblia foi o primeiro grande livro feito comigo.",
-        "Livros feitos comigo antes de 1501 são chamados de incunábulos.",
-        "Fui inspirada em máquinas de espremer uva para fazer vinho.",
-        "Antes de mim, livros eram copiados à mão, muitas vezes por monges.",
-        "Meu inventor teve um sócio, Johann Fust, que o processou.",
-        "Meu inventor trabalhava em Mainz, na atual Alemanha.",
-        "Ajudei a espalhar as ideias da Reforma Protestante.",
-        "Usava tinta à base de óleo, e não tinta à base de água.",
-        "Na China e na Coreia já existiam tipos móveis antes de mim.",
-        "Sou a máquina que revolucionou a impressão na Europa.",
-        "Um molde manual permitia fundir muitas letras iguais rapidamente.",
-        "Meu inventor se chamava Johannes.",
-        "Ajudei o Renascimento a espalhar conhecimento.",
-        "Sou um dos marcos da passagem da Idade Média para a Idade Moderna.",
-        "Muitos me consideram uma das invenções mais importantes do milênio."
+        "Fui criada por um ourives alemão.",
+        "Meu modelo foi a máquina de rosca usada por agricultores para fazer vinho e azeite.",
+        "Uma história holandesa diz que a ideia não foi do meu inventor e sim de um tal Coster, de Haarlem.",
+        "Ajudei as ideias de Martinho Lutero a se espalharem.",
+        "Meu inventor ganhou de um arcebispo o título de cavalheiro da corte, com um pagamento anual.",
+        "Em vez de tinta à base de água, passei a usar tinta à base de óleo.",
+        "Uso letras de metal que podem ser arrumadas e reaproveitadas.",
+        "Até o ano 1500, máquinas como eu, na Europa ocidental, já tinham feito mais de 20 milhões de exemplares.",
+        "Com a produção rápida e barata que permiti, surgiram os jornais.",
+        "A cidade do meu inventor tem um museu em homenagem a ele.",
+        "A primeira menção conhecida ao trabalho em mim está num processo de 1439.",
+        "O homem que emprestou o dinheiro levou meu inventor à justiça para cobrar.",
+        "Antes de mim, meu inventor se meteu num negócio de espelhinhos de metal para vender a peregrinos.",
+        "A Bíblia feita em mim tinha 42 linhas por página.",
+        "Aperto o papel contra a tinta para imprimir.",
+        "Em 1492, um abade escreveu um livro em defesa dos copistas que faziam tudo à mão.",
+        "Surgi por volta de 1440.",
+        "Um exemplar dessa Bíblia custava uns três anos de salário de um escrivão.",
+        "Em 1485, um arcebispo já baixava uma ordem para controlar o que saía de máquinas como eu.",
+        "Na China, Bi Sheng já tinha criado tipos móveis de barro muito antes de mim."
       ],
-      "etiquetas": ["invenção", "idade média", "alemanha"]
+      "etiquetas": [
+        "invenção",
+        "idade média",
+        "alemanha"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Printing_press",
+          "dicas": [
+            1,
+            2,
+            4,
+            8,
+            9,
+            11,
+            15,
+            16,
+            17,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Johannes_Gutenberg",
+          "dicas": [
+            3,
+            5,
+            6,
+            7,
+            10,
+            12,
+            13,
+            14,
+            18
+          ]
+        }
+      ]
     },
     {
       "id": "historia-coliseu",
       "categoria": "lugar",
       "resposta": "Coliseu",
       "dicas": [
-        "Fico em Roma.",
-        "Fui inaugurado no ano 80 d.C.",
-        "Sou um anfiteatro de forma oval.",
-        "Comecei a ser construído pelo imperador Vespasiano.",
+        "Sou o maior anfiteatro antigo já construído.",
+        "Nos meus primeiros tempos, dizem os autores antigos, até batalhas navais foram encenadas em mim.",
+        "Meu nome de hoje vem, ao que se acredita, de uma estátua gigantesca de Nero.",
+        "Estou na lista das Novas Sete Maravilhas do Mundo.",
+        "Durante séculos, tiraram as minhas pedras para levantar outras construções.",
         "Gladiadores lutavam na minha arena.",
-        "Debaixo da minha arena havia túneis e jaulas, o hipogeu.",
-        "Recebia dezenas de milhares de espectadores.",
-        "Apareço na moeda italiana de 5 centavos de euro.",
-        "Fui eleito uma das Novas Sete Maravilhas do Mundo em 2007.",
-        "Fui concluído no governo do imperador Tito.",
-        "Também recebia caçadas a animais selvagens.",
-        "Fui erguido onde antes ficava um lago do palácio de Nero.",
-        "Terremotos e o saque de pedras me deixaram parcialmente destruído.",
-        "Tinha um toldo enorme, o velário, para proteger o público do sol.",
-        "Sou um dos pontos turísticos mais visitados da Itália.",
-        "Meu nome pode vir de uma estátua gigante de Nero que ficava ao meu lado.",
-        "Fico perto do Fórum Romano.",
-        "Sou feito principalmente de travertino, tufo e concreto.",
-        "Sou o maior anfiteatro romano já construído.",
-        "Na Sexta-feira Santa, o papa conduz a Via Sacra perto de mim."
+        "Um toldo recolhível, o velário, protegia o público do sol e da chuva.",
+        "Em 217, um grande incêndio, causado por um raio, destruiu os meus andares superiores de madeira.",
+        "Fui construído no lugar de um lago artificial, quando demoliram parte do palácio de Nero.",
+        "Tinha 80 entradas, para encher e esvaziar depressa.",
+        "A minha construção foi paga com os tesouros saqueados do Templo de Jerusalém.",
+        "Debaixo da minha arena havia túneis, jaulas e elevadores.",
+        "Toda Sexta-feira Santa, o papa conduz uma Via Sacra até mim.",
+        "Os ingressos eram cacos de cerâmica numerados, que indicavam o setor e a fileira.",
+        "Em 1643 fizeram um catálogo das plantas que cresciam em mim; desde então, contaram 684 espécies.",
+        "Apareço nas moedas italianas de 5 centavos de euro.",
+        "Um terremoto, em 1349, derrubou parte do meu anel externo.",
+        "Comecei a ser erguido pelo imperador Vespasiano e fui terminado pelo filho dele.",
+        "Virei símbolo da campanha internacional contra a pena de morte.",
+        "Fico no centro de Roma, perto do Fórum Romano."
       ],
-      "etiquetas": ["itália", "antiguidade", "roma"]
+      "etiquetas": [
+        "7 maravilhas",
+        "itália",
+        "antiguidade",
+        "roma"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Colosseum",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Italian_euro_coins",
+          "dicas": [
+            16
+          ]
+        }
+      ]
     },
     {
       "id": "historia-machu-picchu",
       "categoria": "lugar",
       "resposta": "Machu Picchu",
       "dicas": [
-        "Fico nos Andes, a cerca de 2.400 metros de altitude.",
-        "Fui apresentada ao mundo em 1911 pelo americano Hiram Bingham.",
-        "Fico no Peru.",
-        "Fui construída pelos incas no século 15.",
-        "O rio Urubamba corre no vale abaixo de mim.",
-        "Muitos turistas chegam até mim pela Trilha Inca.",
-        "Ninguém sabe ao certo o nome original que os incas me davam.",
-        "Sou Patrimônio Mundial da Unesco desde 1983.",
-        "Minhas paredes de pedra se encaixam sem argamassa.",
-        "Fui eleita uma das Novas Sete Maravilhas do Mundo em 2007.",
-        "Provavelmente fui uma propriedade do imperador inca Pachacuti.",
-        "Uma montanha pontuda aparece atrás de mim nas fotos mais famosas.",
-        "Tenho terraços agrícolas nas encostas.",
-        "Tenho o Templo do Sol e a pedra Intihuatana.",
-        "Lhamas circulam entre minhas ruínas.",
-        "Fico perto de Cusco, a antiga capital inca.",
-        "Fui abandonada na época da conquista espanhola.",
-        "Sou uma cidadela de pedra na América do Sul.",
-        "Um trem turístico leva visitantes de perto de Cusco até o povoado aos meus pés.",
-        "O número de visitantes por dia é limitado para me preservar."
+        "Fico a cerca de 80 quilômetros de Cusco.",
+        "O rio Urubamba me contorna por três lados, lá embaixo.",
+        "Na pandemia, quando fechei, abriram uma exceção para um único turista japonês que tinha ficado preso.",
+        "Fico a cerca de 2.400 metros de altitude.",
+        "Fui eleita uma das Novas Sete Maravilhas do Mundo.",
+        "Recebo tanta gente que o governo limita o número de visitantes por dia.",
+        "Minhas melhores paredes são de pedra cortada e encaixada sem argamassa.",
+        "Nos anos 1980, mudaram uma rocha da minha praça central para abrir um pouso de helicópteros.",
+        "Provavelmente fui uma propriedade real do imperador Pachacuti.",
+        "Sou chamada de \"Cidade Perdida\".",
+        "Tenho uma pedra ritual chamada Intihuatana, que aponta para o Sol no solstício de inverno.",
+        "Os estudiosos acreditam que fui abandonada em meados do século 16.",
+        "Um estudo de 2021 sugere que os meus construtores me chamavam por outro nome, o do pico menor ao lado.",
+        "Alguém escreveu o próprio nome numa das minhas paredes em 1902, nove anos antes da minha fama mundial.",
+        "O povoado aos meus pés, com estação de trem, é conhecido como Águas Calientes.",
+        "Nas minhas encostas, os terraços serviam para plantar, principalmente milho e batata.",
+        "O americano Hiram Bingham chegou a mim em 1911 guiado por um morador local.",
+        "Muitos turistas chegam até mim a pé, por uma trilha antiga que atravessa os Andes.",
+        "Os esqueletos achados em mim mostram que a maioria dos moradores vinha de outros lugares.",
+        "Uma universidade americana só devolveu em 2011 o primeiro lote dos milhares de objetos levados de mim."
       ],
-      "etiquetas": ["peru", "américa do sul", "incas"]
+      "etiquetas": [
+        "7 maravilhas",
+        "peru",
+        "américa do sul",
+        "incas"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Machu_Picchu",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        }
+      ]
     },
     {
       "id": "historia-pompeia",
       "categoria": "lugar",
       "resposta": "Pompeia",
       "dicas": [
+        "Em 1971, o Pink Floyd gravou um show no meu anfiteatro.",
+        "Em 2021, desenterraram nos meus arredores uma carruagem cerimonial de quatro rodas.",
+        "Um jovem chamado Plínio descreveu o desastre que me atingiu.",
+        "Minhas grandes escavações só começaram em meados do século 18.",
+        "Nas minhas paredes ainda se leem muitos rabiscos deixados pelos antigos moradores.",
+        "Numa das minhas casas, um mosaico de cachorro acorrentado avisa: \"Cave canem\".",
+        "Um arquiteto esbarrou nas minhas paredes pintadas em 1592, quando abria um aqueduto.",
+        "Recebo milhões de turistas por ano.",
         "Fui uma cidade romana.",
-        "Plínio, o Jovem, descreveu a erupção que me destruiu.",
+        "A água chegava até mim por um ramal de aqueduto.",
+        "No ano 59, uma briga na minha arena com torcedores da cidade vizinha fez Roma proibir espetáculos por dez anos.",
+        "Tenho um dos mais antigos anfiteatros romanos de pedra que sobreviveram.",
+        "Na Segunda Guerra, bombas dos Aliados danificaram muitas das minhas construções.",
+        "Fiquei guardada debaixo de cinzas e pedra-pomes.",
+        "Em 2020, acharam numa antiga lanchonete minha potes com restos de pato, cabra, porco, peixe e caracóis.",
+        "Eu tinha pelo menos 31 padarias.",
         "Fico na Itália, perto de Nápoles.",
-        "A erupção que me destruiu aconteceu no ano 79 d.C.",
-        "Tenho um dos anfiteatros de pedra mais antigos que sobreviveram.",
-        "Moldes de gesso mostram as formas das vítimas.",
-        "Fui soterrada pela erupção do Vesúvio.",
-        "As escavações regulares em mim começaram no século 18.",
-        "Meus muros ainda têm grafites e anúncios eleitorais da época.",
-        "Plínio, o Velho, morreu tentando resgatar pessoas na erupção.",
-        "Fiquei escondida sob cinzas por mais de 1.500 anos.",
-        "Herculano, cidade vizinha, foi destruída na mesma erupção.",
-        "Um mosaico com a frase \"Cave canem\" avisa sobre o cão numa das minhas casas.",
-        "Sou Patrimônio Mundial da Unesco.",
-        "As cinzas preservaram pães, afrescos e casas inteiras.",
-        "A erupção que me destruiu aconteceu no governo do imperador Tito.",
-        "Minhas ruínas mostram como era o dia a dia no Império Romano.",
-        "Fui coberta por cinzas e pedras-pomes em poucas horas.",
-        "Sou um dos sítios arqueológicos mais visitados do mundo.",
-        "Tinha termas, padarias e bordéis que ainda podem ser visitados."
+        "Um arqueólogo despejou gesso nos buracos deixados pelos corpos e recuperou a forma das pessoas.",
+        "Dezessete anos antes do desastre final, um terremoto forte já tinha me causado muitos danos.",
+        "Sou Patrimônio Mundial da Unesco."
       ],
-      "etiquetas": ["itália", "antiguidade", "roma"]
+      "etiquetas": [
+        "itália",
+        "antiguidade",
+        "roma"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pompeii",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9,
+            10,
+            11,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/House_of_the_Tragic_Poet",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Amphitheatre_of_Pompeii",
+          "dicas": [
+            12
+          ]
+        }
+      ]
     },
     {
       "id": "historia-ouro-preto",
       "categoria": "lugar",
       "resposta": "Ouro Preto",
       "dicas": [
-        "Fico em Minas Gerais.",
-        "Fui o primeiro lugar do Brasil declarado Patrimônio Mundial pela Unesco, em 1980.",
-        "Fui palco da Inconfidência Mineira.",
-        "A Igreja de São Francisco de Assis, aqui, tem o teto pintado por Mestre Ataíde.",
-        "Fui capital de Minas Gerais até o fim do século 19.",
-        "Tenho igrejas com obras do Aleijadinho.",
-        "O Pico do Itacolomi, perto de mim, servia de referência aos bandeirantes.",
+        "Depois da Independência, Dom Pedro I me deu o título de Imperial Cidade.",
+        "O Aleijadinho projetou a entrada de uma das minhas igrejas mais celebradas.",
+        "Um trem turístico me liga à cidade vizinha de Mariana.",
+        "As repúblicas onde moram meus estudantes seguem uma tradição vinda de Coimbra, em Portugal.",
         "Já me chamei Vila Rica.",
-        "Enriqueci no século 18 com a mineração.",
-        "Tenho a Escola de Minas, hoje parte de uma universidade federal.",
-        "Minhas ruas de pedra são muito íngremes.",
-        "Sou vizinha de Mariana, a primeira capital de Minas.",
-        "Minhas repúblicas estudantis são famosas.",
-        "O Museu da Inconfidência fica na minha praça principal.",
-        "Sou uma cidade histórica de arquitetura barroca colonial.",
+        "Sou conhecida como um museu a céu aberto, cheia de casario colonial.",
+        "Na igreja de São Francisco de Assis, o Mestre Ataíde pintou no teto da nave sua obra mais famosa.",
+        "Os bandeirantes se guiavam por picos como o Itacolomi para chegar até mim.",
+        "Na minha antiga Casa de Câmara e Cadeia funciona hoje um museu.",
+        "Todo ano, divido com uma vizinha um festival de inverno.",
+        "Fui o centro da grande corrida em busca de riquezas no Brasil do século 18.",
+        "Fui capital de Minas Gerais até 1897.",
+        "Uma das minhas antigas minas abertas a visitas leva o nome de Chico Rei.",
+        "Em 1980, fui o primeiro lugar do Brasil a entrar na lista de Patrimônio Mundial.",
+        "Por volta de 1730, já tinha cerca de 40 mil moradores e era uma das cidades mais populosas da América.",
+        "Tenho o teatro em funcionamento mais antigo da América Latina, a Casa da Ópera.",
+        "Na década de 1920, os modernistas ajudaram a redescobrir o valor das minhas igrejas e casarões.",
         "Fico a cerca de 100 km de Belo Horizonte.",
-        "Meu carnaval universitário atrai muitos jovens.",
-        "Nasci no início do século 18, a partir de arraiais de mineradores.",
-        "Minha praça principal leva o nome de um herói da Inconfidência.",
-        "Recebo um festival de inverno todo ano."
+        "Nasci da fusão de vários arraiais, elevada a vila em 1711.",
+        "Em 1876, ganhei uma famosa Escola de Minas."
       ],
-      "etiquetas": ["brasil", "brasil colônia", "minas gerais"]
+      "etiquetas": [
+        "brasil",
+        "brasil colônia",
+        "minas gerais"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ouro_Preto",
+          "dicas": [
+            1,
+            3,
+            5,
+            6,
+            8,
+            9,
+            10,
+            12,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Igreja_de_São_Francisco_de_Assis_(Ouro_Preto)",
+          "dicas": [
+            2,
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ouro_Preto",
+          "dicas": [
+            4,
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Brazil",
+          "dicas": [
+            11,
+            14
+          ]
+        }
+      ]
     },
     {
       "id": "historia-1822",
       "categoria": "ano",
       "resposta": "1822",
       "dicas": [
-        "Neste ano, o Brasil declarou sua independência de Portugal.",
-        "Neste ano, Champollion anunciou ter decifrado os hieróglifos egípcios.",
-        "Neste ano, Dom Pedro decidiu ficar no Brasil, no Dia do Fico, em janeiro.",
-        "Neste ano, nasceu o cientista francês Louis Pasteur.",
-        "Neste ano, o Brasil virou um império.",
-        "Neste ano, começou na Bahia a guerra contra as tropas portuguesas.",
-        "Neste ano, Simón Bolívar se encontrou com San Martín em Guayaquil.",
-        "Neste ano, Dom Pedro foi coroado imperador do Brasil, em dezembro.",
-        "Neste ano, Dom Pedro deu o grito às margens do riacho Ipiranga.",
-        "Neste ano, nasceu Gregor Mendel, pai da genética.",
-        "Neste ano, Leopoldina presidiu o conselho que recomendou a separação de Portugal.",
-        "Neste ano, José Bonifácio era um dos conselheiros mais influentes de Dom Pedro.",
-        "Neste ano, colonos negros vindos dos EUA começaram a se fixar onde hoje é a Libéria.",
-        "Cem anos depois deste ano, aconteceu a Semana de Arte Moderna em São Paulo.",
-        "Neste ano, o Sete de Setembro virou data histórica.",
-        "Neste ano, Agustín de Iturbide foi proclamado imperador do México.",
-        "Neste ano, o Brasil ganhou sua primeira bandeira verde e amarela, com o brasão imperial.",
-        "Neste ano, o Brasil deixou o Reino Unido de Portugal, Brasil e Algarves.",
-        "Neste ano, Dom Pedro completou apenas 24 anos.",
-        "Duzentos anos depois deste ano, o Brasil comemorou o bicentenário da independência."
+        "Neste ano, Charles Babbage propôs uma máquina de calcular considerada precursora do computador.",
+        "Neste ano, o imperador mexicano Agustín de Iturbide dissolveu o Congresso do seu país.",
+        "Neste ano, Champollion anunciou que tinha decifrado os hieróglifos egípcios.",
+        "Neste ano, Schubert começou a compor a famosa sinfonia que deixou inacabada.",
+        "Neste ano, negros libertos vindos dos Estados Unidos chegaram à África Ocidental, onde fundaram Monróvia.",
+        "Neste ano, Simón Bolívar e San Martín se encontraram em Guayaquil.",
+        "Neste ano, a Grécia, em plena guerra contra os otomanos, adotou uma constituição em Epidauro.",
+        "Neste ano, nasceu o francês Louis Pasteur, que deu nome à pasteurização.",
+        "Neste ano, nasceu o inglês Francis Galton, primo de Darwin.",
+        "Neste ano, o Tek Sing, um enorme junco chinês carregado de porcelana, naufragou no Mar da China Meridional.",
+        "Neste ano, um 9 de janeiro entrou para a história do Brasil como o Dia do Fico.",
+        "Neste ano, um príncipe português foi coroado imperador, em dezembro.",
+        "Neste ano, a Igreja Católica enfim permitiu imprimir livros defendendo que a Terra gira em torno do Sol.",
+        "Neste ano, Portugal aprovou a sua primeira Constituição.",
+        "Neste ano, nasceu Gregor Mendel, o monge considerado pai da genética.",
+        "Neste ano, nasceu Harriet Tubman, que virou símbolo da luta contra a escravidão nos Estados Unidos.",
+        "Neste ano, aconteceu em Edimburgo o último açoitamento público da cidade.",
+        "Neste ano, a batalha de Pichincha garantiu a independência de Quito.",
+        "Neste ano, milhares de gregos foram massacrados por tropas otomanas na ilha de Quios.",
+        "Neste ano, o vulcão Vesúvio entrou em erupção perto de Nápoles."
       ],
-      "etiquetas": ["brasil", "brasil império", "independência"]
+      "etiquetas": [
+        "brasil",
+        "brasil império",
+        "independência"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1822",
+          "dicas": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            14,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Symphony_No._8_(Schubert)",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Louis_Pasteur",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Francis_Galton",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Tek_Sing",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Dia_do_Fico",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Independência_do_Brasil",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Dialogue_Concerning_the_Two_Chief_World_Systems",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Gregor_Mendel",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Harriet_Tubman",
+          "dicas": [
+            16
+          ]
+        }
+      ]
     },
     {
       "id": "historia-1945",
       "categoria": "ano",
       "resposta": "1945",
       "dicas": [
-        "Neste ano, terminou a Segunda Guerra Mundial.",
-        "Neste ano, aconteceu a Conferência de Yalta.",
-        "Neste ano, Getúlio Vargas foi deposto, pondo fim ao Estado Novo.",
-        "Neste ano, os EUA lançaram bombas atômicas sobre Hiroshima e Nagasaki.",
-        "Neste ano, Eurico Gaspar Dutra foi eleito presidente do Brasil.",
-        "Neste ano, a FEB conquistou Monte Castelo, na Itália.",
-        "Neste ano, Franklin Roosevelt morreu no cargo e Harry Truman assumiu.",
-        "Neste ano, começou o Julgamento de Nuremberg.",
-        "Neste ano, foi fundada a ONU.",
-        "Neste ano, Gabriela Mistral ganhou o primeiro Nobel de Literatura da América Latina.",
-        "Neste ano, Hitler tirou a própria vida num bunker em Berlim.",
-        "Neste ano, Mussolini foi executado por guerrilheiros italianos.",
-        "Neste ano, a Coreia foi dividida em duas zonas de ocupação.",
-        "Neste ano, o campo de Auschwitz foi libertado pelo Exército Vermelho.",
-        "Neste ano, o Japão assinou a rendição a bordo do encouraçado Missouri.",
-        "Neste ano, Ho Chi Minh declarou a independência do Vietnã.",
-        "Neste ano, a vitória na Europa foi comemorada em 8 de maio.",
-        "Neste ano, Anne Frank morreu num campo de concentração.",
-        "Neste ano, a primeira bomba atômica foi testada no deserto do Novo México.",
-        "Neste ano, a Alemanha se rendeu e foi dividida em zonas de ocupação."
+        "Neste ano, começou em Nuremberg o julgamento de líderes nazistas.",
+        "Neste ano, caiu o Estado Novo: Getúlio Vargas deixou o poder sob ameaça de golpe militar.",
+        "Neste ano, um engenheiro americano descobriu por acaso que micro-ondas de alta potência esquentavam comida.",
+        "Neste ano, a Coreia ficou dividida: os soviéticos controlando o norte e os americanos, o sul.",
+        "Neste ano, Alexander Fleming ganhou o Nobel de Medicina.",
+        "Neste ano, a escritora Astrid Lindgren publicou o primeiro livro de Píppi Meialonga.",
+        "Neste ano, nasceu em Porto Alegre a cantora Elis Regina.",
+        "Neste ano, Ho Chi Minh leu a declaração de independência do Vietnã.",
+        "Neste ano, morreu em São Paulo Mário de Andrade, o autor de Macunaíma.",
+        "Neste ano, nasceu na Jamaica o cantor de reggae Bob Marley.",
+        "Neste ano, a chilena Gabriela Mistral se tornou a primeira latino-americana a ganhar o Nobel de Literatura.",
+        "Neste ano, a mola maluca foi posta para descer uma rampa numa loja da Filadélfia e virou sucesso.",
+        "Neste ano, em março, a Liga Árabe foi fundada na cidade do Cairo.",
+        "Neste ano, a Carta das Nações Unidas foi assinada em São Francisco.",
+        "Neste ano, um cruzador da Marinha do Brasil afundou após uma explosão, com mais de 300 mortos.",
+        "Neste ano, George Orwell publicou A Revolução dos Bichos.",
+        "Neste ano, o general Eurico Dutra venceu o brigadeiro Eduardo Gomes e foi eleito presidente do Brasil.",
+        "Neste ano, os Estados Unidos lançaram uma bomba atômica sobre a cidade de Hiroshima.",
+        "Neste ano, Truman virou presidente dos Estados Unidos porque Roosevelt morreu no cargo.",
+        "Neste ano, depois de várias tentativas frustradas, os pracinhas brasileiros tomaram Monte Castelo."
       ],
-      "etiquetas": ["século 20", "segunda guerra", "brasil"]
+      "etiquetas": [
+        "século 20",
+        "segunda guerra",
+        "brasil"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1945",
+          "dicas": [
+            1,
+            4,
+            8,
+            14,
+            15,
+            18,
+            19
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Getúlio_Vargas",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Microwave_oven",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Alexander_Fleming",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pippi_Longstocking",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Elis_Regina",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Mário_de_Andrade",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bob_Marley",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Gabriela_Mistral",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Slinky",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Arab_League",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Animal_Farm",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Eurico_Gaspar_Dutra",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Batalha_de_Monte_Castello",
+          "dicas": [
+            20
+          ]
+        }
+      ]
     },
     {
       "id": "historia-1789",
       "categoria": "ano",
       "resposta": "1789",
       "dicas": [
-        "Neste ano, começou a Revolução Francesa.",
-        "Neste ano, aconteceu o motim no navio Bounty.",
-        "Neste ano, George Washington tomou posse como primeiro presidente dos EUA.",
-        "Neste ano, os Estados Gerais se reuniram na França pela primeira vez desde 1614.",
-        "Neste ano, a Inconfidência Mineira foi descoberta e Tiradentes foi preso.",
-        "Neste ano, foi aprovada a Declaração dos Direitos do Homem e do Cidadão.",
-        "Neste ano, aconteceu o Juramento do Jogo da Pela.",
-        "Neste ano, o povo de Paris tomou a Bastilha, em 14 de julho.",
-        "Neste ano, a Constituição dos EUA entrou em vigor.",
-        "Cem anos depois deste ano, o Brasil proclamou a República.",
-        "Neste ano, o abade Sieyès publicou o panfleto \"O que é o Terceiro Estado?\".",
-        "Neste ano, mulheres de Paris marcharam até Versalhes e levaram o rei para a capital.",
-        "Neste ano, o rei da França era Luís XVI.",
-        "Neste ano, o Terceiro Estado se declarou Assembleia Nacional.",
-        "Duzentos anos depois deste ano, caiu o Muro de Berlim.",
-        "Neste ano, a nobreza francesa abriu mão de privilégios feudais na noite de 4 de agosto.",
-        "Neste ano, Maria Antonieta ainda era rainha da França.",
-        "Cem anos depois deste ano, a Torre Eiffel foi inaugurada na Exposição Universal.",
-        "Neste ano, a monarquia absoluta francesa começou a desmoronar.",
-        "Neste ano, Nova York era a capital dos EUA."
+        "Neste ano, nasceu o físico alemão Georg Ohm, que dá nome à unidade de resistência elétrica.",
+        "Neste ano, George Washington tomou posse como o primeiro presidente dos Estados Unidos.",
+        "Neste ano, foi impresso em Boston o livro considerado o primeiro romance americano.",
+        "Neste ano, o médico Guillotin propôs aos deputados franceses um jeito de executar que chamou de mais humano.",
+        "Neste ano, o poeta inglês William Blake imprimiu suas Canções da Inocência.",
+        "Neste ano, estreou em Bordéus o balé cômico La Fille Mal Gardée, ainda hoje dançado.",
+        "Neste ano, em 14 de julho, o povo de Paris invadiu a fortaleza da Bastilha.",
+        "Neste ano, o imperador Quang Trung esmagou as tropas chinesas no Vietnã.",
+        "Neste ano, Lavoisier publicou um livro que se tornou um marco da química moderna.",
+        "Neste ano, um alferes que seria o herói da Inconfidência Mineira foi preso no Rio de Janeiro.",
+        "Neste ano, a França se reuniu nos Estados Gerais pela primeira vez em 175 anos.",
+        "Neste ano, um químico alemão descobriu o urânio e o batizou em homenagem ao planeta Urano.",
+        "Neste ano, os nobres franceses juraram abrir mão de privilégios e acabar com o feudalismo.",
+        "Neste ano, William Herschel descobriu Encélado, uma lua de Saturno, com seu telescópio gigante.",
+        "Neste ano, o explorador Alexander Mackenzie chegou ao delta do rio do Canadá que hoje tem o sobrenome dele.",
+        "Neste ano, foi proclamada a Declaração dos Direitos do Homem e do Cidadão.",
+        "Neste ano, milhares de mulheres marcharam de Paris a Versalhes por causa do preço do pão.",
+        "Neste ano, a Constituição dos Estados Unidos passou a valer.",
+        "Neste ano, Joaquim Silvério dos Reis denunciou uma conspiração em Minas Gerais.",
+        "Neste ano, marinheiros liderados por Fletcher Christian se amotinaram no navio britânico Bounty."
       ],
-      "etiquetas": ["frança", "idade moderna", "revolução"]
+      "etiquetas": [
+        "frança",
+        "idade moderna",
+        "revolução"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Georg_Ohm",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1789",
+          "dicas": [
+            2,
+            3,
+            4,
+            6,
+            8,
+            9,
+            11,
+            13,
+            15,
+            16,
+            17,
+            18,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Songs_of_Innocence_and_of_Experience",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/French_Revolution",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tiradentes",
+          "dicas": [
+            10,
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Uranium",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Enceladus",
+          "dicas": [
+            14
+          ]
+        }
+      ]
     },
     {
       "id": "historia-1492",
       "categoria": "ano",
       "resposta": "1492",
       "dicas": [
-        "Neste ano, Cristóvão Colombo chegou à América.",
-        "Neste ano, Lourenço de Médici, o Magnífico, morreu em Florença.",
-        "Neste ano, os reis católicos da Espanha tomaram Granada, último reino muçulmano da península.",
-        "Neste ano, Rodrigo Bórgia virou o papa Alexandre VI.",
-        "Neste ano, as caravelas Pinta e Niña e a nau Santa Maria cruzaram o Atlântico.",
-        "Neste ano, os judeus foram expulsos da Espanha pelo Decreto de Alhambra.",
-        "Neste ano, Martin Behaim fez o globo terrestre mais antigo que existe.",
-        "Oito anos depois deste ano, os portugueses chegaram ao Brasil.",
-        "Neste ano, um 12 de outubro virou data lembrada em toda a América.",
+        "Neste ano, ficou pronto em Nuremberg o globo terrestre mais antigo que sobreviveu, ainda sem a América.",
+        "Neste ano, morreu Piero della Francesca, pintor italiano que também era matemático.",
+        "Neste ano, morreu o governante que fez de Songhai um império na África; conta uma crônica que ele se afogou no rio Níger.",
+        "Neste ano, aparece o primeiro registro da cervejaria Stiegl, de Salzburgo, na Áustria.",
+        "Neste ano, a Espanha assinou o decreto que expulsava os judeus que não se convertessem.",
+        "Neste ano, morreu Casimiro IV, que reinava sobre a Polônia e a Lituânia.",
+        "Neste ano, o cardeal Rodrigo Bórgia virou o papa Alexandre VI.",
+        "Neste ano, morreu o papa Inocêncio VIII, que chefiava a Igreja desde 1484.",
+        "Neste ano, nasceu Margarida de Navarra, a autora francesa dos contos do Heptaméron.",
+        "Neste ano, operários acharam em Roma, atrás de um tijolo, uma suposta relíquia da placa da cruz de Jesus.",
+        "Neste ano, o rei da Inglaterra e o da França assinaram a paz na cidade de Étaples.",
+        "Neste ano, um meteorito caiu num trigal da Alsácia e o futuro imperador mandou pendurá-lo numa igreja.",
+        "Neste ano, morreu em Florença o governante chamado de Lourenço, o Magnífico.",
+        "Neste ano, morreu Elizabeth Woodville, a plebeia que se casou em segredo e virou rainha da Inglaterra.",
+        "Neste ano, segundo parte dos historiadores, terminou a Idade Média.",
+        "Neste ano, os reis católicos da Espanha tomaram Granada, o último reino muçulmano da região.",
         "Neste ano, Antonio de Nebrija publicou a primeira gramática da língua castelhana.",
-        "Neste ano, terminou a Reconquista na Península Ibérica.",
-        "Neste ano, Colombo navegou financiado por Isabel de Castela e Fernando de Aragão.",
-        "Neste ano, o marinheiro Rodrigo de Triana gritou \"Terra!\".",
-        "Neste ano, Colombo achava ter chegado às Índias.",
-        "Neste ano, a nau Santa Maria encalhou no dia de Natal e foi perdida.",
-        "Neste ano, a expedição de Colombo partiu do porto de Palos, em agosto.",
-        "Neste ano, Colombo chegou a Cuba e à ilha que chamou de Hispaniola.",
-        "Neste ano, Leonardo da Vinci trabalhava em Milão para Ludovico Sforza.",
-        "Neste ano, Colombo fez a primeira de suas quatro viagens à América.",
-        "Seis anos depois deste ano, Vasco da Gama chegou à Índia por mar."
+        "Neste ano, um 12 de outubro virou data lembrada em toda a América.",
+        "Neste ano, nasceu Pietro Aretino, escritor italiano.",
+        "Neste ano, a nau Santa Maria encalhou no dia de Natal e foi abandonada."
       ],
-      "etiquetas": ["espanha", "grandes navegações", "américa"]
+      "etiquetas": [
+        "espanha",
+        "grandes navegações",
+        "américa"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Erdapfel",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Piero_della_Francesca",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Sonni_Ali",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1492",
+          "dicas": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            13,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Marguerite_de_Navarre",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ensisheim_meteorite",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Elizabeth_Woodville",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Idade_Média",
+          "dicas": [
+            15
+          ]
+        }
+      ]
     },
     {
       "id": "historia-1914",
       "categoria": "ano",
       "resposta": "1914",
       "dicas": [
-        "Neste ano, começou a Primeira Guerra Mundial.",
-        "Neste ano, Venceslau Brás assumiu a presidência do Brasil.",
-        "Neste ano, o arquiduque Francisco Ferdinando foi assassinado em Sarajevo.",
-        "Neste ano, aconteceu a Primeira Batalha do Marne.",
-        "Neste ano, o Canal do Panamá foi inaugurado.",
-        "Neste ano, nasceram os escritores Julio Cortázar e Octavio Paz.",
-        "Neste ano, soldados inimigos fizeram uma trégua de Natal nas trincheiras.",
-        "Neste ano, a Alemanha invadiu a Bélgica, que era neutra.",
-        "Neste ano, o Império Otomano entrou na guerra ao lado da Alemanha.",
-        "Cem anos depois deste ano, o Brasil sediou uma Copa do Mundo.",
-        "Neste ano, a Guerra do Contestado estava em curso no sul do Brasil.",
-        "Neste ano, Gavrilo Princip disparou os tiros que levaram a uma guerra mundial.",
-        "Neste ano, a Áustria-Hungria declarou guerra à Sérvia.",
-        "Neste ano, a expedição de Shackleton partiu rumo à Antártida no navio Endurance.",
-        "Neste ano, o Reino Unido declarou guerra à Alemanha em 4 de agosto.",
-        "Neste ano, Charlie Chaplin apareceu pela primeira vez no cinema.",
-        "Neste ano, a Rússia foi derrotada pela Alemanha na Batalha de Tannenberg.",
-        "Neste ano, começou a guerra de trincheiras na frente ocidental.",
-        "Quatro anos depois deste ano, foi assinado o armistício da Grande Guerra.",
-        "Neste ano, Tríplice Entente e Potências Centrais entraram em guerra na Europa."
+        "Neste ano, o presidente Wilson assinou a proclamação do Dia das Mães nos Estados Unidos.",
+        "Neste ano, o arcebispo de Bolonha virou o papa Bento XV.",
+        "Neste ano, a batalha do rio Marne barrou o avanço do exército alemão sobre a França.",
+        "Neste ano, Tarzan, que já tinha saído numa revista, virou livro.",
+        "Neste ano, morreu num zoológico Martha, a última pomba-passageira do mundo.",
+        "Neste ano, começou a expedição de Shackleton à Antártida, que ficaria famosa pelo navio Endurance.",
+        "Neste ano, nasceu em Salvador a freira que se tornaria Santa Dulce dos Pobres.",
+        "Neste ano, James Joyce publicou o livro de contos Dublinenses.",
+        "Neste ano, um arquiduque austríaco e sua esposa foram assassinados em Sarajevo.",
+        "Neste ano, o sul do Brasil vivia a Guerra do Contestado.",
+        "Neste ano, nasceu o cantor e compositor baiano Dorival Caymmi.",
+        "Neste ano, nasceu Carolina Maria de Jesus, que escreveria Quarto de Despejo.",
+        "Neste ano, o cinema conheceu Carlitos, o vagabundo de Charlie Chaplin.",
+        "Neste ano, soldados britânicos e alemães fizeram uma trégua de Natal por conta própria.",
+        "Neste ano, Venceslau Brás venceu Rui Barbosa e assumiu a presidência do Brasil.",
+        "Neste ano, nasceu Norman Borlaug, o agrônomo chamado de pai da Revolução Verde.",
+        "Neste ano, foi fundada a entidade que deu origem à CBF, a confederação do futebol brasileiro.",
+        "Neste ano, nasceu o escritor mexicano Octavio Paz, que ganharia o Nobel.",
+        "Neste ano, a cidade de Cleveland, nos Estados Unidos, ganhou um semáforo elétrico na esquina de uma avenida.",
+        "Neste ano, o Canal do Panamá foi inaugurado."
       ],
-      "etiquetas": ["século 20", "primeira guerra", "europa"]
+      "etiquetas": [
+        "século 20",
+        "primeira guerra",
+        "europa"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mother's_Day_(United_States)",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pope_Benedict_XV",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1914",
+          "dicas": [
+            3,
+            9,
+            14,
+            17,
+            18,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Tarzan_of_the_Apes",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Martha_(passenger_pigeon)",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Irmã_Dulce",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Dubliners",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guerra_do_Contestado",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Dorival_Caymmi",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Carolina_Maria_de_Jesus",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Tramp",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Venceslau_Brás",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Norman_Borlaug",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Traffic_light",
+          "dicas": [
+            19
+          ]
+        }
+      ]
     }
   ]
 }

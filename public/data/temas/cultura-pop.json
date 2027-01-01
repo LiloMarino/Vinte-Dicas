@@ -7,560 +7,1574 @@
       "categoria": "pessoa",
       "resposta": "Michael Jackson",
       "dicas": [
-        "Nasci em 1958, nos Estados Unidos.",
-        "Usava uma luva branca cheia de brilhos numa mão só.",
-        "Meu pai, Joe, foi o empresário do grupo da família.",
-        "Gravei um clipe no Brasil, no Pelourinho, em Salvador, e num morro do Rio.",
-        "Comecei criança, cantando num grupo com meus irmãos.",
-        "Meu rancho na Califórnia tinha o nome da terra de Peter Pan.",
-        "Meu álbum de 1982 é considerado o mais vendido da história.",
+        "Fui o vocalista principal de um grupo com meus irmãos quando tinha só seis anos.",
+        "Meu passo mais famoso me foi ensinado anos antes por um dançarino chamado Jeffrey Daniel.",
+        "Comprei um catálogo que incluía os direitos de quase todas as músicas dos Beatles.",
+        "Sou o oitavo de dez filhos.",
+        "Fiz vocais de apoio numa música cantada pelo Bart Simpson.",
+        "Quincy Jones produziu três dos meus discos solo.",
+        "Usava uma luva cravejada de brilhos.",
+        "Em 1993, fiz o show do intervalo do Super Bowl.",
+        "Comprei uma fazenda na Califórnia que batizei de Neverland.",
+        "Num clipe meu, danço no meio de um grupo de zumbis.",
+        "Estrelei um filme em 3D de 17 minutos, feito com George Lucas e Coppola para os parques da Disney.",
+        "Entrei duas vezes para o Hall da Fama do Rock and Roll.",
         "Tive um chimpanzé de estimação chamado Bubbles.",
-        "Um passo meu em que pareço deslizar para trás ficou famoso no mundo todo.",
-        "Nasci na cidade de Gary, no estado de Indiana.",
-        "Compus “We Are the World” junto com Lionel Richie.",
-        "Fui casado com a filha de Elvis Presley.",
-        "Meu clipe com zumbis, dirigido por John Landis, virou um marco.",
-        "Quincy Jones produziu meus álbuns mais famosos.",
-        "Morri em 2009, em Los Angeles.",
-        "Uma música minha fala de Billie Jean, que diz que o filho dela é meu.",
-        "Meu cabelo pegou fogo na gravação de um comercial de refrigerante.",
-        "Minha irmã Janet também virou estrela da música.",
-        "No clipe de “Smooth Criminal”, faço uma inclinação impossível para a frente.",
-        "Minha carreira solo adulta decolou com o álbum “Off the Wall”, de 1979."
+        "Contribuí com uma música para o audiolivro de “E.T.”.",
+        "Gravei um clipe no Pelourinho, em Salvador, com o grupo Olodum.",
+        "Apareci num episódio de “Os Simpsons” escondido sob o pseudônimo John Jay Smith.",
+        "Tenho uma patente nos Estados Unidos de um sapato que trava o pé no palco para a pessoa se inclinar.",
+        "Bati um recorde ao levar oito prêmios Grammy numa só noite.",
+        "Nasci em Gary, no estado de Indiana.",
+        "Lancei um livro de memórias com o mesmo nome do meu passo de dança."
       ],
-      "etiquetas": ["música", "internacional"]
+      "etiquetas": [
+        "música",
+        "internacional"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michael_Jackson",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/They_Don't_Care_About_Us",
+          "dicas": [
+            15
+          ]
+        }
+      ]
     },
     {
       "id": "cultura-pop-xuxa",
       "categoria": "pessoa",
       "resposta": "Xuxa",
       "dicas": [
-        "Nasci em Santa Rosa, no Rio Grande do Sul.",
-        "Minhas assistentes de palco eram chamadas de paquitas.",
-        "Apresentei um programa infantil nos Estados Unidos, em inglês.",
-        "Fui modelo antes de virar apresentadora.",
-        "Cantei “Ilariê”.",
-        "Namorei o Pelé no começo dos anos 80.",
-        "Meu programa infantil na Globo estreou em 1986.",
-        "Tenho uma filha chamada Sasha.",
-        "Antes da Globo, apresentei um programa infantil na TV Manchete.",
-        "Nasci em 1963.",
-        "Chegava ao palco do meu programa dentro de uma nave.",
-        "Namorei o Ayrton Senna.",
-        "Tive programas na Argentina e na Espanha, falando espanhol.",
-        "Lancei uma série de discos e vídeos chamada “Só para Baixinhos”.",
-        "Meu nome de batismo é Maria da Graça.",
-        "Chamava as crianças do meu público de baixinhos.",
-        "Em 2015 deixei a Globo e fui para a Record.",
-        "“Lua de Cristal” é música e também filme meu.",
-        "Meu companheiro é o ator e cantor Junno Andrade.",
-        "Criei uma fundação que atende crianças no Rio de Janeiro."
+        "Em 1980, ainda modelo, estampei a capa de uma revista chamada “Carinho”.",
+        "Depois de décadas de Globo, fui para a Record.",
+        "Venci dois prêmios Grammy Latino.",
+        "Em 2000, comecei uma coleção de discos e vídeos para crianças de até 5 anos.",
+        "Meu nome de batismo saiu de uma promessa do meu pai a Nossa Senhora por causa de um parto difícil.",
+        "Nasci em Santa Rosa, no interior do Rio Grande do Sul.",
+        "Em 1986, estreei na Globo um programa diário nas manhãs.",
+        "Meu primeiro programa infantil foi na extinta TV Manchete.",
+        "Meus filmes levaram mais de 30 milhões de pessoas aos cinemas.",
+        "Comecei a carreira como modelo, aos 16 anos.",
+        "Em 1990, fui convidada a entregar o Emmy Internacional de melhor programa infantil.",
+        "Deixava a marca do meu batom em quem ganhava um beijo meu no programa.",
+        "Alguns discos meus lançados fora do Brasil traziam na capa um aviso de como pronunciar meu nome.",
+        "No meu programa, eu chegava e ia embora numa nave espacial.",
+        "O apelido que me deixou famosa foi dado pelo meu irmão Bladimir.",
+        "Apresentei um programa em inglês para a TV dos Estados Unidos.",
+        "Fui a primeira pessoa latino-americana na lista da Forbes das celebridades mais bem pagas do mundo.",
+        "Os enfeites com que eu prendia o cabelo ganharam um nome próprio e viraram moda entre as crianças.",
+        "Meus discos infantis dos anos 80 venderam milhões de cópias.",
+        "Nos Estados Unidos, minhas assistentes de palco foram chamadas de “US Pixies”."
       ],
-      "etiquetas": ["tv", "música", "nacional"]
+      "etiquetas": [
+        "tv",
+        "música",
+        "nacional"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Xuxa",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Xuxa",
+          "dicas": [
+            9,
+            16
+          ]
+        }
+      ]
     },
     {
       "id": "cultura-pop-goku",
       "categoria": "pessoa",
       "resposta": "Goku",
       "dicas": [
-        "Sou personagem de um mangá criado por Akira Toriyama.",
-        "Meu golpe mais famoso se chama Kamehameha.",
-        "Fui criado por um avô adotivo chamado Gohan.",
+        "Meu golpe mais famoso tem o nome de um rei do Havaí.",
+        "Sou inspirado no Rei Macaco do romance chinês “Jornada ao Oeste”.",
+        "Fui o primeiro personagem de mangá a virar balão no desfile de Ação de Graças da Macy's, em Nova York.",
         "Nasci com um rabo de macaco.",
-        "Meu mangá começou a ser publicado em 1984.",
-        "Meu cabelo fica loiro e espetado quando fico muito poderoso.",
-        "Sou de uma raça alienígena de guerreiros.",
-        "Sou casado com a Chi-Chi.",
-        "Fui inspirado no Rei Macaco do clássico chinês “Jornada ao Oeste”.",
-        "Ando numa nuvem voadora.",
-        "Virei loiro pela primeira vez lutando contra Freeza, no planeta Namekusei.",
-        "Como uma quantidade absurda de comida.",
-        "Meu primeiro filho tem o nome do meu avô.",
-        "Aprendi artes marciais com o Mestre Kame.",
-        "Meu maior rival é um príncipe da minha raça.",
+        "Meu cabelo loiro surgiu em parte para poupar o assistente do autor, que perdia tempo pintando-o de preto.",
+        "Descubro de onde vim quando um irmão mais velho, Raditz, aparece na Terra.",
+        "Saí das páginas de um mangá de Akira Toriyama.",
+        "Na infância, eu virava um macaco gigante ao olhar para a lua cheia.",
+        "Sou de uma raça alienígena de guerreiros quase extinta.",
+        "Depois de uma vida de lutas, também trabalho como agricultor, plantando nabos.",
+        "Casei com Chi-Chi para cumprir uma promessa que fiz sem saber o que era casamento.",
+        "Na versão japonesa, sou dublado por uma mulher, Masako Nozawa.",
+        "Aprendi com o Rei Kaioh a juntar a energia de todos os seres vivos numa esfera para atacar.",
+        "Uma associação japonesa declarou o dia 9 de maio como o meu dia.",
         "No Brasil, minha voz adulta é do dublador Wendel Bezerra.",
-        "Consigo me teletransportar colocando dois dedos na testa.",
-        "Tenho um irmão mais velho chamado Raditz.",
-        "Uso uma roupa de treino laranja com faixa azul.",
-        "Junto a energia de outros seres vivos numa grande esfera para atacar."
+        "Meu criador pensava num jovem Jackie Chan para me interpretar em carne e osso.",
+        "Meu nome de nascimento é Kakarotto.",
+        "Fui criado por um avô adotivo, e dei o nome dele ao meu primeiro filho.",
+        "Quando bebê, caí num barranco, bati a cabeça e mudei completamente de personalidade.",
+        "Viajo voando em cima de uma nuvem."
       ],
-      "etiquetas": ["anime", "mangá", "personagem"]
+      "etiquetas": [
+        "anime",
+        "mangá",
+        "personagem"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Goku",
+          "dicas": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            16,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Goku",
+          "dicas": [
+            4,
+            7,
+            15,
+            17
+          ]
+        }
+      ]
     },
     {
       "id": "cultura-pop-mario",
       "categoria": "pessoa",
       "resposta": "Mario",
       "dicas": [
-        "Fui criado pelo japonês Shigeru Miyamoto.",
-        "Cresço quando como um cogumelo.",
-        "Apareci pela primeira vez em 1981, no jogo Donkey Kong.",
-        "Sou encanador.",
-        "No meu primeiro jogo, eu era chamado de Jumpman.",
-        "Meu grande inimigo é uma tartaruga gigante com espinhos nas costas.",
-        "Tenho bigode e sou de origem italiana.",
-        "Em 1993 ganhei um filme com atores, com Bob Hoskins no papel principal.",
-        "Entro em canos verdes.",
-        "Meu nome veio do dono de um galpão que a Nintendo alugava nos EUA.",
-        "Meu irmão, mais alto que eu, usa roupa verde.",
-        "Com uma flor, consigo soltar bolas de fogo.",
-        "Tenho um rival de roupa amarela e roxa com um W no boné.",
-        "Vivo salvando uma princesa do Reino dos Cogumelos.",
-        "Chris Pratt fez minha voz em inglês no filme animado de 2023.",
-        "Sou o mascote mais famoso da Nintendo.",
-        "Tenho um amigo dinossauro verde que me carrega nas costas.",
-        "Durante décadas, minha voz nos games foi de Charles Martinet.",
-        "Derroto inimigos pulando em cima deles.",
-        "Uso boné vermelho com a letra inicial do meu nome."
+        "Quando eu era bebê, uma cegonha me levava para um reino mágico, segundo um dos jogos.",
+        "Vivo salvando uma princesa sequestrada por um vilão.",
+        "Fiz participações como juiz de partidas de tênis e de lutas de boxe.",
+        "Pego um cogumelo e ganho o “Super” no nome.",
+        "Antes de ser encanador, eu era carpinteiro, porque meu primeiro jogo se passava numa obra.",
+        "Durante mais de 30 anos, minha voz nos games foi de Charles Martinet.",
+        "Em 1993, Bob Hoskins me interpretou num filme com atores.",
+        "Apareci pela primeira vez em 1981, num jogo com um gorila gigante.",
+        "Meu ataque mais comum é pular na cabeça dos inimigos.",
+        "No começo, meu macacão era vermelho e a camisa, azul: o contrário de hoje.",
+        "Herdei o nome do dono de um galpão que a Nintendo alugava nos Estados Unidos.",
+        "Meu boné existe para que ninguém precisasse desenhar nem animar meu cabelo.",
+        "Ganhei bigode grande para que não fosse preciso desenhar minha boca nem minhas expressões.",
+        "No meu primeiro jogo em inglês, me chamavam de Jumpman.",
+        "Sou o mascote da Nintendo.",
+        "Desde 1992, também disputo corridas de kart.",
+        "Tenho um rival chamado Wario, que já foi dublado pelo mesmo ator que eu.",
+        "Só nasci porque a Nintendo não conseguiu a licença para usar o marinheiro Popeye.",
+        "Tenho um irmão gêmeo mais alto e mais magro, que pula mais alto que eu.",
+        "Chris Pratt fez minha voz em inglês nos filmes animados."
       ],
-      "etiquetas": ["game", "personagem"]
+      "etiquetas": [
+        "game",
+        "personagem"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        }
+      ]
     },
     {
       "id": "cultura-pop-harry-potter",
       "categoria": "pessoa",
       "resposta": "Harry Potter",
       "dicas": [
-        "Fui criado pela escritora britânica J.K. Rowling.",
-        "Tenho uma cicatriz em forma de raio na testa.",
-        "Meus pais se chamavam Lílian e Tiago.",
-        "Cresci com meus tios, que me faziam dormir num armário debaixo da escada.",
+        "Meu cabelo preto vive despenteado, igualzinho ao do meu pai.",
+        "O interior da minha varinha tem uma pena da mesma ave que deu a do meu maior inimigo.",
+        "Meu padrinho se chama Sirius.",
+        "Tenho uma coruja chamada Edwiges.",
+        "Quando adulto, tenho três filhos, e os três herdam nomes de gente que já se foi na minha vida.",
+        "Apareci na cabeça de quem me criou durante um trem atrasado quatro horas, entre Manchester e Londres.",
+        "Faço aniversário no mesmo dia que quem me inventou.",
+        "Ganhei de presente de Natal uma capa que foi do meu pai e me deixa invisível.",
+        "Tenho um primo mimado e valentão, filho dos tios que me criaram.",
+        "Virei o apanhador mais jovem do meu time em um século.",
+        "Perdi meus pais ainda bebê, assassinados por um bruxo das trevas.",
+        "Depois dos filmes, ganhei uma série de TV com outro ator no meu papel.",
+        "Minha história continuou no teatro, numa peça que estreou em 2016.",
         "Meu primeiro livro saiu em 1997.",
-        "Tenho uma coruja branca chamada Edwiges.",
-        "Consigo falar a língua das cobras.",
-        "Descobri que era bruxo aos 11 anos.",
-        "Meu padrinho é Sirius Black.",
-        "Daniel Radcliffe me interpretou no cinema.",
-        "Faço aniversário em 31 de julho.",
-        "Jogo como apanhador no quadribol.",
-        "Tenho um primo mimado chamado Duda.",
-        "Estudei na Grifinória.",
-        "Minha varinha tem pena da mesma fênix que a do meu maior inimigo.",
-        "Uso óculos redondos.",
-        "Herdei do meu pai uma capa de invisibilidade.",
-        "Meu maior inimigo matou meus pais quando eu era bebê.",
-        "Casei com a Gina Weasley.",
-        "Minha história principal tem sete livros."
+        "Tirei uma espada de dentro de um chapéu para enfrentar um monstro.",
+        "Meu modelo de óculos se chama Windsor e serve para mostrar minha fragilidade.",
+        "Meus pais se chamavam Lílian e Tiago.",
+        "O ator que me fez no cinema conheceu o produtor na plateia de uma peça em Londres.",
+        "Posso conversar com cobras.",
+        "Aos onze anos, descobri o que eu era e fui estudar numa escola de magia."
       ],
-      "etiquetas": ["livro", "filme", "personagem"]
+      "etiquetas": [
+        "livro",
+        "filme",
+        "personagem"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Harry_Potter_(character)",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/J._K._Rowling",
+          "dicas": [
+            6
+          ]
+        }
+      ]
     },
     {
       "id": "cultura-pop-freddie-mercury",
       "categoria": "pessoa",
       "resposta": "Freddie Mercury",
       "dicas": [
-        "Nasci em 1946, em Zanzibar.",
-        "Fui vocalista de uma banda de rock britânica.",
+        "Aos 12 anos, montei na escola uma banda chamada The Hectics.",
+        "Minha voz ia longe: dizem que alcançava quatro oitavas.",
+        "Trabalhei carregando bagagens no aeroporto de Heathrow.",
         "Meu nome de batismo era Farrokh Bulsara.",
-        "Compus “Bohemian Rhapsody”.",
-        "Estudei num internato na Índia quando criança.",
-        "Toquei no primeiro Rock in Rio, em 1985.",
-        "Minha família era parse e seguia o zoroastrismo.",
-        "Tinha um bigode marcante nos anos 80.",
-        "Gravei “Barcelona” com a cantora de ópera Montserrat Caballé.",
-        "Rami Malek ganhou o Oscar me interpretando no cinema.",
-        "Desenhei o brasão da minha banda.",
-        "Um dia antes de morrer, anunciei publicamente que tinha aids.",
-        "Compus “We Are the Champions”.",
-        "O guitarrista da minha banda é doutor em astrofísica.",
-        "Morri em 1991, em Londres.",
-        "Cantava segurando um pedestal de microfone cortado pela metade.",
-        "Fiz um show histórico no Live Aid, em 1985.",
-        "Deixei minha casa em Londres para a ex-namorada Mary Austin.",
-        "Adorava gatos e tive vários.",
-        "O público brasileiro cantou comigo “Love of My Life” em coro."
+        "Nasci em Zanzibar, na África Oriental.",
+        "Fiz um show que entrou para a história no Live Aid, em 1985.",
+        "Levava para o palco um pedestal de microfone quebrado, só a metade de cima.",
+        "Antes da fama, vendi roupas e lenços usados numa feira de Londres.",
+        "Ganhei uma estátua à beira de um lago na Suíça.",
+        "Há um asteroide batizado em minha homenagem.",
+        "Toquei em duas noites do primeiro Rock in Rio.",
+        "No fim dos shows da última turnê, eu aparecia de manto, erguendo uma coroa dourada.",
+        "Nasci com quatro dentes a mais, e há quem ache que isso ajudava a minha voz.",
+        "Gravei um álbum inteiro com a cantora de ópera Montserrat Caballé.",
+        "Um ator ganhou o Oscar ao me interpretar no cinema.",
+        "Antes da fama, cantei num compacto lançado sob o pseudônimo Larry Lurex.",
+        "Minha família seguia o zoroastrismo, uma religião antiga da Pérsia.",
+        "Desenhei o brasão da minha banda juntando os signos dos quatro integrantes.",
+        "Compus uma música para Delilah, a minha gata favorita.",
+        "Herdei do meu pai o gosto por selos, e um álbum que fiz na infância está hoje num museu postal."
       ],
-      "etiquetas": ["música", "internacional"]
+      "etiquetas": [
+        "música",
+        "internacional"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Freddie_Mercury",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Freddie_Mercury",
+          "dicas": [
+            11
+          ]
+        }
+      ]
     },
     {
       "id": "cultura-pop-chaves",
       "categoria": "pessoa",
       "resposta": "Chaves",
       "dicas": [
-        "Fui criado pelo mexicano Roberto Gómez Bolaños.",
-        "Costumo me esconder dentro de um barril.",
-        "Meu criador também me interpretou.",
-        "Digo que fiz algo “sem querer querendo”.",
-        "Tenho oito anos de idade.",
-        "Sou um menino órfão que mora numa vila.",
-        "No Brasil, minha voz foi do dublador Marcelo Gastaldi.",
-        "Adoro sanduíche de presunto.",
-        "O Senhor Barriga cobra o aluguel na vila onde moro.",
-        "Meu programa estreou no México nos anos 70.",
-        "O Professor Girafales dá aula para mim e meus amigos.",
-        "No Brasil, meu programa passou no SBT desde os anos 80.",
-        "Uso calça com suspensórios e um gorro com abas nas orelhas.",
-        "Meu criador também inventou o Chapolin Colorado.",
-        "Vivo brigando com o Quico, filho da Dona Florinda.",
-        "Em episódios famosos, a turma da vila viaja para Acapulco.",
-        "A Chiquinha, filha do Seu Madruga, é minha amiga.",
-        "Ganhei uma versão em desenho animado nos anos 2000.",
-        "Meu bordão é “Isso, isso, isso!”.",
-        "Saí do ar no SBT em 2020 por uma disputa de direitos."
+        "Sou louco por sanduíche de presunto.",
+        "Ganhei uma versão em desenho animado em 2006.",
+        "Tenho sardas e uso calça presa por suspensórios.",
+        "Minha turma tirou férias em Acapulco, numa história em três partes que os fãs adoram.",
+        "Sou apaixonado pela Paty, sobrinha da Glória.",
+        "O número que acompanha o meu nome original veio do canal de TV mexicano que me exibia.",
+        "Cheguei à TV brasileira em 1984, pelo SBT.",
+        "O dono da vila vive cobrando um vizinho meu que deve mais de um ano de aluguel.",
+        "No Brasil, minha voz mais conhecida é a do dublador Marcelo Gastaldi.",
+        "No meio dos anos 70, meu programa chegou a reunir 350 milhões de espectadores por episódio na América Latina.",
+        "Meu boné xadrez é verde e tem protetores de orelha.",
+        "Meu primeiro quadro na TV mostrava uma disputa com um vendedor de balões num parque.",
+        "Uma vez expliquei que o barril não é a minha casa: eu moro no apartamento 8.",
+        "Tenho oito anos e sou órfão.",
+        "Meu nome verdadeiro nunca foi revelado: sempre interrompem quando vão dizê-lo.",
+        "O apelido artístico do meu criador é uma brincadeira com o nome de Shakespeare.",
+        "Meu professor é tão alto que o nome dele lembra uma girafa.",
+        "Meu criador também me interpretava, já bem adulto.",
+        "Na minha vila, a vizinha do 71 tem fama de bruxa.",
+        "Quando levo um susto, fico paralisado num ataque chamado piripaque."
       ],
-      "etiquetas": ["tv", "personagem", "internacional"]
+      "etiquetas": [
+        "tv",
+        "personagem",
+        "internacional"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Chaves_(personagem)",
+          "dicas": [
+            1,
+            3,
+            5,
+            6,
+            9,
+            11,
+            13,
+            14,
+            15,
+            18,
+            20
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/El_Chavo_animado",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/El_Chavo_del_Ocho",
+          "dicas": [
+            4,
+            7,
+            8,
+            10,
+            12,
+            17,
+            19
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Roberto_Gómez_Bolaños",
+          "dicas": [
+            16
+          ]
+        }
+      ]
     },
     {
       "id": "cultura-pop-star-wars",
       "categoria": "coisa",
       "resposta": "Star Wars",
       "dicas": [
-        "Meu primeiro filme estreou em 1977.",
-        "Tenho cavaleiros que lutam com sabres de luz.",
+        "Parte do meu primeiro filme foi gravada na Tunísia.",
+        "A respiração do meu vilão foi criada com gravações de um equipamento de mergulho.",
+        "Meu texto de abertura, que sobe pela tela, já teve seis parágrafos antes de ser encurtado.",
+        "Um cachorro chamado Indiana, um malamute do Alasca, inspirou um dos meus personagens.",
+        "Nos primeiros rascunhos, meu contrabandista mais famoso era um alienígena de pele verde.",
+        "Meu criador queria filmar “Flash Gordon” e, sem os direitos, resolveu me inventar.",
+        "Minha história pegou emprestadas passagens do filme “A Fortaleza Escondida”, de Akira Kurosawa.",
+        "Numa das minhas histórias, dois robôs fogem com planos secretos e caem num planeta deserto.",
+        "Um ator hoje famoso trabalhava como carpinteiro e consertava uma porta antes de entrar no meu elenco.",
+        "Um mestre verde e baixinho, manipulado e dublado por Frank Oz, é um dos meus personagens.",
+        "Quem fazia o vilão mascarado em cena não era o dono da voz dele.",
+        "Uma piada com uma frase minha já foi usada num anúncio que saudava Margaret Thatcher.",
+        "Minha arma mais famosa faz um zumbido característico quando é movida.",
         "John Williams compôs minha trilha sonora.",
-        "Meus filmes são numerados, e o primeiro lançado é o Episódio IV.",
-        "Fui criado por George Lucas.",
-        "Meu vilão mais famoso usa máscara preta e respira alto.",
-        "A Disney me comprou em 2012.",
-        "Harrison Ford faz o contrabandista Han Solo.",
-        "Uma das minhas frases mais famosas é “Eu sou seu pai”.",
-        "Um mestre verde e baixinho fala com as palavras fora de ordem.",
-        "Minha história se passa há muito tempo, numa galáxia muito distante.",
-        "Tenho uma estação espacial do tamanho de uma lua que destrói planetas.",
-        "Meus fãs comemoram meu dia em 4 de maio.",
-        "Meus robôs famosos são um dourado e outro azul e branco.",
-        "Minha trilogia que conta o passado começou em 1999.",
-        "Minha princesa usa um penteado com dois coques nas laterais.",
-        "Tenho uma série chamada “The Mandalorian”.",
-        "O herói da minha primeira trilogia é um jovem de um planeta desértico.",
-        "Um dos meus personagens é um wookiee peludo chamado Chewbacca.",
-        "Meus heróis usam uma energia chamada Força, que tem um lado sombrio."
+        "O rosto de um dos meus mestres foi inspirado em parte no de Albert Einstein.",
+        "Meu primeiro filme estreou em 1977.",
+        "Em 2012, a Disney comprou a empresa do meu criador.",
+        "Antes do nome atual, o sobrenome do meu herói era algo como “matador de estrelas”, em inglês.",
+        "Os cabos das minhas armas mais famosas foram feitos com peças de flash de máquinas fotográficas antigas.",
+        "Uma das minhas séries se chama “The Mandalorian”."
       ],
-      "etiquetas": ["filme", "franquia"]
+      "etiquetas": [
+        "filme",
+        "franquia"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+          "dicas": [
+            1,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            14,
+            16,
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Darth_Vader",
+          "dicas": [
+            2,
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Chewbacca",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Yoda",
+          "dicas": [
+            10,
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Wars_Day",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Lightsaber",
+          "dicas": [
+            13,
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Wars",
+          "dicas": [
+            17,
+            20
+          ]
+        }
+      ]
     },
     {
       "id": "cultura-pop-pokemon",
       "categoria": "coisa",
       "resposta": "Pokémon",
       "dicas": [
-        "Comecei em 1996, no Japão, com dois jogos para Game Boy.",
-        "Meu mascote é um rato elétrico amarelo.",
-        "Fui criado por Satoshi Tajiri.",
-        "Minhas criaturas são guardadas em bolas vermelhas e brancas.",
-        "Minha ideia veio do gosto do meu criador por colecionar insetos.",
-        "No começo, eu tinha 151 criaturas.",
-        "O Professor Carvalho entrega a primeira criatura ao jogador.",
-        "Meus jogos costumam sair em duplas, com versões de nomes diferentes.",
+        "Uma das inspirações do meu criador foi Ultraseven, um seriado japonês de herói que ele via na infância.",
+        "Meu projeto se chamava “Capsule Monsters”, mas não conseguiram registrar a marca.",
+        "Um episódio do meu desenho, em 1997, levou centenas de crianças japonesas ao hospital.",
+        "Meu criador antes publicava uma revista amadora sobre videogames chamada “Game Freak”.",
+        "No meu desenho, um trio de vilões vive tentando roubar criaturas raras.",
+        "Meu lema em inglês manda capturar todos.",
+        "Em 2019 ganhei um filme com atores em que Ryan Reynolds dá voz a um detetive.",
+        "Meu desenho acompanhou por muitos anos um garoto chamado Ash.",
+        "Meus dois primeiros jogos traziam 151 criaturas.",
+        "Em 2014, meu mascote foi um dos símbolos da seleção do Japão na Copa do Mundo.",
+        "Comecei no portátil Game Boy, da Nintendo.",
+        "Os primeiros jogos saíram em 1996, em duas versões: uma vermelha e uma verde.",
+        "Meu mascote solta choques elétricos.",
         "Em 2016 virei febre num jogo de celular de realidade aumentada.",
-        "A Equipe Rocket vive tentando roubar o mascote do protagonista.",
-        "Meus jogos principais são feitos pela Game Freak.",
-        "O protagonista do meu desenho é o Ash, que sonha em ser mestre.",
-        "Um episódio meu de 1997 causou convulsões em crianças japonesas.",
-        "Minhas criaturas evoluem para formas mais fortes.",
-        "Tenho um jogo de cartas colecionáveis.",
-        "Ryan Reynolds fez a voz de um detetive meu num filme de 2019.",
-        "Minhas criaturas têm tipos como fogo, água e planta.",
+        "Minhas criaturas são capturadas com uma bola arremessada.",
+        "Tenho um jogo de cartas colecionáveis, um dos primeiros desse tipo no Japão.",
+        "Quem desenhou meu mascote estava fascinada por esquilos na época.",
         "Sou considerado a franquia de mídia que mais faturou no mundo.",
-        "Meu desenho estreou no Japão em 1997.",
-        "Meu lema em inglês é “Gotta catch 'em all”."
+        "A ideia nasceu das lembranças do meu criador caçando insetos quando menino.",
+        "A criatura secreta Mew só foi distribuída no começo a ganhadores de uma promoção de revista."
       ],
-      "etiquetas": ["game", "anime", "franquia"]
+      "etiquetas": [
+        "game",
+        "anime",
+        "franquia"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pokémon",
+          "dicas": [
+            1,
+            2,
+            4,
+            6,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Dennō_Senshi_Porygon",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pokémon_(TV_series)",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Detective_Pikachu_(film)",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pikachu",
+          "dicas": [
+            10,
+            17
+          ]
+        }
+      ]
     },
     {
       "id": "cultura-pop-titanic",
       "categoria": "coisa",
       "resposta": "Titanic (o filme)",
       "dicas": [
-        "Estreei nos cinemas em 1997.",
-        "Leonardo DiCaprio e Kate Winslet são meus protagonistas.",
-        "Fui dirigido por James Cameron.",
-        "Ganhei 11 Oscars, incluindo o de melhor filme.",
-        "Minha história é sobre um navio que afundou em 1912.",
-        "Fui o filme de maior bilheteria da história até 2010.",
-        "Céline Dion canta minha música tema.",
-        "Um colar com um diamante azul é central na minha trama.",
-        "Tenho uma cena famosa de braços abertos na proa de um navio.",
-        "O protagonista ganha a passagem numa partida de pôquer.",
+        "No fim, uma senhora idosa joga no mar uma joia valiosíssima.",
+        "Meu mocinho ganha as passagens numa partida de pôquer.",
+        "Conto o amor entre duas pessoas de classes sociais bem diferentes.",
+        "Conta-se que Harrison Ford avisou o estúdio: se me lançassem perto do filme dele, nunca mais trabalharia lá.",
         "Tenho mais de três horas de duração.",
-        "Minha música tema é “My Heart Will Go On”.",
-        "O noivo rico da protagonista é o vilão da história.",
-        "Meu final tem uma porta boiando que rende debate até hoje.",
-        "O casal se conhece quando ele a impede de se jogar da popa.",
-        "Meu diretor mergulhou até os destroços reais para filmar.",
-        "A protagonista posa para ele desenhá-la.",
-        "No final, a protagonista idosa joga o colar no mar.",
-        "O casal principal é de classes sociais bem diferentes.",
-        "Uma banda continua tocando enquanto o navio afunda."
+        "Minha atriz principal mandou ao diretor uma rosa para conseguir o papel.",
+        "Num cemitério do Canadá há um túmulo com a inicial e o sobrenome do meu mocinho, que é um personagem inventado.",
+        "Um astrofísico reclamou que meu céu estrelado estava errado, e a cena foi refeita.",
+        "Ganhei 11 Oscars, entre eles o de melhor filme.",
+        "Para eu não ser cortado, meu diretor abriu mão do salário de 8 milhões de dólares.",
+        "Ao inundar um dos cenários, a cachoeira arrancou a escadaria principal das bases, sem ferir ninguém.",
+        "Fui a maior bilheteria da história do cinema por doze anos.",
+        "As filmagens começaram com mergulhos de verdade até um naufrágio no fundo do Atlântico.",
+        "Meu diretor me vendeu ao estúdio como um \"Romeu e Julieta\" em alto-mar.",
+        "Meu diretor não queria canções, e minha música tema foi composta em segredo.",
+        "Fui escrito e dirigido por James Cameron.",
+        "O desenho que o mocinho faz da mocinha foi feito, na verdade, pelo meu diretor.",
+        "Uma noite, alguém colocou droga na sopa da equipe e mais de 50 pessoas foram parar no hospital.",
+        "Meu casal se conhece quando ele a impede de se jogar no mar.",
+        "No lançamento em VHS, precisei ser dividido em duas fitas."
       ],
-      "etiquetas": ["filme", "internacional"]
+      "etiquetas": [
+        "filme",
+        "internacional"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Titanic_(1997_film)",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        }
+      ]
     },
     {
       "id": "cultura-pop-friends",
       "categoria": "coisa",
       "resposta": "Friends",
       "dicas": [
-        "Estreei na TV americana em 1994.",
-        "Sou uma série de comédia sobre seis jovens em Nova York.",
-        "Passava na emissora NBC.",
-        "Meus personagens vivem num café chamado Central Perk.",
-        "Tenho dez temporadas.",
-        "Jennifer Aniston faz a Rachel.",
-        "Minha música tema é “I'll Be There for You”, do The Rembrandts.",
-        "Um dos meus personagens é paleontólogo.",
-        "Fiquei no ar até 2004.",
-        "Uma frase famosa minha é “Nós estávamos dando um tempo!”.",
+        "Chrissie Hynde, da banda Pretenders, ajudou a compor uma música sobre um gato fedido para mim.",
+        "Nas duas últimas temporadas, cada um dos protagonistas ganhava um milhão de dólares por episódio.",
+        "Tive dez temporadas, de 1994 a 2004.",
+        "Um pato e um pintinho de estimação fazem parte do meu elenco de apoio.",
+        "Tive 62 indicações ao Emmy do horário nobre, mas ganhei só seis.",
+        "Um dos meus protagonistas é paleontólogo e outra é chef de cozinha.",
+        "Um corte de cabelo lançado por mim foi copiado por mulheres no mundo todo.",
         "Meus episódios têm títulos que começam com “Aquele…”.",
-        "Brad Pitt fez uma participação especial.",
-        "A Monica é chef de cozinha.",
-        "Nas últimas temporadas, o elenco ganhava um milhão de dólares por episódio.",
-        "A Phoebe canta uma música sobre um gato fedorento.",
-        "O corte de cabelo da Rachel virou moda.",
-        "Joey e Chandler criam um pato e uma galinha no apartamento.",
-        "Em 2021 tive um especial de reencontro do elenco.",
-        "Um sofá laranja no café é marca registrada minha.",
-        "Matthew Perry, que fazia o Chandler, morreu em 2023."
+        "Em 2021 meu elenco se reuniu num programa especial.",
+        "O roteirista Richard Curtis acusou meus autores de copiar a piada do peru enfiado na cabeça.",
+        "Minha música de abertura é de uma banda chamada The Rembrandts.",
+        "Acompanho um grupo de seis jovens, na faixa dos 20 e 30 anos, que vive em Nova York.",
+        "Antes de ganhar o nome definitivo, meu projeto se chamava “Insomnia Cafe”, o café da insônia.",
+        "Um vizinho do prédio da frente, que vive pelado com a cortina aberta, rende muitas piadas para mim.",
+        "O estúdio onde fui gravada foi rebatizado com o meu nome depois do último episódio.",
+        "Um dos meus protagonistas vive repetindo que “estavam dando um tempo”.",
+        "O garçom que aparece em todas as minhas temporadas fala holandês.",
+        "Num café, meus personagens vivem ocupando um sofá laranja.",
+        "Minha abertura foi filmada dentro de uma fonte.",
+        "Brad Pitt apareceu em mim como um convidado que odiava a personagem da própria esposa na época."
       ],
-      "etiquetas": ["série", "internacional"]
+      "etiquetas": [
+        "série",
+        "internacional"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Smelly_Cat",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Friends",
+          "dicas": [
+            2,
+            3,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_Friends_and_Joey_characters",
+          "dicas": [
+            4,
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Rachel",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_One_with_the_Rumor",
+          "dicas": [
+            20
+          ]
+        }
+      ]
     },
     {
       "id": "cultura-pop-minecraft",
       "categoria": "coisa",
       "resposta": "Minecraft",
       "dicas": [
-        "Fui criado pelo sueco Markus Persson, o Notch.",
-        "Meu mundo inteiro é feito de blocos.",
-        "Minha primeira versão pública saiu em 2009.",
-        "Meu inimigo verde mais famoso explode quando chega perto.",
-        "Sou desenvolvido pelo estúdio Mojang.",
-        "A Microsoft comprou meu estúdio em 2014 por 2,5 bilhões de dólares.",
-        "Meu personagem padrão se chama Steve.",
-        "Existe em mim uma dimensão infernal chamada Nether.",
-        "Sou o jogo mais vendido da história.",
-        "Tenho um modo criativo e um modo sobrevivência.",
-        "Em 2025 ganhei um filme com Jack Black.",
-        "Meu chefão final é um dragão.",
-        "Faço portais com blocos de obsidiana.",
-        "À noite aparecem zumbis e esqueletos.",
-        "Uso uma mesa de trabalho para criar ferramentas.",
-        "Tenho uma edição educacional usada em escolas.",
-        "Meus aldeões fazem trocas usando esmeraldas.",
-        "A trilha sonora calma da minha versão original é do músico C418.",
-        "Meus mundos são gerados e quase infinitos.",
-        "Uma picareta de diamante é das melhores ferramentas que tenho."
+        "Um dos meus monstros se teletransporta e consegue pegar e colocar blocos.",
+        "O chiado do meu monstro explosivo era um som provisório de palito de fósforo que acabou ficando.",
+        "Meu criador é um sueco conhecido como Notch.",
+        "Tenho uma edição feita para salas de aula.",
+        "A Lego chegou a pensar em comprar a minha empresa, mas desistiu.",
+        "Em 2023, eu já tinha passado de 300 milhões de cópias vendidas.",
+        "Minha primeira versão se chamava “Cave Game” e só tinha grama e pedra.",
+        "Meu mundo é gerado automaticamente conforme você explora.",
+        "Meu chefe mais famoso é um dragão que guarda uma ilha num vazio sem fundo.",
+        "Quem fez minha trilha sonora original foi um músico alemão conhecido como C418.",
+        "À noite, zumbis e esqueletos são um problema.",
+        "Um dos meus monstros nasceu de um erro de programação na hora de fazer um porco.",
+        "Tenho um modo de sobrevivência, em que é preciso aguentar os perigos.",
+        "Meus aldeões fazem negócios usando esmeraldas.",
+        "O visual de blocos foi muito influenciado por um jogo de mineração chamado Infiniminer.",
+        "Em 2025, virei filme.",
+        "A Microsoft pagou 2,5 bilhões de dólares pelo meu estúdio.",
+        "Junte madeira e pedra para fabricar objetos: é assim que se começa em mim.",
+        "Tenho uma dimensão infernal cheia de lava, onde se entra por um portal de obsidiana.",
+        "Meus personagens padrão mais conhecidos são Steve e Alex."
       ],
-      "etiquetas": ["game"]
+      "etiquetas": [
+        "game"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Minecraft",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Creeper_(Minecraft)",
+          "dicas": [
+            12
+          ]
+        }
+      ]
     },
     {
       "id": "cultura-pop-turma-da-monica",
       "categoria": "coisa",
       "resposta": "Turma da Mônica",
       "dicas": [
-        "Fui criada por Mauricio de Sousa.",
-        "Minha protagonista é dentuça e baixinha.",
-        "Comecei com tirinhas do cachorro Bidu, em 1959.",
-        "Um dos meninos troca o R pelo L quando fala.",
-        "Meus personagens moram no bairro do Limoeiro.",
-        "Minha protagonista usa vestido vermelho.",
-        "A Magali adora comer melancia.",
-        "Tenho uma versão adolescente em estilo mangá.",
-        "O Cascão tem medo de água e não toma banho.",
+        "Ganhei uma versão adolescente em estilo mangá.",
+        "Um dos meus personagens não gosta de tomar banho e adora sujeira.",
+        "Em 2008, minha protagonista foi nomeada embaixadora do turismo brasileiro.",
+        "Um menino caipira que vive numa fazenda no interior também faz parte do meu universo.",
+        "Um dos meus meninos ganhou o apelido que o pai do meu criador deu a um garoto de cabelo espetado.",
+        "A menina que manda em mim entrou em 1963, depois de reclamarem da falta de mulheres.",
+        "Um dos meus meninos troca o R pelo L quando fala.",
+        "Tenho gibis e produtos licenciados em dezenas de países.",
+        "Em 2019, ganhei um filme com atores chamado “Laços”.",
+        "Meu primeiro cachorro foi inspirado num bicho de estimação do meu criador chamado Cuíca.",
         "Minha protagonista foi inspirada numa filha do meu criador.",
-        "Ganhei um filme com atores em 2019, chamado “Laços”.",
-        "O Cebolinha vive bolando planos infalíveis.",
-        "Minha protagonista bate nos meninos com um coelho de pelúcia azul.",
-        "O Cascão tem um porquinho de estimação chamado Chovinista.",
-        "O Cebolinha tem só cinco fios de cabelo.",
-        "Meus gibis já saíram pelas editoras Abril, Globo e Panini.",
-        "O Chico Bento, que vive na roça, é do mesmo criador.",
-        "Meu criador nasceu em Santa Isabel, no interior de São Paulo.",
-        "O Anjinho e o Franjinha também fazem parte de mim.",
-        "O coelhinho da protagonista se chama Sansão."
+        "Uma das minhas meninas tem a melancia como comida preferida.",
+        "Meus gibis já passaram pelas editoras Abril, Globo e Panini.",
+        "Meu criador começou a carreira como repórter policial.",
+        "O coelho azul da minha protagonista era amarelo no começo.",
+        "Já tive um parque temático dentro de um shopping de São Paulo.",
+        "Nasci em 1959, em tirinhas de jornal estreladas por um cachorro e seu dono.",
+        "Meu bairro foi inspirado num bairro de verdade, o Cambuí, em Campinas.",
+        "Um dos meus personagens tem um porco de estimação chamado Chovinista.",
+        "Do meu criador também saíram o Piteco, o Astronauta e o Horácio."
       ],
-      "etiquetas": ["quadrinhos", "nacional"]
+      "etiquetas": [
+        "quadrinhos",
+        "nacional"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Turma_da_Mônica",
+          "dicas": [
+            1,
+            4,
+            6,
+            8,
+            9,
+            10,
+            13,
+            16,
+            17,
+            18,
+            20
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cascão",
+          "dicas": [
+            2,
+            19
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Mônica_(personagem)",
+          "dicas": [
+            3,
+            11,
+            15
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cebolinha_(personagem)",
+          "dicas": [
+            5,
+            7
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Magali",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Mauricio_de_Sousa",
+          "dicas": [
+            14
+          ]
+        }
+      ]
     },
     {
       "id": "cultura-pop-os-simpsons",
       "categoria": "coisa",
       "resposta": "Os Simpsons",
       "dicas": [
-        "Fui criado por Matt Groening.",
-        "Minha família tem a pele amarela.",
-        "Comecei como curtas no programa de Tracey Ullman.",
-        "O pai trabalha numa usina nuclear.",
-        "Estreei como série própria em 1989.",
-        "A mãe tem um cabelo azul enorme.",
-        "Sou a série roteirizada mais longa do horário nobre americano.",
-        "Dizem que eu já previ o futuro várias vezes.",
-        "O dono da usina é o Sr. Burns.",
-        "Minha família mora em Springfield.",
-        "Ganhei um filme para o cinema em 2007.",
+        "Meus personagens viraram amarelos por decisão de uma colorista.",
+        "Estreei como série própria em dezembro de 1989.",
+        "O penteado da mãe foi inspirado no filme “A Noiva de Frankenstein”.",
+        "O pai vive apertando o pescoço do filho quando perde a paciência.",
+        "A cada abertura, o menino escreve uma frase diferente no quadro-negro.",
+        "O “D'oh!” do pai entrou para o dicionário Oxford.",
+        "O cachorro da família foi abandonado pelo dono por chegar em último numa corrida de galgos.",
+        "Minha cidade tem o mesmo nome de uma cidade do Oregon que inspirou meu criador.",
+        "O cabelo azul da mãe escondia, no plano original, um par de orelhas de coelho.",
+        "O pai trabalha como inspetor de segurança numa usina nuclear.",
+        "Meu criador deu aos personagens os nomes de parentes dele.",
         "A filha do meio toca saxofone.",
-        "A família tem um galgo chamado Ajudante de Papai Noel.",
-        "O pai adora rosquinha e cerveja Duff.",
-        "Um episódio meu no Rio de Janeiro irritou autoridades brasileiras.",
-        "O bebê da família vive com uma chupeta na boca.",
-        "Na minha abertura, o filho escreve frases de castigo no quadro.",
-        "A Disney virou minha dona em 2019, com a compra da Fox.",
-        "Meus personagens têm quatro dedos em cada mão.",
-        "O pai grita “D'oh!” quando algo dá errado."
+        "O bebê da casa vive chupando chupeta.",
+        "Comecei como curtas dentro do programa de Tracey Ullman.",
+        "Dizem que prevejo o futuro: já mostrei Donald Trump como ex-presidente.",
+        "Sou a série roteirizada há mais tempo no horário nobre americano.",
+        "Ganhei um filme para o cinema em 2007.",
+        "Em 2000, a família ganhou uma estrela na Calçada da Fama.",
+        "Meu criador inventou minha família enquanto esperava na recepção para uma reunião.",
+        "Um órgão de turismo do Rio de Janeiro ameaçou processar minha emissora por um episódio."
       ],
-      "etiquetas": ["série", "animação", "internacional"]
+      "etiquetas": [
+        "série",
+        "animação",
+        "internacional"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Simpsons",
+          "dicas": [
+            1,
+            2,
+            5,
+            6,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Marge_Simpson",
+          "dicas": [
+            3,
+            9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Homer_Simpson",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Santa's_Little_Helper",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Blame_It_on_Lisa",
+          "dicas": [
+            20
+          ]
+        }
+      ]
     },
     {
       "id": "cultura-pop-hollywood",
       "categoria": "lugar",
       "resposta": "Hollywood",
       "dicas": [
-        "Fico em Los Angeles, na Califórnia.",
-        "Tenho um letreiro branco gigante num morro.",
-        "Meu letreiro foi criado em 1923 como propaganda de loteamento.",
-        "Tenho uma calçada com estrelas que levam nomes de famosos.",
-        "Já fui uma cidade própria, antes de me juntar a Los Angeles em 1910.",
+        "Quem me batizou ouviu o nome de uma conhecida, dona de uma propriedade em Illinois chamada assim.",
+        "No começo, meu letreiro piscava com cerca de 4 mil lâmpadas.",
+        "Em 1903, virei um município independente.",
         "Meu nome virou sinônimo do cinema americano.",
-        "Meu letreiro, no Monte Lee, tinha no começo quatro letras a mais.",
-        "A cerimônia do Oscar acontece num teatro meu.",
-        "Tenho um cinema com marcas de mãos e pés de estrelas no cimento.",
-        "Sou um bairro, não uma cidade independente.",
-        "O primeiro estúdio de cinema dentro de mim abriu em 1911.",
-        "Artistas do mundo todo se mudam para cá atrás da fama.",
-        "Os estúdios da Paramount ficam dentro de mim.",
-        "O Observatório Griffith fica bem perto de mim.",
-        "As estrelas da minha calçada são rosadas, com bordas de latão.",
-        "Tenho um bulevar famoso cheio de turistas.",
-        "Tenho um museu de cera da Madame Tussauds.",
-        "Fico no sul da Califórnia, perto do Oceano Pacífico.",
-        "O filme “Cantando na Chuva” mostra meus estúdios na chegada do cinema falado.",
-        "Meu nome é uma palavra em inglês que junta uma planta e madeira."
+        "Em 1910, o diretor D. W. Griffith foi o primeiro a rodar um filme aqui.",
+        "Um cinema em estilo chinês, aberto em 1927, é um dos meus cartões-postais.",
+        "O roqueiro Alice Cooper pagou uma letra do meu letreiro em memória do comediante Groucho Marx.",
+        "Sou um bairro de Los Angeles.",
+        "Em um cinema meu, artistas deixam as marcas das mãos e dos pés no cimento.",
+        "A Paramount, um dos grandes estúdios de cinema, tem instalações dentro de mim.",
+        "Abri mão de ser uma cidade, em 1910, em boa parte para garantir abastecimento de água.",
+        "Nas minhas calçadas há placas redondas que homenageiam o pouso na Lua.",
+        "Meu letreiro tinha quatro letras a mais, retiradas em 1949.",
+        "Em 2002, o Oscar passou a ser entregue num teatro construído aqui.",
+        "As estrelas das minhas calçadas são cor-de-rosa coral, com borda de latão.",
+        "O dono da revista Playboy doou a última parcela para salvar o terreno em volta do meu letreiro.",
+        "Em 1904, meus eleitores votaram para proibir a venda de bebida alcoólica.",
+        "A gravadora Capitol Records tem um prédio famoso nas minhas redondezas.",
+        "Tenho uma calçada com mais de duas mil estrelas com nomes de famosos.",
+        "Por aqui, a homenagem ao boxeador Muhammad Ali fica na parede, para ninguém pisar."
       ],
-      "etiquetas": ["cinema", "estados unidos"]
+      "etiquetas": [
+        "cinema",
+        "estados unidos"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hollywood,_Los_Angeles",
+          "dicas": [
+            1,
+            3,
+            4,
+            5,
+            8,
+            10,
+            11,
+            14,
+            17,
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Hollywood_Sign",
+          "dicas": [
+            2,
+            7,
+            13,
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/TCL_Chinese_Theatre",
+          "dicas": [
+            6,
+            9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Hollywood_Walk_of_Fame",
+          "dicas": [
+            12,
+            15,
+            19,
+            20
+          ]
+        }
+      ]
     },
     {
       "id": "cultura-pop-gotham-city",
       "categoria": "lugar",
       "resposta": "Gotham City",
       "dicas": [
-        "Sou uma cidade fictícia dos quadrinhos.",
-        "Sou protegida por um herói vestido de morcego.",
-        "Pertenço ao universo da DC.",
-        "Meu nome já era apelido de Nova York muito antes dos quadrinhos.",
-        "O Coringa é um dos criminosos que me aterrorizam.",
-        "O comissário Gordon comanda a minha polícia.",
-        "Tenho um asilo para criminosos insanos chamado Arkham.",
-        "Um sinal com o desenho de um morcego no céu chama o meu herói.",
-        "O Duas-Caras foi promotor público aqui.",
-        "Sou a cidade natal de Bruce Wayne.",
-        "Sou conhecida por ser escura, chuvosa e violenta.",
-        "Os pais do meu herói foram mortos num beco daqui.",
-        "O Pinguim e o Charada agem nas minhas ruas.",
-        "No filme de 2012, Bane me isola do resto do mundo.",
-        "Metrópolis, a cidade do Superman, fica no mesmo universo que eu.",
-        "Uma série de TV de 2014 mostra o Gordon aqui, ainda como detetive.",
-        "A Mulher-Gato circula pelos meus telhados.",
-        "Heath Ledger aterrorizou meus moradores num filme de 2008.",
-        "Um garoto-prodígio ajuda a me proteger.",
-        "O mordomo Alfred trabalha numa mansão nos meus arredores."
+        "O Coringa dos filmes de 2019 e 2024 saiu das minhas ruas.",
+        "Um diretor me definiu como um inferno que rompeu o asfalto e cresceu.",
+        "Christopher Nolan se inspirou em Chicago para me retratar.",
+        "Numa história em quadrinhos, o governo me isolou do resto do país depois de um terremoto.",
+        "Quem comanda a minha polícia nas histórias é um tal comissário Gordon.",
+        "Meu nome vem de uma vila inglesa famosa por moradores que se fingiam de bobos.",
+        "Nos quadrinhos, costumo ficar no estado de Nova Jersey.",
+        "Uma série de TV com o meu nome foi gravada em Nova York.",
+        "Um desenhista de produção ganhou o Oscar por criar minha aparência num filme de 1989.",
+        "Metrópolis, a cidade do Superman, às vezes aparece como minha vizinha.",
+        "Fui inventada nos quadrinhos da DC.",
+        "Meu criador bateu o olho numa joalheria na lista telefônica de Nova York e decidiu o meu nome.",
+        "Conta-se que fui fundada em 1635 por um mercenário norueguês.",
+        "O Pinguim é um dos chefões que agem nas minhas ruas.",
+        "Há quem diga que Metrópolis é Nova York de dia e que eu sou Nova York de noite.",
+        "Nos meus telhados e becos circulam a Mulher-Gato e a Batgirl.",
+        "Dirigíveis costumam sobrevoar os meus prédios.",
+        "Tenho um asilo para criminosos chamado Arkham.",
+        "Tenho uma penitenciária chamada Blackgate.",
+        "Um escritor do século 19 foi o primeiro a usar meu nome como apelido de Nova York."
       ],
-      "etiquetas": ["quadrinhos", "filme", "ficção"]
+      "etiquetas": [
+        "quadrinhos",
+        "filme",
+        "ficção"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gotham_City",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/James_Gordon_(character)",
+          "dicas": [
+            5
+          ]
+        }
+      ]
     },
     {
       "id": "cultura-pop-fenda-do-biquini",
       "categoria": "lugar",
       "resposta": "Fenda do Biquíni",
       "dicas": [
-        "Sou uma cidade no fundo do mar.",
-        "Meu morador mais famoso mora num abacaxi.",
-        "Fico num desenho animado da Nickelodeon.",
-        "Meu desenho foi criado por Stephen Hillenburg.",
-        "O Siri Cascudo é o restaurante mais famoso daqui.",
-        "Meu criador era biólogo marinho.",
-        "Estreei na TV em 1999.",
-        "O dono do restaurante mais famoso daqui é um caranguejo pão-duro.",
-        "Uma esquilo do Texas mora aqui, dentro de uma cúpula de ar.",
-        "Uma estrela-do-mar rosa mora debaixo de uma pedra.",
-        "O Plankton vive tentando roubar a receita secreta de um hambúrguer.",
-        "Meus moradores dirigem barcos como se fossem carros.",
-        "A Sra. Puff dá aulas de direção de barco aqui.",
-        "Meu nome faz referência a um atol do Pacífico onde houve testes nucleares.",
-        "Um vizinho rabugento daqui toca clarinete.",
-        "Meu desenho ganhou o primeiro filme para o cinema em 2004.",
-        "Dois super-heróis idosos moram aqui: Homem-Sereia e Mexilhãozinho.",
-        "Perto daqui há um campo cheio de águas-vivas.",
-        "Um caracol de estimação daqui mia como gato.",
-        "Meu morador amarelo e quadrado trabalha como cozinheiro."
+        "A escola de direção daqui tem um farol afundado na pista.",
+        "Muitos prédios meus são feitos de chaminés de navio.",
+        "Um vizinho rabugento daqui mora numa cabeça de pedra igual às da Ilha de Páscoa.",
+        "Já fui levada aos palcos num musical da Broadway.",
+        "Uma moradora daqui é um esquilo do Texas que vive numa cúpula de vidro cheia de ar.",
+        "A praia da moda daqui é uma lagoa de salmoura dentro do próprio mar.",
+        "Um vilão minúsculo, de um olho só, vive tentando roubar uma receita secreta daqui.",
+        "Dois super-heróis aposentados que moram aqui tiveram as vozes de Ernest Borgnine e Tim Conway.",
+        "Meus moradores andam por aí em barcos que fazem o papel de carros.",
+        "Um caracol de estimação daqui mia como um gato.",
+        "Um morador daqui é uma estrela-do-mar rosa que dorme debaixo de uma pedra.",
+        "Um álbum de 1997 da banda Ween, com temas do mar, ajudou a inspirar o meu criador.",
+        "Em frente à lanchonete de sucesso fica uma rival quase sempre vazia, que serve isca de peixe.",
+        "No meu céu, no lugar das nuvens, há flores parecidas com as de uma camisa havaiana.",
+        "Meu nome lembra um atol do Pacífico onde houve testes nucleares.",
+        "Em 2024, uma transmissão do Super Bowl foi apresentada como se viesse de mim.",
+        "Perto daqui há um campo onde se caçam águas-vivas.",
+        "Meu morador mais famoso trabalha como chapeiro numa lanchonete.",
+        "Meu criador ensinava biologia marinha antes de me desenhar.",
+        "Um comerciante pão-duro daqui tem uma filha adolescente que é uma baleia."
       ],
-      "etiquetas": ["desenho", "ficção"]
+      "etiquetas": [
+        "desenho",
+        "ficção"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SpongeBob_SquarePants",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        }
+      ]
     },
     {
       "id": "cultura-pop-1985",
       "categoria": "ano",
       "resposta": "1985",
       "dicas": [
-        "Neste ano aconteceu o primeiro Rock in Rio.",
-        "Neste ano estreou “De Volta para o Futuro”.",
+        "Neste ano estreou uma novela da Globo que a censura tinha barrado dez anos antes.",
+        "Neste ano estreou um filme em que um carro esportivo vira máquina do tempo.",
+        "Neste ano as tirinhas do garoto Calvin e do tigre Haroldo saíram pela primeira vez.",
+        "Neste ano Mikhail Gorbachev assumiu o comando da União Soviética.",
+        "Neste ano um terremoto devastou a Cidade do México.",
+        "Neste ano foi registrado o symbolics.com, o mais antigo endereço “.com” de uma lista dos ainda ativos.",
+        "Neste ano a Coca-Cola mudou a receita e, em menos de três meses, teve de trazer a antiga de volta.",
+        "Neste ano cientistas anunciaram a descoberta do buraco na camada de ozônio sobre a Antártida.",
+        "Neste ano dois shows gigantes, em Londres e na Filadélfia, arrecadaram dinheiro contra a fome na Etiópia.",
+        "Neste ano um vulcão na Colômbia matou mais de vinte mil pessoas, soterrando a cidade de Armero.",
+        "Neste ano um alemão de 17 anos se tornou o campeão mais jovem do torneio masculino de Wimbledon.",
         "Neste ano a Microsoft lançou a primeira versão do Windows.",
-        "Neste ano o Live Aid reuniu grandes artistas em Londres e na Filadélfia.",
-        "Neste ano nasceu o jogador Cristiano Ronaldo.",
-        "Neste ano foi lançada a música “We Are the World”.",
-        "Neste ano a Globo estreou a novela “Roque Santeiro”.",
-        "Neste ano foi encontrado o naufrágio do Titanic.",
-        "Neste ano estreou “Os Goonies”.",
-        "Neste ano um civil voltou a ocupar a presidência do Brasil, após a ditadura.",
-        "Neste ano “Take On Me”, do a-ha, chegou ao topo das paradas dos EUA.",
-        "Neste ano foi lançado no Japão o primeiro “Super Mario Bros.”.",
-        "Neste ano Tancredo Neves foi eleito presidente, mas morreu antes da posse.",
-        "Neste ano estreou “Rocky IV”.",
-        "Neste ano a Coca-Cola mudou sua fórmula e voltou atrás em poucos meses.",
-        "Neste ano nasceu o cantor Bruno Mars.",
-        "Neste ano o videogame NES, da Nintendo, chegou aos Estados Unidos.",
-        "Neste ano estreou “A Cor Púrpura”, de Steven Spielberg.",
-        "Neste ano estreou “Mad Max: Além da Cúpula do Trovão”, com Tina Turner.",
-        "Neste ano morreu o ator Rock Hudson."
+        "Neste ano chegou às lojas o primeiro “Super Mario Bros.”.",
+        "Neste ano o presidente eleito do Brasil adoeceu na véspera da posse e nunca assumiu.",
+        "Neste ano aconteceu a primeira WrestleMania, no Madison Square Garden.",
+        "Neste ano o primeiro Rock in Rio reuniu mais de um milhão de pessoas.",
+        "Neste ano vários países europeus assinaram o acordo de Schengen, para acabar com o controle de fronteiras.",
+        "Neste ano dezenas de astros gravaram juntos “We Are the World”.",
+        "Neste ano foi descoberta uma molécula de carbono com o formato de uma bola de futebol.",
+        "Neste ano os destroços do Titanic foram finalmente encontrados no fundo do mar."
       ],
-      "etiquetas": ["anos 80", "música", "filme"]
+      "etiquetas": [
+        "anos 80",
+        "música",
+        "filme"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Roque_Santeiro",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Back_to_the_Future",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Calvin_and_Hobbes",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1985",
+          "dicas": [
+            4,
+            5,
+            8,
+            9,
+            10,
+            13,
+            14,
+            17,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/.com",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/New_Coke",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Boris_Becker",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Windows_1.0",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/WrestleMania_I",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Rock_in_Rio_(1985)",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/We_Are_the_World",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Buckminsterfullerene",
+          "dicas": [
+            19
+          ]
+        }
+      ]
     },
     {
       "id": "cultura-pop-1994",
       "categoria": "ano",
       "resposta": "1994",
       "dicas": [
-        "Neste ano estreou “O Rei Leão”.",
-        "Neste ano a Sony lançou o primeiro PlayStation, no Japão.",
-        "Neste ano o Brasil ganhou o tetra da Copa do Mundo, nos EUA.",
-        "Neste ano morreu o vocalista do Nirvana, Kurt Cobain.",
-        "Neste ano “Pulp Fiction” ganhou a Palma de Ouro em Cannes.",
-        "Neste ano estreou “Forrest Gump”.",
-        "Neste ano Ayrton Senna morreu em Ímola.",
-        "Neste ano o Oasis lançou seu primeiro álbum.",
-        "Neste ano foi lançado o Plano Real.",
-        "Neste ano Jim Carrey estrelou “O Máskara”.",
-        "Neste ano foi fundada a Amazon.",
-        "Neste ano estreou “Um Sonho de Liberdade”.",
-        "Neste ano o Green Day lançou o álbum “Dookie”.",
-        "Neste ano Fernando Henrique Cardoso foi eleito presidente.",
-        "Neste ano estreou “Velocidade Máxima”, com Keanu Reeves.",
-        "Neste ano Nelson Mandela se tornou presidente da África do Sul.",
-        "Neste ano Michael Jackson se casou com Lisa Marie Presley.",
-        "Neste ano o Eurotúnel, entre Inglaterra e França, foi inaugurado.",
-        "Neste ano Romário foi eleito o melhor jogador do mundo pela FIFA.",
-        "Neste ano estreou “O Profissional”, com Natalie Portman ainda criança."
+        "Neste ano, foi lançado o Netscape Navigator, um dos primeiros navegadores famosos da internet.",
+        "Neste ano, Fernando Henrique Cardoso venceu a eleição presidencial no primeiro turno.",
+        "Neste ano, morreu Kurt Cobain, o vocalista do Nirvana.",
+        "Neste ano, o Brasil conquistou o tetracampeonato mundial de futebol.",
+        "Neste ano, foi inaugurado o túnel sob o mar que liga a Inglaterra à França.",
+        "Neste ano, os pedaços de um cometa se chocaram contra Júpiter.",
+        "Neste ano, o Green Day lançou o álbum \"Dookie\".",
+        "Neste ano, a série \"Friends\" estreou nos Estados Unidos.",
+        "Neste ano, um matemático consertou a prova do último teorema de Fermat, um enigma de séculos.",
+        "Neste ano, Tom Jobim morreu em Nova York.",
+        "Neste ano, o real virou a moeda dos brasileiros.",
+        "Neste ano, Nelson Mandela tomou posse como presidente da África do Sul.",
+        "Neste ano, Michael Jackson se casou com a filha de Elvis Presley.",
+        "Neste ano, a Sony lançou no Japão o primeiro PlayStation.",
+        "Neste ano, Tom Hanks viveu o contador de histórias de \"Forrest Gump\".",
+        "Neste ano, um filme de Tarantino ganhou a Palma de Ouro em Cannes.",
+        "Neste ano, Jeff Bezos fundou a Amazon.",
+        "Neste ano, o leãozinho Simba chegou aos cinemas em \"O Rei Leão\".",
+        "Neste ano, a TV Cultura estreou o \"Castelo Rá-Tim-Bum\".",
+        "Neste ano, o Brasil parou para se despedir de Ayrton Senna."
       ],
-      "etiquetas": ["anos 90", "filme", "música"]
+      "etiquetas": [
+        "anos 90",
+        "filme",
+        "música"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Netscape_Navigator",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/1994",
+          "dicas": [
+            2,
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Kurt_Cobain",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_final",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Channel_Tunnel",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Comet_Shoemaker%E2%80%93Levy_9",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Dookie",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Friends",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Wiles%27s_proof_of_Fermat%27s_Last_Theorem",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tom_Jobim",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Plano_Real",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Nelson_Mandela",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Lisa_Marie_Presley",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Forrest_Gump",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pulp_Fiction",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Amazon_(company)",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Lion_King",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Castelo_R%C3%A1-Tim-Bum",
+          "dicas": [
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ayrton_Senna",
+          "dicas": [
+            20
+          ]
+        }
+      ]
     },
     {
       "id": "cultura-pop-2001",
       "categoria": "ano",
       "resposta": "2001",
       "dicas": [
-        "Neste ano estreou o primeiro filme de “O Senhor dos Anéis”.",
+        "Neste ano a estação espacial russa Mir foi derrubada e se desfez na volta à Terra.",
+        "Neste ano começaram no cinema as adaptações de “O Senhor dos Anéis”.",
+        "Neste ano estreou na Globo uma novela com clonagem e romance no Marrocos.",
+        "Neste ano os Estados Unidos sofreram os atentados de 11 de setembro.",
+        "Neste ano a gigante de energia americana Enron pediu falência depois de um escândalo de fraude.",
+        "Neste ano Chihiro atravessou pela primeira vez o mundo dos espíritos nos cinemas do Japão.",
+        "Neste ano um ogro verde fez sua estreia e disputou a Palma de Ouro em Cannes.",
+        "Neste ano foi apresentado na TV o Segway, um patinete de duas rodas que se equilibra sozinho.",
+        "Neste ano estreou uma série em que cada temporada conta um único dia, hora a hora.",
+        "Neste ano Silvio Santos confinou famosos numa casa ao lado da sua.",
+        "Neste ano Guga desenhou um coração no saibro ao ser tricampeão de Roland Garros.",
+        "Neste ano o Talibã explodiu dois Budas gigantes esculpidos num paredão do Afeganistão.",
+        "Neste ano morreu George Harrison, guitarrista dos Beatles.",
+        "Neste ano a Microsoft lançou o Windows XP.",
         "Neste ano a Apple lançou o primeiro iPod.",
-        "Neste ano aconteceram os atentados de 11 de setembro nos EUA.",
-        "Neste ano estreou “A Viagem de Chihiro”, no Japão.",
-        "Neste ano a Wikipédia entrou no ar.",
-        "Neste ano estreou “Shrek”.",
-        "Neste ano começou, oficialmente, o terceiro milênio.",
-        "Neste ano a Microsoft lançou o primeiro Xbox.",
-        "Neste ano o SBT exibiu a “Casa dos Artistas”.",
-        "Neste ano estreou “Monstros S.A.”.",
-        "Neste ano aconteceu a terceira edição do Rock in Rio.",
-        "Neste ano morreu George Harrison, dos Beatles.",
-        "Neste ano foi lançado o Windows XP.",
-        "Neste ano a Globo estreou a novela “O Clone”.",
-        "Neste ano estreou o primeiro “Velozes e Furiosos”.",
-        "Neste ano o Brasil passou por racionamento de energia, o apagão.",
-        "Neste ano foi lançado “Grand Theft Auto III”.",
-        "Neste ano a Nintendo lançou o Game Boy Advance.",
-        "Neste ano estreou “O Fabuloso Destino de Amélie Poulain”.",
-        "Neste ano estreou a série “24 Horas”."
+        "Neste ano um empresário americano pagou a própria viagem e virou o primeiro turista espacial.",
+        "Neste ano começaram oficialmente o século 21 e o terceiro milênio.",
+        "Neste ano o Brasil precisou racionar energia elétrica, na crise que ficou conhecida como apagão.",
+        "Neste ano entrou no ar uma enciclopédia escrita por voluntários do mundo todo.",
+        "Neste ano um surto de febre aftosa no Reino Unido levou ao abate de milhões de animais."
       ],
-      "etiquetas": ["anos 2000", "filme", "game"]
+      "etiquetas": [
+        "anos 2000",
+        "filme",
+        "game"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mir",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2001",
+          "dicas": [
+            2,
+            4,
+            15,
+            20
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/O_Clone",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Enron_scandal",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Spirited_Away",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Shrek",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Segway",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/24_(TV_series)",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Casa_dos_Artistas",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Gustavo_Kuerten",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Buddhas_of_Bamyan",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/George_Harrison",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Windows_XP",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Dennis_Tito",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/3rd_millennium",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Crise_do_apagão",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Wikipedia",
+          "dicas": [
+            19
+          ]
+        }
+      ]
     }
   ]
 }

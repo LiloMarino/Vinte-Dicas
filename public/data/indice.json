@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "total": 120,
+  "total": 123,
   "temas": [
     {
       "id": "brasil",
@@ -8,8 +8,8 @@
       "arquivo": "temas/brasil.json",
       "total": 20,
       "porCategoria": {
-        "pessoa": 6,
-        "coisa": 7,
+        "pessoa": 7,
+        "coisa": 6,
         "lugar": 6,
         "ano": 1
       }
@@ -21,8 +21,8 @@
       "total": 20,
       "porCategoria": {
         "pessoa": 6,
-        "coisa": 9,
-        "lugar": 2,
+        "coisa": 7,
+        "lugar": 4,
         "ano": 3
       }
     },
@@ -54,11 +54,11 @@
       "id": "geografia",
       "nome": "Geografia",
       "arquivo": "temas/geografia.json",
-      "total": 20,
+      "total": 24,
       "porCategoria": {
         "pessoa": 3,
         "coisa": 5,
-        "lugar": 12,
+        "lugar": 16,
         "ano": 0
       }
     },
@@ -66,10 +66,10 @@
       "id": "historia",
       "nome": "História",
       "arquivo": "temas/historia.json",
-      "total": 20,
+      "total": 19,
       "porCategoria": {
         "pessoa": 7,
-        "coisa": 4,
+        "coisa": 3,
         "lugar": 4,
         "ano": 5
       }

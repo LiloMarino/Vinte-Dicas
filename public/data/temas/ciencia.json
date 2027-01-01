@@ -8,559 +8,1924 @@
       "resposta": "Albert Einstein",
       "dicas": [
         "Nasci em Ulm, no Império Alemão, em 1879.",
-        "Ganhei o Nobel de Física pela explicação do efeito fotoelétrico.",
-        "Fui convidado a ser presidente de Israel e recusei.",
+        "Estive no Brasil em 1925 e elogiei, por escrito, o céu luminoso do país.",
+        "O patologista que fez minha autópsia guardou meu cérebro sem a permissão da família.",
+        "Além da cidadania com que nasci, tive a suíça e a americana.",
         "Minha foto mostrando a língua virou um ícone.",
+        "Ganhei o Nobel de Física pela explicação do efeito fotoelétrico.",
+        "Assinei uma carta a Roosevelt que abriu caminho para a bomba atômica, e depois chamei isso de grande erro.",
+        "Um elemento químico de número atômico 99 leva meu nome.",
+        "A partir de um trabalho do indiano Bose, previ um estado da matéria que leva os nossos nomes.",
+        "A revista Time me escolheu a Pessoa do Século.",
+        "Aos 5 anos, doente na cama, ganhei do meu pai uma bússola que me intrigou.",
+        "Deixei meu violino de herança para meu primeiro neto.",
+        "Com um ex-aluno, patenteei uma geladeira sem nenhuma peça móvel.",
         "Trabalhei num escritório de patentes em Berna, na Suíça.",
         "Em 1905, publiquei quatro artigos que mudaram a física.",
-        "Tocava violino por hobby.",
-        "Criei a teoria da relatividade.",
-        "Deixei a Alemanha quando os nazistas chegaram ao poder e fui para os Estados Unidos.",
-        "Um elemento químico de número atômico 99 leva meu nome.",
-        "Meu cabelo branco e desgrenhado virou marca registrada.",
-        "Trabalhei no Instituto de Estudos Avançados de Princeton.",
-        "Assinei uma carta a Roosevelt alertando sobre a possibilidade de uma bomba atômica.",
-        "Minha primeira esposa, Mileva Marić, também estudou física.",
-        "Minha equação mais famosa relaciona energia, massa e a velocidade da luz.",
+        "Renunciei à cidadania aos 16 anos e, assim, escapei do serviço militar.",
+        "Fui convidado a ser presidente de Israel e recusei.",
+        "No divórcio, prometi à minha ex-mulher o dinheiro do prêmio Nobel que eu ainda nem tinha ganhado.",
         "Um eclipse observado em Sobral, no Ceará, ajudou a confirmar uma das minhas teorias.",
-        "Visitei o Brasil em 1925.",
-        "Previ que a gravidade curva a trajetória da luz.",
-        "Morri em Princeton, nos Estados Unidos, em 1955.",
-        "Meu nome virou sinônimo de gênio."
+        "Deixei a Alemanha quando os nazistas chegaram ao poder e fui viver nos Estados Unidos."
       ],
-      "etiquetas": ["cientista", "física"]
+      "etiquetas": [
+        "cientista",
+        "física"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Albert_Einstein",
+          "dicas": [
+            1,
+            2,
+            6,
+            7,
+            12,
+            14,
+            15,
+            17,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Albert_Einstein",
+          "dicas": [
+            3,
+            4,
+            8,
+            10,
+            11,
+            13,
+            16,
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Albert_Einstein_in_popular_culture",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bose%E2%80%93Einstein_condensate",
+          "dicas": [
+            9
+          ]
+        }
+      ]
     },
     {
       "id": "ciencia-marie-curie",
       "categoria": "pessoa",
       "resposta": "Marie Curie",
       "dicas": [
-        "Nasci em Varsóvia, na Polônia, em 1867.",
-        "Fui a primeira mulher a ganhar um Prêmio Nobel.",
-        "Meu nome de solteira era Skłodowska.",
-        "Descobri o polônio, batizado em homenagem ao meu país natal.",
-        "Sou a única pessoa a ganhar o Nobel em duas ciências diferentes: Física e Química.",
-        "Estudei numa universidade clandestina em Varsóvia.",
-        "Também descobri o rádio, elemento que brilha no escuro.",
-        "Meu marido, Pierre, dividiu comigo meu primeiro Nobel.",
-        "Meus cadernos ainda são radioativos e ficam guardados em caixas de chumbo.",
-        "Fiz carreira científica em Paris.",
-        "Durante a Primeira Guerra, organizei unidades móveis de raio X.",
-        "Meu marido morreu atropelado por um veículo puxado a cavalo, em Paris.",
-        "Fui a primeira mulher a dar aula na Sorbonne.",
         "Minha filha Irène também ganhou um Nobel de Química.",
-        "Morri em 1934, de uma doença ligada à exposição à radiação.",
-        "Uma antiga unidade de medida de radioatividade leva meu sobrenome.",
-        "Fui sepultada no Panteão de Paris.",
-        "Depois da morte do meu marido, assumi a cátedra dele na Sorbonne.",
-        "Sou uma das cientistas mais famosas da história.",
-        "Ajudei a criar o termo \"radioatividade\"."
+        "Antes de virar cientista, trabalhei como governanta para pagar as contas.",
+        "Fui a primeira mulher a ganhar um Prêmio Nobel.",
+        "Nasci polonesa e também me naturalizei francesa.",
+        "Sou a única pessoa a ganhar o Nobel em duas ciências diferentes.",
+        "Meu marido morreu atropelado por uma carroça numa rua de Paris.",
+        "Eu carregava tubos com material radioativo no bolso e admirava o brilho deles no escuro.",
+        "Nasci em Varsóvia, na Polônia, em 1867.",
+        "Fui eu que criei a palavra \"radioatividade\".",
+        "Descobri um elemento químico que batizei em homenagem ao meu país natal.",
+        "Estudei numa universidade clandestina, porque mulheres não podiam entrar numa faculdade comum.",
+        "Fui a primeira mulher sepultada no Panteão de Paris por méritos próprios.",
+        "Tentei doar minhas medalhas de ouro do Nobel para o esforço de guerra, mas o banco recusou.",
+        "Na Primeira Guerra, montei veículos com raio X que ganharam um apelido em minha homenagem.",
+        "Fiz uma viagem para dar palestras que incluiu o Brasil.",
+        "Uma antiga unidade de medida de radioatividade tem o meu sobrenome.",
+        "Fui a primeira mulher a dar aula como professora na Universidade de Paris.",
+        "Meu marido dividiu comigo meu primeiro Nobel.",
+        "Até meu livro de receitas ficou radioativo, e meus papéis são guardados em caixas forradas de chumbo.",
+        "Não quis patentear o jeito de isolar o elemento que descobri, para outros poderem pesquisar."
       ],
-      "etiquetas": ["cientista", "química", "física"]
+      "etiquetas": [
+        "cientista",
+        "química",
+        "física"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ir%C3%A8ne_Joliot-Curie",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Marie_Curie",
+          "dicas": [
+            2,
+            4,
+            7,
+            13,
+            14
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Marie_Curie",
+          "dicas": [
+            3,
+            5,
+            8,
+            9,
+            10,
+            11,
+            12,
+            15,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pierre_Curie",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Curie_(unit)",
+          "dicas": [
+            16
+          ]
+        }
+      ]
     },
     {
       "id": "ciencia-santos-dumont",
       "categoria": "pessoa",
       "resposta": "Santos Dumont",
       "dicas": [
-        "Nasci em Minas Gerais, em 1873.",
-        "Meu pai era um engenheiro que virou grande produtor de café.",
-        "Meu avião mais famoso decolou em Paris, em 1906.",
-        "Meu primeiro balão se chamava Brasil.",
+        "Depois de visitar Thomas Edison, avisei à imprensa que não pretendia patentear minhas aeronaves.",
+        "Passei em Paris a maior parte da minha vida adulta.",
+        "Na minha casa, os degraus de fora são recortados alternadamente à direita e à esquerda.",
+        "O relógio de pulso que o joalheiro Louis Cartier fez para mim ajudou a popularizar a peça entre os homens.",
+        "Criei o Demoiselle, um avião pequeno que chegava a 90 quilômetros por hora.",
         "Contornei a Torre Eiffel num dirigível e ganhei um prêmio em dinheiro.",
-        "Um amigo joalheiro, Louis Cartier, criou um relógio de pulso para mim.",
-        "Nunca me casei nem tive filhos.",
-        "Um aeroporto no centro do Rio de Janeiro leva meu nome.",
-        "Criei o Demoiselle, um avião pequeno e leve.",
+        "A cidade onde nasci, que se chamava Palmira, hoje leva meu nome.",
+        "Reparti um prêmio de 100 mil francos com minha equipe e com operários que tinham penhorado as ferramentas.",
+        "Lendo os livros de Júlio Verne, nasceu em mim o desejo de conquistar o ar.",
         "Minha casa em Petrópolis se chama A Encantada.",
-        "Vivi boa parte da vida adulta em Paris.",
-        "Deixei os planos do Demoiselle livres para quem quisesse construir.",
-        "Sou o patrono da Aeronáutica brasileira.",
-        "Fiquei muito abalado ao ver aviões sendo usados em guerras.",
-        "A escada da minha casa em Petrópolis obriga a começar a subida com o pé direito.",
-        "Morri em 1932, no Guarujá, no litoral paulista.",
-        "Minha cidade natal, em Minas, hoje leva meu nome.",
-        "Eu era baixinho, magro e muito cuidadoso com a roupa.",
-        "Usava um chapéu panamá que virou marca minha.",
-        "Meu avião decolou sem trilho nem catapulta, por conta própria."
+        "Nasci em Minas Gerais, em 1873.",
+        "Um médico tirou meu coração escondido enquanto embalsamava meu corpo.",
+        "A Primeira Guerra me fez oferecer meus serviços à França, e acabei me alistando como motorista.",
+        "Minha família ficou rica plantando café.",
+        "Fui eleito para a Academia Brasileira de Letras sem nem querer.",
+        "Decolei em Paris, em 1906, sem trilho nem catapulta.",
+        "Meu primeiro balão, de seda e inflado com hidrogênio, se chamava Brasil.",
+        "Sou o Patrono da Aeronáutica Brasileira.",
+        "Vi meu sonho virar pesadelo quando os aviões passaram a ser usados na guerra.",
+        "Meu chapéu panamá e meu colarinho viraram moda e foram copiados."
       ],
-      "etiquetas": ["inventor", "aviação", "brasil"]
+      "etiquetas": [
+        "inventor",
+        "aviação",
+        "brasil"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santos_Dumont",
+          "dicas": [
+            1,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            15,
+            18,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Alberto_Santos-Dumont",
+          "dicas": [
+            2,
+            4,
+            5,
+            13,
+            14,
+            16,
+            17,
+            19
+          ]
+        }
+      ]
     },
     {
       "id": "ciencia-charles-darwin",
       "categoria": "pessoa",
       "resposta": "Charles Darwin",
       "dicas": [
-        "Nasci na Inglaterra, em 1809, no mesmo dia que Abraham Lincoln.",
-        "Passei anos estudando cracas.",
-        "Viajei ao redor do mundo a bordo do navio HMS Beagle.",
-        "Estudei medicina em Edimburgo, mas desisti.",
-        "As Ilhas Galápagos foram importantes para as minhas ideias.",
-        "Passei pelo Brasil e fiquei horrorizado com a escravidão.",
-        "Propus a teoria da evolução por seleção natural.",
-        "Casei com minha prima, Emma Wedgwood.",
-        "Alfred Russel Wallace chegou a ideias parecidas com as minhas na mesma época.",
+        "Meu último livro foi sobre o que as minhocas fazem com o solo.",
+        "Escolhi me casar com minha prima, Emma.",
+        "Fui enterrado na Abadia de Westminster, perto de Isaac Newton.",
+        "Na juventude, aprendi a empalhar animais com um homem negro que tinha sido escravizado.",
+        "Num caderno, escrevi \"eu acho\" e desenhei por cima a minha primeira árvore de parentesco entre as espécies.",
+        "Passei cinco anos viajando a bordo do navio HMS Beagle.",
+        "Comi, no navio, as tartarugas gigantes que poderiam ter me ajudado a entender as ilhas.",
+        "Meu avô Erasmus também escreveu sobre a evolução, inclusive em um poema.",
         "Meu rosto já estampou a nota de 10 libras.",
-        "Publiquei \"A Origem das Espécies\" em 1859.",
-        "Escrevi um livro inteiro sobre minhocas.",
-        "Também estudei em Cambridge, com a ideia de virar clérigo.",
-        "Os tentilhões das Galápagos ficaram ligados ao meu nome.",
-        "Morri em 1882 e fui enterrado na Abadia de Westminster.",
-        "Meu avô Erasmus também escreveu sobre a transformação das espécies.",
-        "Minha barba branca e longa ficou famosa nos retratos.",
-        "Escrevi \"A Origem do Homem\", sobre a evolução humana.",
-        "Uma cidade no norte da Austrália leva meu nome.",
-        "Morei por décadas em Down House, no interior da Inglaterra."
+        "Na faculdade, entrei num clube que comia bichos que ninguém costumava provar.",
+        "Alfred Wallace me mandou um ensaio com as mesmas ideias que eu vinha guardando.",
+        "Estudei em Cambridge, num caminho que meu pai imaginava levar à vida de clérigo.",
+        "Nasci no mesmo dia que Abraham Lincoln.",
+        "Passei anos estudando cracas.",
+        "As Ilhas Galápagos foram importantes para as minhas ideias.",
+        "Enjoava muito no mar, mas mesmo assim enchia cadernos a bordo.",
+        "Fiz listas com os prós e os contras de me casar.",
+        "Uma cidade no norte da Austrália leva meu sobrenome.",
+        "No Brasil, fiquei encantado com a floresta e revoltado com a escravidão.",
+        "Depois que deixei a barba crescer, caricaturas passaram a me desenhar como um macaco."
       ],
-      "etiquetas": ["cientista", "biologia", "natureza"]
+      "etiquetas": [
+        "cientista",
+        "biologia",
+        "natureza"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Charles_Darwin",
+          "dicas": [
+            1,
+            4,
+            5,
+            7,
+            9,
+            10,
+            12,
+            14,
+            16,
+            17
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Charles_Darwin",
+          "dicas": [
+            2,
+            3,
+            6,
+            11,
+            15,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Erasmus_Darwin",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/February_12",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Darwin,_Northern_Territory",
+          "dicas": [
+            18
+          ]
+        }
+      ]
     },
     {
       "id": "ciencia-isaac-newton",
       "categoria": "pessoa",
       "resposta": "Isaac Newton",
       "dicas": [
-        "Nasci no dia de Natal, pelo calendário usado na Inglaterra da época.",
-        "Formulei as três leis do movimento.",
-        "Dirigi a Casa da Moeda da Inglaterra.",
-        "Dizem que uma maçã caindo me fez pensar na gravidade.",
-        "Escrevi os \"Principia\", um dos livros mais importantes da ciência.",
-        "Construí um dos primeiros telescópios refletores.",
-        "Disputei com Leibniz o crédito pela criação do cálculo.",
+        "Dediquei boa parte do meu tempo à alquimia.",
         "A unidade de força do Sistema Internacional leva meu nome.",
-        "Fui presidente da Royal Society.",
-        "Mostrei com um prisma que a luz branca se divide nas cores do arco-íris.",
-        "Dediquei muito tempo à alquimia.",
+        "Fui presidente da Royal Society por mais de vinte anos.",
+        "Fui membro do Parlamento, e contam que só pedi a palavra para mandarem fechar a janela.",
         "Fui nomeado cavaleiro pela rainha Ana.",
-        "Nunca me casei.",
-        "Durante a peste, voltei para a fazenda da família e tive grandes ideias.",
-        "Sou considerado um dos maiores físicos de todos os tempos.",
-        "Escrevi que, se vi mais longe, foi por estar sobre ombros de gigantes.",
-        "Fui professor da Universidade de Cambridge.",
-        "Tive uma rivalidade famosa com Robert Hooke.",
-        "Mostrei que a força que faz as coisas caírem também mantém a Lua em órbita.",
+        "Perdi uma fortuna quando estourou a bolha das ações da Companhia dos Mares do Sul.",
+        "Tive uma briga famosa com Robert Hooke, que criticou minhas ideias.",
+        "Estudei no Trinity College, em Cambridge.",
+        "Nasci prematuro: minha mãe dizia que eu caberia numa caneca.",
+        "Nasci no dia de Natal, pelo calendário usado na Inglaterra da época.",
+        "Minha mãe quis fazer de mim um fazendeiro, e eu detestei.",
+        "Escrevi que, se vi mais longe, foi por estar sobre os ombros de gigantes.",
+        "Uma peste fechou minha universidade logo depois que me formei.",
+        "Divido com Leibniz o crédito pela criação do cálculo.",
+        "Construí o primeiro telescópio refletor que funcionava na prática.",
+        "Meu livro mais famoso é conhecido como \"Principia\".",
+        "Persegui falsificadores: pelas minhas contas, uma em cada cinco moedas recolhidas era falsa.",
+        "Nunca me casei, embora digam que cheguei a ficar noivo uma vez.",
+        "Mostrei que um prisma separa a luz branca nas cores do arco-íris.",
         "Fui enterrado na Abadia de Westminster."
       ],
-      "etiquetas": ["cientista", "física", "matemática"]
+      "etiquetas": [
+        "cientista",
+        "física",
+        "matemática"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Isaac_Newton",
+          "dicas": [
+            1,
+            3,
+            4,
+            5,
+            7,
+            8,
+            10,
+            12,
+            14,
+            15,
+            16,
+            17,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Newton_(unidade)",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Isaac_Newton",
+          "dicas": [
+            6,
+            9,
+            11,
+            13,
+            18
+          ]
+        }
+      ]
     },
     {
       "id": "ciencia-galileu-galilei",
       "categoria": "pessoa",
       "resposta": "Galileu Galilei",
       "dicas": [
-        "Nasci em Pisa, na Itália.",
-        "Apontei um telescópio para o céu e descobri quatro luas de Júpiter.",
-        "Publiquei \"O Mensageiro das Estrelas\".",
-        "Fui julgado pela Inquisição por defender que a Terra gira em torno do Sol.",
-        "Comecei estudando medicina, mas troquei pela matemática.",
-        "Uma lenda diz que soltei objetos do alto da Torre de Pisa.",
-        "Observei as fases de Vênus.",
-        "Fui professor na Universidade de Pádua.",
+        "Contam que soltei objetos do alto de uma famosa torre inclinada.",
+        "Um astronauta soltou um martelo e uma pena na Lua para mostrar que eu estava certo.",
         "Atribuem a mim a frase \"E pur si muove\".",
-        "Nasci no mesmo ano que William Shakespeare.",
-        "Fui condenado a prisão domiciliar até o fim da vida.",
-        "Minhas duas filhas viraram freiras.",
-        "Vi montanhas e crateras na superfície da Lua.",
+        "Minhas duas filhas viveram num convento pelo resto da vida.",
+        "Nasci em Pisa, em 1564.",
+        "Inventei o termoscópio, um antepassado do termômetro.",
         "Uma sonda da NASA que foi a Júpiter leva meu nome.",
-        "Escrevi o \"Diálogo sobre os Dois Máximos Sistemas do Mundo\".",
-        "Estudei o movimento dos pêndulos.",
-        "Fiquei cego nos últimos anos de vida.",
-        "Morri em 1642, perto de Florença.",
-        "Em 1992, a Igreja reconheceu que errou no meu julgamento.",
-        "Observei manchas no Sol."
+        "Passei os últimos anos da vida em prisão domiciliar.",
+        "Nasci numa família de músico e eu mesmo virei um bom tocador de alaúde.",
+        "Só em 1992 a Igreja reconheceu que errou ao me condenar.",
+        "Observei que o planeta Vênus passa por fases.",
+        "Fiquei completamente cego nos últimos anos de vida.",
+        "Apontei um telescópio para o céu e vi quatro luas de Júpiter.",
+        "Dei uma aula sobre o tamanho e o lugar do Inferno descrito por Dante.",
+        "Balançando pêndulos de mesmo comprimento, notei que eles oscilavam em sincronia.",
+        "Fui julgado pela Inquisição por defender que a Terra gira em torno do Sol.",
+        "Publiquei o livrinho \"O Mensageiro das Estrelas\".",
+        "Comecei estudando medicina, mas troquei pela matemática.",
+        "Três dedos e um dente meus foram retirados quando mudaram meu túmulo de lugar.",
+        "Anotei o movimento de um planeta que só seria descoberto em 1846, sem perceber o que era."
       ],
-      "etiquetas": ["cientista", "astronomia", "espaço"]
+      "etiquetas": [
+        "cientista",
+        "astronomia",
+        "espaço"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Galileo%27s_Leaning_Tower_of_Pisa_experiment",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Galileo_Galilei",
+          "dicas": [
+            2,
+            7,
+            9,
+            14,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/And_yet_it_moves",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Galileu_Galilei",
+          "dicas": [
+            4,
+            5,
+            6,
+            8,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Discovery_of_Neptune",
+          "dicas": [
+            20
+          ]
+        }
+      ]
     },
     {
       "id": "ciencia-coracao",
       "categoria": "coisa",
       "resposta": "Coração",
       "dicas": [
-        "Tenho quatro cavidades: dois átrios e dois ventrículos.",
-        "Sou um músculo que trabalha sem parar a vida inteira.",
-        "No Brasil, fui transplantado pela primeira vez por Zerbini, em 1968.",
-        "Fico no peito, um pouco à esquerda.",
-        "Um marca-passo pode me ajudar a manter o ritmo.",
-        "Fico dentro de uma membrana chamada pericárdio.",
-        "Sou símbolo do amor.",
-        "A aorta sai de mim.",
-        "O primeiro transplante de mim entre humanos foi feito em 1967, na África do Sul.",
-        "Num adulto, tenho mais ou menos o tamanho de um punho fechado.",
-        "Tenho um marca-passo natural, o nó sinoatrial.",
-        "Bombeio sangue para o corpo inteiro.",
-        "As artérias coronárias me alimentam.",
-        "Quando eu me contraio, acontece a sístole.",
-        "O fechamento das minhas válvulas faz o som de \"tum-tum\".",
-        "Nos peixes, tenho só duas cavidades.",
-        "Um infarto acontece quando parte de mim fica sem sangue.",
-        "Os antigos egípcios me deixavam dentro do corpo da múmia.",
-        "Em repouso, num adulto, costumo bater de 60 a 100 vezes por minuto.",
-        "O eletrocardiograma registra minha atividade elétrica."
+        "Fico entre os pulmões, numa região chamada mediastino.",
+        "Sou um órgão feito principalmente de músculo.",
+        "Nos seres humanos, sou dividido em quatro cavidades.",
+        "Sou alimentado pelas artérias coronárias.",
+        "Um americano chamado David recebeu, no meu lugar, o de um porco geneticamente modificado.",
+        "O aparelho que o médico usa para me ouvir foi inventado em 1816 por um francês.",
+        "No Brasil, o primeiro transplante de mim foi feito por Zerbini.",
+        "Num adulto em repouso, bato de 60 a 100 vezes por minuto.",
+        "Meu ritmo é comandado por um grupo de células chamado nó sinoatrial.",
+        "Em 1967, na África do Sul, Louis Washkansky ganhou um novo exemplar de mim e viveu mais 18 dias.",
+        "Bombeio em média uns 5 litros de sangue por minuto.",
+        "No embrião humano, sou o primeiro órgão a funcionar: começo a bater por volta da terceira semana.",
+        "Tenho mais ou menos o tamanho de um punho fechado.",
+        "O primeiro a receber um marca-passo implantado foi um sueco chamado Arne, em 1958.",
+        "No beija-flor-de-garganta-vermelha, posso passar de mil batidas por minuto.",
+        "Sou envolvido por uma bolsa protetora chamada pericárdio.",
+        "Meu desenho vermelho aparece nas cartas de baralho desde o fim do século XV.",
+        "Quando você faz exercício, posso chegar a bater 150 vezes por minuto.",
+        "Há gente que nasce com uma rara condição em que fico deslocado para o lado direito.",
+        "Para os antigos egípcios, era em mim que moravam as emoções, o pensamento e a vontade."
       ],
-      "etiquetas": ["corpo humano", "órgão"]
+      "etiquetas": [
+        "corpo humano",
+        "órgão"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Heart",
+          "dicas": [
+            1,
+            2,
+            3,
+            8,
+            9,
+            11,
+            12,
+            13,
+            15,
+            16,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Coronary_circulation",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Xenotransplantation",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Stethoscope",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Euryclides_de_Jesus_Zerbini",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Christiaan_Barnard",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Artificial_cardiac_pacemaker",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Heart_symbol",
+          "dicas": [
+            17
+          ]
+        }
+      ]
     },
     {
       "id": "ciencia-saturno",
-      "categoria": "coisa",
+      "categoria": "lugar",
       "resposta": "Saturno",
       "dicas": [
-        "Sou o sexto planeta a partir do Sol.",
-        "A sonda Pioneer 11 foi a primeira a me visitar, em 1979.",
-        "Meus anéis são os mais famosos do Sistema Solar.",
-        "Sou um gigante gasoso, feito principalmente de hidrogênio e hélio.",
-        "Huygens descobriu minha maior lua.",
-        "Sou tão pouco denso que flutuaria numa banheira gigante.",
-        "Minha maior lua, Titã, tem uma atmosfera densa.",
-        "Fico entre Júpiter e Urano.",
-        "No meu polo norte há uma tempestade em forma de hexágono.",
-        "Meus anéis são feitos principalmente de gelo.",
+        "Sou o planeta mais distante fácil de ver a olho nu.",
+        "Tenho a menor densidade entre todos os planetas do Sistema Solar.",
+        "O sábado, em inglês, ganhou o nome em minha homenagem.",
+        "Minha maior lua é envolta numa espessa atmosfera.",
+        "Galileu olhou para mim, não entendeu meu formato e achou que eu era três corpos.",
+        "Uma luazinha minha parece um ravióli ou uma noz.",
+        "Em uma das minhas luas há lagos na superfície, mas não são de água.",
+        "Tenho mais de cem luas.",
+        "Levo o nome do deus romano da riqueza e da agricultura, pai de Júpiter.",
+        "Um ano aqui dura cerca de 29 anos e meio da Terra.",
+        "Solto para o espaço 2,5 vezes mais energia do que recebo do Sol.",
+        "Sou bem achatado: mais largo no equador do que de um polo ao outro.",
+        "A sonda Cassini me orbitou e terminou a missão mergulhando em mim, em 2017.",
+        "A primeira sonda a passar por mim foi a Pioneer 11, em 1979.",
+        "A cada 15 anos, mais ou menos, meus enfeites parecem sumir para quem olha da Terra.",
+        "Por dentro, tenho uma espessa camada de hidrogênio metálico e hélio.",
+        "Uma das minhas luas tem gêiseres que lançam água no espaço.",
         "Sou o segundo maior planeta do Sistema Solar.",
-        "Um dia aqui dura pouco mais de 10 horas.",
-        "Encélado, uma das minhas luas, solta jatos de água.",
-        "A sonda Cassini me estudou por mais de uma década.",
-        "Meu nome vem de um deus romano ligado à agricultura.",
-        "Levo cerca de 29 anos terrestres para dar uma volta no Sol.",
-        "Galileu viu meus anéis, mas não entendeu o que eram.",
-        "Tenho mais de cem luas conhecidas.",
-        "As sondas Voyager 1 e 2 passaram por mim no começo dos anos 1980.",
-        "Era o planeta mais distante conhecido na Antiguidade."
+        "No meu polo norte há uma tempestade em forma de hexágono.",
+        "Suspeita-se que chovam diamantes dentro de mim."
       ],
-      "etiquetas": ["espaço", "planeta"]
+      "etiquetas": [
+        "espaço",
+        "planeta"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Saturn",
+          "dicas": [
+            1,
+            3,
+            9,
+            11,
+            12,
+            14,
+            15,
+            20
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Saturno_(planeta)",
+          "dicas": [
+            2,
+            4,
+            8,
+            10,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Galileu_Galilei",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pan_(moon)",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Titan_(moon)",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cassini%E2%80%93Huygens",
+          "dicas": [
+            13
+          ]
+        }
+      ]
     },
     {
       "id": "ciencia-ouro",
       "categoria": "coisa",
       "resposta": "Ouro",
       "dicas": [
-        "Meu símbolo químico é Au.",
-        "Sou um metal amarelo e brilhante.",
+        "Parte do que existe de mim no Universo nasceu de colisões de estrelas de nêutrons.",
+        "A corrida para a Califórnia, iniciada em 1848, foi atrás de mim.",
+        "A medalha de campeão olímpico é quase toda de prata, com só uns 6 gramas de mim por cima.",
+        "Um só grama de mim pode ser batido até virar uma folha de 1 metro quadrado.",
+        "Bancos centrais guardam parte de suas reservas em mim.",
+        "Sou o material tradicional de muitas alianças de casamento.",
         "Meu número atômico é 79.",
-        "Não enferrujo nem escureço com o tempo.",
-        "No século XVIII, atraí uma multidão para Minas Gerais.",
-        "A água régia é uma das poucas coisas que me dissolvem.",
-        "Serra Pelada, no Pará, foi um garimpo famoso atrás de mim.",
-        "Sou tão maleável que posso virar folhas finíssimas.",
-        "Alianças de casamento costumam ser feitas de mim.",
-        "Estou na mesma coluna da tabela periódica que o cobre e a prata.",
-        "Bancos centrais guardam reservas de mim.",
-        "Minha pureza é medida em quilates, e 24 quilates é o mais puro.",
-        "A corrida para a Califórnia, em 1848, foi atrás de mim.",
+        "Sou usado em contatos de eletrônicos porque conduzo eletricidade e não enferrujo.",
+        "Desde a Antiguidade, fazem moedas comigo.",
+        "Em 2020, tudo o que já tinha sido extraído de mim caberia num cubo de uns 22 metros de lado.",
+        "Na Segunda Guerra, um químico escondeu dos nazistas medalhas do Nobel feitas de mim dissolvendo-as.",
+        "No Brasil, o garimpo de Serra Pelada, no Pará, ficou famoso por minha causa.",
+        "Tenho densidade de 19,3: quase igual à do tungstênio, que já foi usado para me falsificar.",
+        "Já houve golpistas que prometiam me tirar da água do mar.",
+        "Em muitas igrejas barrocas, finas camadas de mim revestem os altares.",
+        "A água régia, mistura de dois ácidos fortes, consegue me dissolver.",
+        "Na União Europeia, posso ir no bolo: sou aditivo alimentar de código E175.",
         "A máscara funerária de Tutancâmon é feita de mim.",
-        "Sou quase 20 vezes mais denso que a água.",
-        "A medalha de primeiro lugar é feita de mim, pelo menos por fora.",
-        "Alquimistas tentavam me fabricar a partir do chumbo.",
-        "Sou um ótimo condutor e apareço nos contatos de eletrônicos.",
-        "Por muito tempo, servi de lastro para o dinheiro de vários países.",
-        "Dentistas já me usaram muito em coroas dentárias."
+        "Às vezes apareço puro na natureza, em forma de pepitas.",
+        "Dentistas já me usaram e usam em coroas e pontes nos dentes."
       ],
-      "etiquetas": ["elemento químico", "metal"]
+      "etiquetas": [
+        "elemento químico",
+        "metal"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gold",
+          "dicas": [
+            1,
+            4,
+            5,
+            7,
+            8,
+            9,
+            10,
+            13,
+            14,
+            16,
+            17,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/California_gold_rush",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Olympic_medal",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Wedding_ring",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/George_de_Hevesy",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Serra_Pelada",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Talha_dourada",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mask_of_Tutankhamun",
+          "dicas": [
+            18
+          ]
+        }
+      ]
     },
     {
       "id": "ciencia-polvo",
       "categoria": "coisa",
       "resposta": "Polvo",
       "dicas": [
-        "Tenho oito braços.",
-        "Sou um cefalópode.",
-        "Tenho três corações.",
-        "Meu bico é a única parte dura do meu corpo.",
-        "Solto tinta para fugir dos predadores.",
-        "Meu sangue é azulado.",
-        "Sou um molusco, parente da lula.",
-        "Boa parte dos meus neurônios fica nos braços.",
-        "Consigo mudar de cor e de textura para me camuflar.",
-        "Um de nós, chamado Paul, ficou famoso por \"prever\" jogos da Copa de 2010.",
-        "Não tenho ossos e passo por buracos minúsculos.",
-        "A maioria de nós vive só um ou dois anos.",
-        "Meus braços são cheios de ventosas.",
-        "Na culinária portuguesa, sou servido com batatas ao murro.",
+        "Alguns de nós carregam cascas de coco jogadas fora para montar um abrigo.",
+        "Meus braços são cobertos de ventosas.",
+        "Alguns de nós, os de anéis azuis, têm veneno capaz de matar uma pessoa.",
+        "Alguns de nós conseguem andar usando só dois braços, disfarçados de planta.",
+        "Solto tinta para me defender de predadores.",
+        "O macho usa um braço especial para entregar os espermatozoides à fêmea.",
+        "Em muitos lugares do mundo, sou servido como iguaria, sobretudo no Mediterrâneo e na Ásia.",
+        "Passo por frestas minúsculas, porque quase todo o meu corpo é mole.",
+        "Costumo viver pouco: no máximo uns quatro anos.",
+        "Consigo mudar de cor e me camuflar no ambiente.",
+        "Os adultos da minha maior espécie costumam pesar entre 10 e 50 quilos.",
+        "Tenho um bico afiado, feito de quitina.",
+        "Sinto o gosto daquilo que toco com as ventosas.",
+        "Tenho um sistema nervoso com mais de 500 milhões de neurônios, como o de um cão.",
+        "Um de nós ficou famoso como vidente na Copa de 2010.",
+        "Cerca de dois terços dos meus neurônios ficam nos braços.",
         "Sou considerado um dos invertebrados mais inteligentes.",
-        "Uma espécie minha, de anéis azuis, tem veneno que pode matar uma pessoa.",
-        "Se perco um braço, ele volta a crescer.",
-        "Minha boca fica no centro, embaixo, entre os braços.",
-        "Alguns de nós aprendem a abrir potes com tampa de rosca.",
-        "A fêmea geralmente morre pouco depois de cuidar dos ovos."
+        "Na caça em grupo com peixes, às vezes dou socos nos parceiros.",
+        "Sou um molusco, parente da lula.",
+        "Dois dos meus três corações só servem para empurrar o sangue pelas guelras."
       ],
-      "etiquetas": ["animal", "mar"]
+      "etiquetas": [
+        "animal",
+        "mar"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Octopus",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Paul_the_Octopus",
+          "dicas": [
+            15
+          ]
+        }
+      ]
     },
     {
       "id": "ciencia-baleia-azul",
       "categoria": "coisa",
       "resposta": "Baleia-azul",
       "dicas": [
-        "Sou considerada o maior animal que já existiu.",
-        "Meu nome científico é Balaenoptera musculus.",
-        "Sou um mamífero que vive no mar.",
-        "Apesar do tamanho, me alimento de krill.",
-        "A caça comercial de mim foi proibida internacionalmente em 1966.",
-        "Respiro ar e subo à superfície para isso.",
-        "Não tenho dentes: filtro a comida com lâminas chamadas barbatanas.",
-        "Meu coração pode pesar mais de cem quilos.",
-        "Pertenço aos misticetos, o grupo de cetáceos sem dentes.",
-        "Posso chegar a cerca de 30 metros de comprimento.",
-        "Fui quase extinta pela caça no século XX.",
-        "Meu filhote nasce com cerca de 7 metros.",
-        "Como todo mamífero, amamento meus filhotes.",
-        "Meu canto de baixa frequência pode viajar centenas de quilômetros.",
-        "Tenho dois orifícios no alto da cabeça para respirar.",
-        "Sou parente próxima da jubarte.",
-        "Meu filhote ganha dezenas de quilos por dia mamando.",
+        "O romance Moby Dick me cita de passagem.",
+        "Sou o maior animal que se sabe ter existido.",
+        "Meu jato de ar e água pode chegar à altura de um prédio de três andares.",
+        "Meu filhote ganha uns 90 quilos por dia.",
+        "Apesar do tamanho, como quase só um crustáceo minúsculo chamado krill.",
+        "Num dia, em média, engulo 4 toneladas de comida.",
+        "Calcula-se que a mãe produza cerca de 220 quilos de leite por dia.",
+        "O maior coração já pesado num animal, de 180 quilos, era de um de nós.",
         "Minha língua pode pesar tanto quanto um elefante.",
-        "Migro entre águas frias, onde como, e águas mais quentes, onde me reproduzo.",
-        "Meu borrifo de ar pode subir vários metros."
+        "No fundo do mar, meu coração pode bater só duas vezes por minuto.",
+        "Pertenço ao grupo que filtra a comida com lâminas, em vez de mastigar com dentes.",
+        "Minha idade pode ser estimada examinando a cera do ouvido.",
+        "Em 1966, a comissão internacional que regula a caça proibiu que me caçassem.",
+        "Os caçadores me apelidavam de \"barriga de enxofre\", por causa de uma cor amarelada.",
+        "Meu chamado é tão potente que pode ser ouvido a mais de 800 quilômetros.",
+        "Posso viver mais de cem anos.",
+        "Passo o verão comendo perto dos polos e vou para perto dos trópicos no inverno para procriar.",
+        "Os únicos ataques registrados contra nós, na natureza, são de orcas.",
+        "Posso passar dos 29 metros de comprimento.",
+        "Meu filhote já nasce com uns 6 a 7 metros, depois de cerca de um ano de gestação."
       ],
-      "etiquetas": ["animal", "mar"]
+      "etiquetas": [
+        "animal",
+        "mar"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Blue_whale",
+          "dicas": [
+            1,
+            2,
+            4,
+            6,
+            7,
+            8,
+            10,
+            12,
+            14,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Baleia-azul",
+          "dicas": [
+            3,
+            5,
+            9,
+            11,
+            13,
+            15
+          ]
+        }
+      ]
     },
     {
       "id": "ciencia-lampada",
       "categoria": "coisa",
       "resposta": "Lâmpada",
       "dicas": [
-        "Thomas Edison ficou famoso por me aperfeiçoar e vender.",
-        "Dentro de mim, nas versões incandescentes, há vácuo ou gás inerte.",
-        "Sou símbolo de ideia nos desenhos animados.",
-        "Joseph Swan me desenvolveu na Inglaterra na mesma época que Edison.",
-        "Na minha versão antiga, um filamento esquentava até brilhar.",
-        "Minhas versões de LED gastam muito menos energia.",
-        "Uma das minhas, num quartel de bombeiros na Califórnia, está acesa há mais de um século.",
-        "Costumo ser rosqueada num soquete.",
-        "Quando queimo, preciso ser trocada.",
-        "Minhas versões fluorescentes compactas se espalharam no Brasil no racionamento de 2001.",
-        "Nas incandescentes, meu filamento costuma ser de tungstênio.",
-        "Fico pendurada no teto de quase toda casa.",
-        "Existe uma piada sobre quantas pessoas são necessárias para me trocar.",
-        "Muitos países proibiram a venda das minhas versões incandescentes comuns.",
-        "Transformo eletricidade em luz.",
-        "Minha temperatura de cor indica se a luz é mais quente ou mais fria.",
-        "Geralmente tenho um bulbo de vidro.",
-        "Dizem que Edison testou milhares de materiais antes de achar meu filamento.",
-        "Faróis de carro costumam usar minhas versões halógenas.",
-        "Minha potência é medida em watts."
+        "Nas versões antigas, menos de 5% da energia que gasto vira luz; o resto é calor.",
+        "Os faróis de carro costumam usar as minhas versões halógenas.",
+        "Na versão antiga, fico num vidro sem ar ou cheio de gás inerte, para o fio não oxidar.",
+        "Nos desenhos animados, quando apareço sobre a cabeça de alguém, é sinal de uma ideia.",
+        "Em 1893, um alemão chamado Göbel dizia ter me inventado décadas antes, com filamento de bambu.",
+        "Posso dar luz mais \"quente\" ou mais \"fria\", e isso se mede em kelvins.",
+        "Em 1802, o químico Humphry Davy já fazia um fio brilhar com uma bateria de 2 mil células.",
+        "Minha versão fluorescente em espiral foi criada em 1976.",
+        "Um teatro de Londres, o Savoy, foi um dos primeiros prédios públicos iluminados comigo.",
+        "Sou rosqueada num soquete que ganhou o nome de um inventor.",
+        "Minhas versões de LED gastam muito menos energia que as antigas.",
+        "Um inglês chamado Swan criou uma versão minha antes da de Edison.",
+        "Um cartel de fabricantes chegou a multar quem me fazia durar mais de mil horas.",
+        "Minhas versões fluorescentes levam mercúrio, por isso pedem cuidado no descarte.",
+        "Foram centenas de tentativas até Edison achar o filamento de bambu que me fez vender bem.",
+        "O russo Lodygin patenteou versões minhas com filamentos de metais raros, como o tungstênio.",
+        "Minha embalagem costuma trazer a potência em watts.",
+        "Muitos países, o Brasil entre eles, proibiram a venda das minhas versões antigas.",
+        "Uma de nós, num quartel de bombeiros na Califórnia, está acesa desde 1901.",
+        "Existe uma piada sobre quantas pessoas são necessárias para me trocar."
       ],
-      "etiquetas": ["invenção", "casa"]
+      "etiquetas": [
+        "invenção",
+        "casa"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Incandescent_light_bulb",
+          "dicas": [
+            1,
+            3,
+            5,
+            7,
+            12,
+            16,
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Halogen_lamp",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://www.psychologicalscience.org/observer/the-lightbulb-moment",
+          "dicas": [
+            4,
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Color_temperature",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Compact_fluorescent_lamp",
+          "dicas": [
+            8,
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Joseph_Swan",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Edison_screw",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/LED_lamp",
+          "dicas": [
+            11,
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Phoebus_cartel",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Centennial_Light",
+          "dicas": [
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Lightbulb_joke",
+          "dicas": [
+            20
+          ]
+        }
+      ]
     },
     {
       "id": "ciencia-internet",
       "categoria": "coisa",
       "resposta": "Internet",
       "dicas": [
-        "Nasci de uma rede militar americana chamada ARPANET.",
-        "Sou uma rede que liga computadores do mundo todo.",
-        "Uso o protocolo TCP/IP.",
-        "Wi-Fi é um jeito de se conectar a mim sem fio.",
-        "Tim Berners-Lee criou a World Wide Web, que funciona sobre mim.",
-        "Cabos submarinos atravessam oceanos para me levar entre continentes.",
-        "A primeira mensagem na minha precursora foi \"LO\", em 1969.",
-        "Antigamente, em casa, eu chegava pela linha telefônica com um chiado característico.",
-        "Cada aparelho conectado a mim recebe um endereço IP.",
-        "Vint Cerf e Bob Kahn são chamados de meus pais.",
-        "O e-mail é um dos meus usos mais antigos.",
-        "Cheguei ao público brasileiro em meados dos anos 1990.",
-        "O DNS traduz nomes de sites em números para mim.",
-        "Minha velocidade é medida em megabits por segundo.",
-        "O primeiro site do mundo entrou no ar no CERN, em 1991.",
-        "As redes sociais só existem por minha causa.",
-        "O Marco Civil, aprovado no Brasil em 2014, regula meu uso.",
-        "O 5G é um jeito de me acessar pelo celular.",
-        "O UOL foi um dos primeiros provedores famosos no Brasil.",
-        "Golpes de phishing e vírus circulam por mim."
+        "No Brasil, uma lei de 2014 chamada Marco Civil estabelece regras para o meu uso.",
+        "Cada aparelho que me usa tem um número chamado endereço IP.",
+        "Em 1978, um vendedor mandou o primeiro spam conhecido, pela rede que veio antes de mim.",
+        "Tenho uma \"lista telefônica\" que transforma nomes de sites em números.",
+        "Golpes de phishing, em que golpistas enganam as pessoas, costumam circular por mim.",
+        "Tim Berners-Lee criou, no CERN, um sistema de páginas que funciona sobre mim.",
+        "No Brasil, muito mais gente me acessa pelo celular do que pelo computador.",
+        "O UOL, fundado em 1996, foi o primeiro portal de conteúdo do Brasil a existir em mim.",
+        "Um programador escolheu o arroba para separar o nome da pessoa do nome da máquina no correio que viaja por mim.",
+        "Antigamente, em casa, eu chegava pela linha do telefone, com barulhos esquisitos na conexão.",
+        "Os computadores que me formam conversam usando o conjunto de protocolos TCP/IP.",
+        "Fotos e vídeos de gatos estão entre as coisas mais vistas em mim.",
+        "A primeira mensagem na minha precursora foi só \"lo\", o começo de uma palavra incompleta.",
+        "Vint Cerf e Robert Kahn são chamados de meus pais.",
+        "Quase todo o tráfego de dados entre oceanos passa por cabos no fundo do mar, que me carregam.",
+        "Muitos videogames precisam de mim para juntar jogadores que estão longe uns dos outros.",
+        "Cheguei ao uso comercial no Brasil em 1995.",
+        "Uma das grandes disputas sobre mim é a neutralidade de rede: tratar igual todo o tráfego.",
+        "Uma das primeiras câmeras ao vivo a ficar famosa em mim mostrava uma cafeteira de universidade.",
+        "Minha avó era uma rede bancada pelo Departamento de Defesa dos EUA, a ARPANET."
       ],
-      "etiquetas": ["tecnologia", "invenção"]
+      "etiquetas": [
+        "tecnologia",
+        "invenção"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Marco_Civil_da_Internet",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/IP_address",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Email_spam",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Domain_Name_System",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Phishing",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/World_Wide_Web",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Internet_no_Brasil",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Universo_Online",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ray_Tomlinson",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Dial-up_Internet_access",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Internet",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cats_and_the_Internet",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/ARPANET",
+          "dicas": [
+            13,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Vint_Cerf",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Submarine_communications_cable",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Online_game",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Internet_in_Brazil",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Net_neutrality",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Trojan_Room_coffee_pot",
+          "dicas": [
+            19
+          ]
+        }
+      ]
     },
     {
       "id": "ciencia-dna",
       "categoria": "coisa",
       "resposta": "DNA",
       "dicas": [
-        "Tenho a forma de uma dupla hélice.",
-        "Fui isolado pela primeira vez por Friedrich Miescher, no século XIX.",
-        "Carrego as informações genéticas dos seres vivos.",
-        "Watson e Crick descreveram minha estrutura em 1953.",
-        "Fico enrolado em estruturas chamadas cromossomos.",
-        "Rosalind Franklin fez uma imagem de raio X essencial para entender minha forma.",
-        "Testes de paternidade me analisam.",
-        "Sou formado por quatro bases: adenina, timina, citosina e guanina.",
-        "A mitocôndria tem uma versão própria de mim, herdada só da mãe.",
-        "Peritos me coletam em cenas de crime.",
-        "Fico principalmente no núcleo das células.",
-        "Watson, Crick e Wilkins ganharam o Nobel de 1962 por me estudarem.",
-        "Você herdou metade de mim da sua mãe e metade do seu pai.",
-        "Minha informação é copiada para o RNA antes de virar proteína.",
-        "Mutações em mim podem causar doenças.",
-        "O Projeto Genoma Humano leu minha sequência completa no ser humano.",
-        "A técnica CRISPR permite me editar.",
-        "Esticado, o de uma única célula humana mediria cerca de dois metros.",
-        "Sou uma molécula muito longa, feita de nucleotídeos.",
-        "Costumo ser chamado por uma sigla de três letras."
+        "A perícia me usou pela primeira vez para condenar um assassino chamado Colin Pitchfork.",
+        "Para fazer proteínas, minha informação é antes copiada para o RNA.",
+        "Fui isolado pela primeira vez a partir do pus de curativos jogados fora.",
+        "Watson e Crick se basearam em dados de Rosalind Franklin para montar meu modelo.",
+        "Esticado, o que há de mim numa única célula humana mediria cerca de dois metros.",
+        "Já guardaram um livro inteiro dentro de mim, como se eu fosse um pen drive.",
+        "Posso resolver dúvidas sobre quem é o pai de uma criança.",
+        "Minha edição pela técnica CRISPR rendeu o Nobel de Química de 2020 a duas mulheres.",
+        "Watson, Crick e Wilkins ganharam o Nobel de 1962 por causa de mim.",
+        "Peritos me procuram em sangue, saliva e fios de cabelo na cena do crime.",
+        "Em laboratório, uma técnica chamada PCR consegue fazer milhões de cópias de mim.",
+        "Dentro das células, fico organizado em cromossomos.",
+        "Há quem diga ter recuperado uma bactéria viva de um cristal de sal de 250 milhões de anos, comigo junto.",
+        "As mitocôndrias têm sua própria versão de mim.",
+        "Um projeto internacional que foi de 1990 a 2003 quis ler quase tudo o que há de mim no ser humano.",
+        "O químico Linus Pauling chegou a propor que eu teria três fitas entrelaçadas.",
+        "Há testes que me usam para investigar de onde vieram os antepassados de uma pessoa.",
+        "Você herdou uma parte de mim da sua mãe e outra do seu pai.",
+        "Já recuperaram amostras antigas de mim em mamutes-lanosos extintos.",
+        "No ser humano, tenho cerca de 3 bilhões de pares de bases."
       ],
-      "etiquetas": ["biologia", "corpo humano"]
+      "etiquetas": [
+        "biologia",
+        "corpo humano"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/DNA",
+          "dicas": [
+            1,
+            3,
+            4,
+            7,
+            9,
+            10,
+            12,
+            13,
+            14,
+            16,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Transcription_(biology)",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cell_nucleus",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/DNA_digital_data_storage",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/CRISPR",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Polymerase_chain_reaction",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Human_Genome_Project",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Genealogical_DNA_test",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Chromosome",
+          "dicas": [
+            18
+          ]
+        }
+      ]
     },
     {
       "id": "ciencia-sol",
-      "categoria": "coisa",
+      "categoria": "lugar",
       "resposta": "Sol",
       "dicas": [
-        "Sou uma estrela.",
+        "Meu núcleo chega a uns 15 milhões de graus.",
+        "A sonda Parker, que voou em minha direção, levou um cartão de memória com mais de um milhão de nomes.",
         "Concentro mais de 99% da massa do meu sistema planetário.",
-        "Minha luz leva cerca de 8 minutos para chegar à Terra.",
-        "Sou uma anã amarela.",
-        "Olhar diretamente para mim pode machucar os olhos.",
+        "Daqui a bilhões de anos, vou inchar e virar uma gigante vermelha.",
         "Tenho cerca de 4,6 bilhões de anos.",
-        "No meu núcleo, a fusão nuclear transforma hidrogênio em hélio.",
-        "Fico no centro do sistema onde está a Terra.",
-        "Manchas escuras aparecem na minha superfície em ciclos de cerca de 11 anos.",
-        "O deus egípcio Rá me representava.",
-        "Sem mim, não haveria fotossíntese.",
-        "Daqui a bilhões de anos, vou virar uma gigante vermelha.",
-        "Minha superfície visível passa de 5 mil graus Celsius.",
-        "As auroras polares são causadas por partículas que eu lanço.",
-        "Nasço no leste e me ponho no oeste.",
-        "A sonda Parker foi enviada para chegar perto de mim.",
-        "Caberiam mais de um milhão de Terras dentro de mim.",
-        "O filtro na pele protege contra os meus raios ultravioleta.",
-        "Sou feito principalmente de hidrogênio e hélio.",
-        "Um eclipse acontece quando a Lua passa na minha frente."
+        "Um neutrino criado no meu miolo leva só uns 2 segundos para chegar à minha superfície.",
+        "Depois de virar gigante, vou terminar como uma anã branca.",
+        "Minha luz leva pouco mais de 8 minutos para chegar à Terra.",
+        "Monumentos antigos, como Stonehenge, foram alinhados com a minha posição em certas datas.",
+        "Apesar de me pintarem de amarelo, minha cor é branca.",
+        "O círculo vermelho da bandeira do Japão me representa.",
+        "Minha superfície tem cerca de 5.500 graus Celsius.",
+        "Partículas que eu lanço ajudam a criar as auroras.",
+        "No Antigo Egito, o deus Rá me representava.",
+        "O gás hélio foi descoberto primeiro em mim, durante um eclipse de 1868.",
+        "Faço energia juntando núcleos de hidrogênio para formar hélio.",
+        "Meu equador gira mais depressa que meus polos.",
+        "Dou uma volta no centro da Via Láctea.",
+        "Um telescópio espacial lançado para me estudar em 1995 acabou descobrindo milhares de cometas.",
+        "Manchas escuras aparecem em mim em ciclos de cerca de 11 anos."
       ],
-      "etiquetas": ["espaço", "estrela"]
+      "etiquetas": [
+        "espaço",
+        "estrela"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sun",
+          "dicas": [
+            1,
+            3,
+            5,
+            6,
+            7,
+            9,
+            10,
+            17,
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Parker_Solar_Probe",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Sol",
+          "dicas": [
+            4,
+            8,
+            12,
+            13,
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Flag_of_Japan",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ra",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/H%C3%A9lio",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Solar_and_Heliospheric_Observatory",
+          "dicas": [
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Solar_cycle",
+          "dicas": [
+            20
+          ]
+        }
+      ]
     },
     {
       "id": "ciencia-lua",
       "categoria": "lugar",
       "resposta": "Lua",
       "dicas": [
-        "Sou o único satélite natural da Terra.",
-        "A última missão tripulada que me visitou foi a Apollo 17, em 1972.",
-        "Neil Armstrong foi o primeiro a pisar em mim.",
-        "Estou a cerca de 384 mil quilômetros da Terra.",
+        "Acredita-se que nasci dos destroços de uma pancada gigantesca na Terra.",
+        "Segundo a tradição popular brasileira, São Jorge e seu cavalo aparecem em mim.",
         "Mostro sempre a mesma face para a Terra.",
+        "Minhas manchas escuras são chamadas de mares, mas são feitas de lava antiga.",
+        "Depois do Sol, sou o objeto mais brilhante do céu.",
         "Sou o quinto maior satélite natural do Sistema Solar.",
-        "Doze astronautas já caminharam sobre mim.",
-        "Causo a maior parte das marés dos oceanos.",
-        "A China pousou uma sonda no meu lado oculto em 2019.",
-        "Minhas manchas escuras são chamadas de mares, mas não têm água.",
-        "Lobisomens se transformam quando estou cheia.",
-        "A gravidade aqui é cerca de um sexto da terrestre.",
-        "Tenho fases: nova, crescente, cheia e minguante.",
-        "Há gelo de água escondido nas crateras dos meus polos.",
-        "Segundo a tradição popular, São Jorge aparece em mim.",
-        "Não tenho atmosfera de verdade, então o céu aqui é preto.",
-        "Uma teoria diz que me formei depois de uma colisão gigante com a Terra.",
-        "As pegadas dos astronautas continuam aqui porque não há vento.",
-        "Quando fico na sombra da Terra, fico avermelhada.",
-        "Sou o astro mais brilhante do céu noturno."
+        "Um astronauta improvisou um taco e bateu bolas de golfe em mim.",
+        "A China foi a primeira a pousar uma nave no meu lado que não se vê da Terra.",
+        "Doze astronautas já estiveram aqui na minha superfície.",
+        "As cinzas do geólogo Eugene Shoemaker foram mandadas para mim.",
+        "Estou me afastando da Terra uns 3,8 centímetros por ano.",
+        "Quando entro na sombra da Terra, ganho o apelido de \"de sangue\".",
+        "Sondas ajudaram a confirmar que há água congelada em crateras dos meus polos que nunca veem o Sol.",
+        "Um calendário muito usado pelos muçulmanos conta os meses pelas minhas fases.",
+        "A gravidade aqui é mais ou menos um sexto da terrestre.",
+        "Encolhi cerca de 90 metros no último bilhão de anos.",
+        "Os astronautas disseram que minha poeira tem cheiro de pólvora queimada.",
+        "Em 1972, a Apollo 17 levou os últimos astronautas do século XX que pisaram em mim.",
+        "Meus tremores podem durar até uma hora.",
+        "Minha superfície é cheia de crateras abertas por impactos."
       ],
-      "etiquetas": ["espaço", "satélite"]
+      "etiquetas": [
+        "espaço",
+        "satélite"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Lua",
+          "dicas": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            13,
+            18,
+            20
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Jorge",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Apollo_14",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Chang%27e_4",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Moon",
+          "dicas": [
+            9,
+            10,
+            11,
+            15,
+            16,
+            17,
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Lunar_eclipse",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Lunar_calendar",
+          "dicas": [
+            14
+          ]
+        }
+      ]
     },
     {
       "id": "ciencia-marte",
       "categoria": "lugar",
       "resposta": "Marte",
       "dicas": [
-        "Sou o quarto planeta a partir do Sol.",
-        "A sonda Viking 1 foi a primeira americana a pousar com sucesso aqui, em 1976.",
-        "Meu nome vem do deus romano da guerra.",
-        "Tenho duas luas pequenas, Fobos e Deimos.",
-        "Minha cor avermelhada vem do óxido de ferro na superfície.",
+        "Meu pôr do sol costuma ter tons de azul.",
         "A gravidade aqui é cerca de 38% da terrestre.",
-        "O Monte Olimpo, um dos maiores vulcões do Sistema Solar, fica aqui.",
-        "O robô Curiosity pousou aqui em 2012.",
-        "Meu dia dura pouco mais de 24 horas.",
-        "Fico entre a Terra e Júpiter.",
-        "Um pequeno helicóptero da NASA, o Ingenuity, voou aqui.",
-        "Meu ano dura quase dois anos terrestres.",
-        "Elon Musk quer levar pessoas para morar aqui.",
-        "O Valles Marineris, um cânion gigantesco, fica aqui.",
-        "Tenho calotas polares de gelo.",
-        "Tempestades de poeira podem cobrir minha superfície inteira.",
-        "Minha atmosfera é fina e feita principalmente de gás carbônico.",
+        "Minha cor avermelhada vem do óxido de ferro na superfície.",
+        "Vista daqui, uma das minhas luas nasce no oeste e se põe no leste, duas vezes por dia.",
+        "Já houve água líquida fluindo pela minha superfície em grandes inundações.",
+        "Astrônomos já discutiram se havia canais artificiais desenhados em mim.",
+        "Tenho as maiores tempestades de poeira do Sistema Solar.",
         "Num filme de 2015, Matt Damon fica preso sozinho aqui.",
-        "Tenho cerca de metade do diâmetro da Terra.",
-        "Há sinais de que já correu água líquida na minha superfície."
+        "Em mim fica um dos maiores vulcões do Sistema Solar, o Monte Olimpo.",
+        "Meu ano dura quase dois anos terrestres.",
+        "Meu dia dura só um pouco mais que o da Terra.",
+        "Um helicóptero que voou aqui levava um pedacinho do tecido do avião dos irmãos Wright.",
+        "Tenho um cânion gigantesco chamado Valles Marineris.",
+        "Um programa de rádio de 1938 fingiu uma invasão vinda de mim.",
+        "O robô Curiosity, da NASA, andou pelo meu solo.",
+        "Tenho calotas de gelo nos dois polos.",
+        "A empresa de foguetes de Elon Musk tem entre seus planos levar gente para morar aqui.",
+        "Sou um planeta rochoso, com paisagem parecida com os desertos da Terra.",
+        "Tenho duas luas pequenas, batizadas com nomes que significam pânico e terror.",
+        "Uma sonda instalada no meu solo registrou centenas de tremores."
       ],
-      "etiquetas": ["espaço", "planeta"]
+      "etiquetas": [
+        "espaço",
+        "planeta"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sunset",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Marte_(planeta)",
+          "dicas": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13,
+            15,
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Phobos_(moon)",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mars",
+          "dicas": [
+            6,
+            9,
+            16,
+            18,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Martian_(film)",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ingenuity_(helicopter)",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_War_of_the_Worlds_(1938_radio_drama)",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/SpaceX_Mars_colonization_program",
+          "dicas": [
+            17
+          ]
+        }
+      ]
     },
     {
       "id": "ciencia-1969",
       "categoria": "ano",
       "resposta": "1969",
       "dicas": [
-        "Neste ano, o homem pisou na Lua pela primeira vez.",
-        "Neste ano, o Concorde fez seu primeiro voo.",
+        "Neste ano, nasceram Jennifer Aniston e Michael Schumacher.",
+        "Neste ano, começou a circular \"O Pasquim\", semanário que virou símbolo de humor contra a ditadura.",
+        "Neste ano, Médici tomou posse como presidente do Brasil.",
+        "Neste ano, uma batida policial num bar de Nova York deu início à revolta de Stonewall.",
         "Neste ano, aconteceu o festival de Woodstock, nos Estados Unidos.",
-        "Neste ano, Pelé marcou seu milésimo gol, no Maracanã.",
-        "Neste ano, o embaixador dos Estados Unidos foi sequestrado no Rio por guerrilheiros.",
         "Neste ano, estreou o Jornal Nacional.",
-        "Neste ano, os Beatles fizeram seu último show, no telhado da Apple, em Londres.",
-        "Neste ano, a primeira mensagem foi enviada pela ARPANET.",
-        "Neste ano, Médici assumiu a presidência do Brasil.",
         "Neste ano, Richard Nixon tomou posse como presidente dos Estados Unidos.",
-        "Neste ano, aconteceu a revolta de Stonewall, em Nova York.",
-        "Neste ano, nasceram Jennifer Aniston e Jennifer Lopez.",
-        "Neste ano, o Boeing 747 voou pela primeira vez.",
-        "Neste ano, a seleção de João Saldanha garantiu vaga para a Copa do México.",
-        "Neste ano, Scooby-Doo estreou na TV americana.",
-        "Neste ano, Charles de Gaulle deixou a presidência da França.",
-        "Neste ano, a Apollo 12 também levou astronautas à Lua.",
+        "Neste ano, um ser humano pisou na Lua pela primeira vez.",
+        "Neste ano, estreou \"Perdidos na Noite\", que levou o Oscar de melhor filme mesmo proibido para menores nos EUA.",
+        "Neste ano, saiu o disco \"Abbey Road\".",
+        "Neste ano, foi criada a Embraer, tendo Ozires Silva como primeiro presidente.",
+        "Neste ano, guerrilheiros sequestraram o embaixador dos Estados Unidos no Brasil.",
         "Neste ano, estreou \"Vila Sésamo\" nos Estados Unidos.",
-        "Neste ano, nasceu Michael Schumacher.",
-        "Neste ano, o grupo Monty Python estreou seu programa na BBC."
+        "Neste ano, os Beatles fizeram a última apresentação ao vivo, num telhado em Londres.",
+        "Neste ano, Charles de Gaulle renunciou depois de perder um referendo.",
+        "Neste ano, um grupo de humoristas ingleses estreou na BBC o programa \"Monty Python\".",
+        "Neste ano, Pelé marcou seu milésimo gol, no Maracanã.",
+        "Neste ano, o avião supersônico Concorde fez seu primeiro voo.",
+        "Neste ano, um cachorro medroso chamado Scooby-Doo estreou na TV americana.",
+        "Neste ano, o Boeing 747 voou pela primeira vez."
       ],
-      "etiquetas": ["espaço", "anos 1960"]
+      "etiquetas": [
+        "espaço",
+        "anos 1960"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1969",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/O_Pasquim",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Em%C3%ADlio_Garrastazu_M%C3%A9dici",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Stonewall_riots",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Woodstock",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Jornal_Nacional",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Richard_Nixon",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Apollo_11",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Midnight_Cowboy",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Abbey_Road",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Embraer",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Charles_Burke_Elbrick",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Sesame_Street",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Beatles%27_rooftop_concert",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Charles_de_Gaulle",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Monty_Python%27s_Flying_Circus",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pel%C3%A9",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Concorde",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Scooby-Doo",
+          "dicas": [
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Boeing_747",
+          "dicas": [
+            20
+          ]
+        }
+      ]
     },
     {
       "id": "ciencia-2007",
       "categoria": "ano",
       "resposta": "2007",
       "dicas": [
-        "Neste ano, a Apple lançou o primeiro iPhone.",
-        "Neste ano, Romênia e Bulgária entraram na União Europeia.",
-        "Neste ano, o Rio de Janeiro sediou os Jogos Pan-Americanos.",
-        "Neste ano, o Brasil foi confirmado como sede da Copa do Mundo de 2014.",
-        "Neste ano, a Amazon lançou o primeiro Kindle.",
-        "Neste ano, saiu o último livro da série Harry Potter.",
-        "Neste ano, Kaká foi eleito o melhor jogador do mundo.",
-        "Neste ano, começou a TV digital aberta no Brasil, em São Paulo.",
-        "Neste ano, o Cristo Redentor foi eleito uma das Sete Novas Maravilhas do Mundo.",
-        "Neste ano, Nicolas Sarkozy foi eleito presidente da França.",
-        "Neste ano, o papa Bento XVI visitou o Brasil e canonizou Frei Galvão.",
-        "Neste ano, o Google anunciou o sistema Android.",
-        "Neste ano, Lula começou seu segundo mandato.",
-        "Neste ano, estreou o filme \"Tropa de Elite\".",
-        "Neste ano, a Apple Computer tirou \"Computer\" do nome.",
-        "Neste ano, um avião da TAM se acidentou no Aeroporto de Congonhas.",
-        "Neste ano, o Brasil venceu a Argentina por 3 a 0 na final da Copa América.",
-        "Neste ano, Cristina Kirchner foi eleita presidente da Argentina.",
         "Neste ano, Rihanna lançou o sucesso \"Umbrella\".",
-        "Neste ano, começou nos Estados Unidos a crise das hipotecas subprime."
+        "Neste ano, Kaká foi eleito o melhor jogador do mundo.",
+        "Neste ano, estreou o filme \"Tropa de Elite\".",
+        "Neste ano, Romênia e Bulgária entraram na União Europeia.",
+        "Neste ano, o sistema Android foi anunciado por um grupo de empresas liderado pelo Google.",
+        "Neste ano, o Brasil foi confirmado como sede da Copa do Mundo de 2014.",
+        "Neste ano, o Brasil venceu a Argentina por 3 a 0 na final da Copa América.",
+        "Neste ano, Os Simpsons ganharam seu primeiro filme no cinema.",
+        "Neste ano, começou a TV digital aberta no Brasil, em São Paulo.",
+        "Neste ano, a Apple lançou o primeiro iPhone.",
+        "Neste ano, a Apple tirou a palavra \"Computer\" do nome.",
+        "Neste ano, saiu o último dos sete livros principais de Harry Potter.",
+        "Neste ano, Al Gore dividiu o Nobel da Paz com um painel da ONU sobre o clima.",
+        "Neste ano, o Cristo Redentor entrou para as Sete Novas Maravilhas do Mundo.",
+        "Neste ano, o papa Bento XVI visitou o Brasil e canonizou Frei Galvão.",
+        "Neste ano, Kimi Räikkönen foi campeão de Fórmula 1 por um ponto.",
+        "Neste ano, estourou nos Estados Unidos a crise das hipotecas \"subprime\".",
+        "Neste ano, a Amazon lançou o primeiro Kindle.",
+        "Neste ano, um avião da TAM não conseguiu frear na pista de Congonhas.",
+        "Neste ano, Nicolas Sarkozy foi eleito presidente da França."
       ],
-      "etiquetas": ["tecnologia", "anos 2000"]
+      "etiquetas": [
+        "tecnologia",
+        "anos 2000"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Umbrella_(song)",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Kak%C3%A1",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tropa_de_Elite_(filme)",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2007_enlargement_of_the_European_Union",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Android_(operating_system)",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Simpsons_Movie",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Televis%C3%A3o_digital_no_Brasil",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Apple_Inc.",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Deathly_Hallows",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Al_Gore",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/New7Wonders_of_the_World",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Frei_Galv%C3%A3o",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2007_Formula_One_World_Championship",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Subprime_mortgage_crisis",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Amazon_Kindle",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Voo_TAM_3054",
+          "dicas": [
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2007_French_presidential_election",
+          "dicas": [
+            20
+          ]
+        }
+      ]
     },
     {
       "id": "ciencia-1998",
       "categoria": "ano",
       "resposta": "1998",
       "dicas": [
-        "Neste ano, o Google foi fundado.",
-        "Neste ano, o Sistema Telebrás foi privatizado.",
-        "Neste ano, a França venceu o Brasil por 3 a 0 na final da Copa do Mundo.",
-        "Neste ano, o primeiro módulo da Estação Espacial Internacional foi lançado.",
-        "Neste ano, Fernando Henrique Cardoso foi reeleito presidente.",
-        "Neste ano, \"Titanic\" ganhou 11 Oscars.",
+        "Neste ano, Larry Page e Sergey Brin fundaram o Google.",
+        "Neste ano, o escândalo de Bill Clinton com Monica Lewinsky veio a público.",
         "Neste ano, foi assinado o Acordo da Sexta-Feira Santa, na Irlanda do Norte.",
         "Neste ano, Tim Maia morreu.",
-        "Neste ano, a Apple lançou o primeiro iMac, de plástico translúcido.",
-        "Neste ano, o Japão sediou os Jogos Olímpicos de Inverno, em Nagano.",
-        "Neste ano, o escândalo de Monica Lewinsky veio a público.",
-        "Neste ano, estreou o filme \"Central do Brasil\", de Walter Salles.",
+        "Neste ano, Fernando Henrique Cardoso foi reeleito presidente.",
+        "Neste ano, Michael Jordan ganhou seu sexto título da NBA.",
+        "Neste ano, começou a ser montada no espaço a Estação Espacial Internacional.",
+        "Neste ano, estreou o filme \"Central do Brasil\".",
         "Neste ano, Frank Sinatra morreu.",
-        "Neste ano, a Copa do Mundo teve 32 seleções pela primeira vez.",
-        "Neste ano, o Viagra foi aprovado nos Estados Unidos.",
-        "Neste ano, Michael Jordan ganhou seu sexto título da NBA com o Chicago Bulls.",
-        "Neste ano, entrou em vigor o atual Código de Trânsito Brasileiro.",
+        "Neste ano, o Corinthians foi campeão brasileiro.",
+        "Neste ano, foi lançado o jogo \"The Legend of Zelda: Ocarina of Time\".",
+        "Neste ano, entrou em vigor o Código de Trânsito Brasileiro.",
+        "Neste ano, a França venceu o Brasil por 3 a 0 na final da Copa do Mundo.",
+        "Neste ano, o Japão sediou os Jogos Olímpicos de Inverno, em Nagano.",
         "Neste ano, os jogos Pokémon Red e Blue chegaram aos Estados Unidos.",
-        "Neste ano, foi lançado \"The Legend of Zelda: Ocarina of Time\".",
-        "Neste ano, o Corinthians foi campeão brasileiro."
+        "Neste ano, o Viagra foi aprovado nos Estados Unidos.",
+        "Neste ano, \"Titanic\" ganhou 11 Oscars.",
+        "Neste ano, José Saramago levou o Nobel de Literatura.",
+        "Neste ano, o Sistema Telebrás foi privatizado.",
+        "Neste ano, a Apple lançou o primeiro iMac, de plástico translúcido."
       ],
-      "etiquetas": ["tecnologia", "anos 1990"]
+      "etiquetas": [
+        "tecnologia",
+        "anos 1990"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Google",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Clinton%E2%80%93Lewinsky_scandal",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Good_Friday_Agreement",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tim_Maia",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Elei%C3%A7%C3%A3o_presidencial_no_Brasil_em_1998",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1998_NBA_Finals",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/International_Space_Station",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Central_do_Brasil_(filme)",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Frank_Sinatra",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_1998",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/C%C3%B3digo_de_Tr%C3%A2nsito_Brasileiro",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1998_Winter_Olympics",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red_and_Blue",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Sildenafil",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Titanic_(1997_film)",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Jos%C3%A9_Saramago",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Privatiza%C3%A7%C3%A3o_da_Telebr%C3%A1s",
+          "dicas": [
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/IMac_G3",
+          "dicas": [
+            20
+          ]
+        }
+      ]
     }
   ]
 }

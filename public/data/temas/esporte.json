@@ -7,30 +7,62 @@
       "categoria": "pessoa",
       "resposta": "Pelé",
       "dicas": [
+        "Em 1995, virei ministro do Esporte no governo Fernando Henrique Cardoso.",
+        "Passei a infância pobre em Bauru e ganhei uns trocados servindo em casas de chá.",
+        "Meu velório começou no estádio da Vila Belmiro, em Santos.",
+        "Numa semifinal de Copa contra a França, marquei três gols no segundo tempo.",
+        "Na Copa de 1962, fiquei de fora por contusão e meu substituto foi Amarildo.",
+        "Meu pai, Dondinho, também era jogador de futebol.",
+        "Atuei num filme de 1981 sobre um jogo entre prisioneiros aliados e um time alemão, na Segunda Guerra.",
+        "Compus músicas para a trilha de um filme sobre a minha própria vida, assinada por Sérgio Mendes.",
+        "Segundo o Guinness, marquei 1.279 gols, contando os amistosos.",
         "Nasci em Três Corações, Minas Gerais, em 1940.",
-        "Meu nome de batismo foi inspirado no inventor Thomas Edison.",
-        "Joguei quase toda a minha carreira no Santos.",
-        "Meu pai, Dondinho, também foi jogador de futebol.",
-        "Em 1961, fiz no Maracanã um gol tão bonito que ganhou uma placa e originou a expressão “gol de placa”.",
-        "Fui campeão do mundo aos 17 anos, na Copa da Suécia.",
-        "Sou o único jogador a ganhar três Copas do Mundo.",
-        "Passei a infância em Bauru, no interior de São Paulo.",
-        "Na Copa de 1958, fiz três gols na semifinal contra a França.",
-        "Usava a camisa 10 da Seleção Brasileira.",
-        "Na Copa de 1962, me machuquei no segundo jogo e fui substituído por Amarildo.",
-        "Encerrei a carreira no New York Cosmos, nos Estados Unidos.",
-        "Marquei meu milésimo gol de pênalti, no Maracanã, contra o Vasco, em 1969.",
-        "Fui Ministro Extraordinário do Esporte no governo Fernando Henrique.",
-        "Atuei com Sylvester Stallone no filme “Fuga para a Vitória”.",
         "Dividi com Maradona o prêmio de Jogador do Século da FIFA.",
+        "Encerrei a carreira nos Estados Unidos, no New York Cosmos.",
+        "Meu nome de batismo foi inspirado no inventor Thomas Edison.",
         "Na final da Copa de 1970, abri o placar de cabeça contra a Itália.",
-        "Na final da Copa de 1958, contra a Suécia, marquei dois gols.",
-        "Morri em dezembro de 2022, em São Paulo.",
-        "Meu velório foi no gramado da Vila Belmiro."
+        "Em 1970, uma marca esportiva me pagou para amarrar as chuteiras em campo, antes de um jogo das quartas de final.",
+        "Fiz meu milésimo gol de pênalti, contra o Vasco.",
+        "Em 2023, meu apelido virou verbete de dicionário, significando alguém fora do comum.",
+        "Um gol meu contra o Fluminense, no Maracanã, deu origem à expressão “gol de placa”.",
+        "Fui condecorado cavaleiro honorário pela rainha Elizabeth II.",
+        "Fui campeão do mundo aos 17 anos."
       ],
       "etiquetas": [
         "futebol",
         "brasil"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Pelé",
+          "dicas": [
+            1,
+            5,
+            6,
+            10,
+            17,
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pelé",
+          "dicas": [
+            2,
+            3,
+            4,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            19,
+            20
+          ]
+        }
       ]
     },
     {
@@ -38,31 +70,73 @@
       "categoria": "pessoa",
       "resposta": "Ayrton Senna",
       "dicas": [
-        "Nasci em São Paulo, em 1960.",
+        "No fim de semana em que morri, levei no carro uma bandeira da Áustria para homenagear um colega.",
+        "Num treino na Bélgica, cheguei primeiro para socorrer o francês Érik Comas, que tinha batido forte.",
         "Estreei na Fórmula 1 em 1984, pela pequena equipe Toleman.",
-        "Fui tricampeão mundial de Fórmula 1.",
-        "Minha primeira vitória na F1 foi sob chuva, em Portugal, em 1985, pela Lotus.",
-        "Conquistei meus três títulos mundiais pela McLaren.",
-        "Tive uma rivalidade histórica com o francês Alain Prost.",
-        "Fui campeão da Fórmula 3 britânica em 1983.",
+        "Viraram símbolo das minhas vitórias os acordes do “Tema da Vitória”, nas transmissões da Globo.",
+        "Fui campeão da Fórmula 3 britânica em 1983, numa disputa apertada com Martin Brundle.",
         "Venci o GP de Mônaco seis vezes.",
-        "Meu capacete era amarelo, com faixas verde e azul.",
-        "Em 1991, venci em Interlagos terminando a prova preso na sexta marcha.",
-        "Na chuva de Mônaco, em 1984, cheguei em segundo com um carro bem inferior.",
-        "Em 1989 e 1990, o título foi decidido em batidas com Prost em Suzuka.",
-        "Morri em 1994, num acidente no GP de San Marino, em Ímola.",
+        "Em 1991, venci em casa tendo de guiar as voltas finais com o câmbio travado na sexta marcha.",
         "Meu acidente fatal foi na curva Tamburello.",
-        "Quando morri, corria pela Williams.",
-        "Minha irmã Viviane criou um instituto de educação que leva meu nome.",
-        "Em 1993, em Donington, fiz uma primeira volta lendária na chuva.",
-        "Comecei a correr de kart ainda criança.",
-        "Minhas vitórias ficaram marcadas pelo “Tema da Vitória” nas transmissões da Globo.",
-        "Costumava carregar a bandeira do Brasil na volta da vitória."
+        "Além das pistas, eu me dedicava a jet skis, aeromodelos e principalmente helicópteros.",
+        "Depois de uma vitória em Detroit, em 1986, pedi a um torcedor a bandeira do Brasil para a volta de comemoração.",
+        "Minha primeira vitória na F1 foi sob chuva, em Portugal, em 1985.",
+        "Lancei em 1994 um personagem infantil de quadrinhos inspirado em mim.",
+        "Quando morri, em 1994, corria pela Williams.",
+        "Em 1989 e 1990, o título foi decidido em batidas com Alain Prost, no Japão.",
+        "Fui tricampeão mundial de Fórmula 1.",
+        "No fim de 1992, testei um carro da Fórmula Indy pela equipe Penske, no Arizona.",
+        "Meu capacete era amarelo, com faixas verde e azul.",
+        "Nasci em São Paulo, em 1960.",
+        "Meu primeiro kart foi montado pelo meu pai com um motor de cortador de grama.",
+        "Minha irmã Viviane criou um instituto para crianças e jovens que leva meu nome."
       ],
       "etiquetas": [
         "fórmula 1",
         "automobilismo",
         "brasil"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ayrton_Senna",
+          "dicas": [
+            1,
+            2,
+            5,
+            6,
+            8,
+            10,
+            11,
+            14,
+            15,
+            16,
+            17,
+            19
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ayrton_Senna",
+          "dicas": [
+            3,
+            9,
+            12,
+            13,
+            18,
+            20
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tema_da_Vitória",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1991_Brazilian_Grand_Prix",
+          "dicas": [
+            7
+          ]
+        }
       ]
     },
     {
@@ -70,31 +144,58 @@
       "categoria": "pessoa",
       "resposta": "Michael Jordan",
       "dicas": [
-        "Nasci no Brooklyn, em Nova York, em 1963.",
-        "Cresci na Carolina do Norte e joguei pela universidade do estado.",
+        "Contracenei com o Pernalonga num filme de 1996.",
+        "Minha camisa mais famosa é a de número 23.",
+        "Em 2001, voltei a jogar dizendo que doaria meu salário às vítimas do 11 de setembro.",
+        "Na faculdade, fiz o arremesso que decidiu o título universitário de 1982.",
+        "Fui dono majoritário do time de Charlotte na NBA, até 2023.",
+        "Depois de voltar do beisebol, joguei um tempo com a camisa 45.",
+        "Fui ouro olímpico em 1984 e em 1992.",
+        "Fui escolhido só em terceiro lugar no draft de 1984.",
+        "Num jogo de final, fiz 38 pontos mesmo passando mal; a partida virou o “jogo da gripe”.",
         "Fui seis vezes campeão da NBA.",
-        "Usava a camisa 23.",
-        "Fui escolhido em terceiro lugar no draft de 1984.",
-        "Venci o torneio de enterradas da NBA em 1987 e 1988.",
-        "Joguei quase toda a carreira no Chicago Bulls.",
-        "Em 1993, parei e fui tentar a sorte no beisebol profissional.",
-        "Fui ouro olímpico em Los Angeles 1984.",
-        "Fiz parte do Dream Team em Barcelona 1992.",
-        "Minha silhueta numa enterrada virou logotipo de uma linha de tênis da Nike.",
-        "Fui eleito o melhor jogador das finais em todos os títulos que ganhei.",
-        "Contracenei com Pernalonga no filme “Space Jam”.",
-        "Venci dois tricampeonatos seguidos: de 1991 a 1993 e de 1996 a 1998.",
-        "Encerrei a carreira no Washington Wizards, em 2003.",
-        "Fui eleito calouro do ano da NBA na minha primeira temporada.",
-        "A série documental “Arremesso Final” conta a minha história.",
-        "Fui dono do time de Charlotte na NBA.",
-        "Na faculdade, fiz a cesta que decidiu o título universitário de 1982.",
-        "Sou considerado por muitos o maior jogador de basquete de todos os tempos."
+        "Em todas as finais da NBA que venci, fui eleito o melhor jogador delas.",
+        "Minhas enterradas saltando da linha do lance livre me renderam o apelido “Sua Alteza do Ar”.",
+        "Ganhei o torneio de enterradas da NBA em 1987 e em 1988.",
+        "Minha série documental, lançada em 2020, ganhou um prêmio Emmy.",
+        "No segundo ano do colégio, fui considerado baixo demais para o time principal.",
+        "Em 1993, parei no auge e fui tentar a sorte no beisebol.",
+        "Nasci no Brooklyn, em Nova York, em 1963.",
+        "Encerrei a carreira de jogador no Washington Wizards, em 2003.",
+        "Sou sócio de uma equipe de corridas na NASCAR, a 23XI.",
+        "Quando criança, copiei do meu pai a mania de pôr a língua para fora quando me concentrava."
       ],
       "etiquetas": [
         "basquete",
         "nba",
         "estados unidos"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michael_Jordan",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        }
       ]
     },
     {
@@ -102,30 +203,57 @@
       "categoria": "pessoa",
       "resposta": "Usain Bolt",
       "dicas": [
-        "Nasci na Jamaica, em 1986.",
-        "Tenho oito medalhas de ouro olímpicas.",
-        "Corria os 100 e os 200 metros rasos.",
-        "Na infância, jogava críquete antes de me dedicar às pistas.",
-        "Em Pequim 2008, desacelerei antes da linha e ainda bati o recorde mundial dos 100 m.",
-        "Em 2009, em Berlim, fiz 9s58 nos 100 metros.",
-        "Minha comemoração famosa é apontar para o alto, como um arqueiro.",
-        "Fui campeão mundial júnior dos 200 m aos 15 anos, em Kingston.",
-        "Venci os 100 e os 200 m em três Olimpíadas seguidas: Pequim, Londres e Rio.",
-        "Perdi um ouro olímpico porque um colega de revezamento foi pego no doping.",
-        "Tenho 1,95 m, muito alto para um velocista.",
-        "No Mundial de 2011, em Daegu, fui desclassificado dos 100 m por queimar a largada.",
-        "Meu treinador era Glen Mills.",
-        "Disse ter comido cerca de mil nuggets de frango durante os Jogos de Pequim.",
-        "Minha última prova foi no Mundial de Londres 2017, quando me machuquei no revezamento.",
-        "Depois de parar, treinei com um time de futebol da Austrália.",
+        "Assinei com a Puma depois de vencer o Mundial Júnior dos 200 m, em 2002, em Kingston.",
+        "Fui eleito várias vezes o esportista do ano no prêmio Laureus.",
+        "Aos 15 anos, eu já tinha 1,95 m de altura.",
+        "Depois das pistas, tentei o futebol e cheguei a jogar um amistoso por um clube da Noruega.",
+        "Em 2017, me machuquei no revezamento na última prova da carreira.",
+        "Também em 2009, cravei 19s19 nos 200 metros.",
+        "Em Londres 2012, depois dos 200 m, paguei cinco flexões, uma para cada ouro olímpico que eu tinha.",
+        "No Mundial de 2011, na Coreia do Sul, fui eliminado da final dos 100 m por queimar a largada.",
+        "Em Pequim 2008, bati o recorde dos 100 m desacelerando para comemorar e com o cadarço desamarrado.",
         "Sou torcedor do Manchester United.",
-        "Meu patrocinador de material esportivo era a Puma.",
-        "Tenho escoliose, um desvio na coluna.",
-        "Muitos me chamam de homem mais rápido da história."
+        "Meus pais tinham uma mercearia numa cidadezinha do interior, e eu jogava bola na rua com meu irmão.",
+        "Em 2009, em Berlim, fiz os 100 metros em 9s58.",
+        "Ganhei os 100 e os 200 metros em três Olimpíadas seguidas.",
+        "Perdi um ouro olímpico de revezamento por causa do doping de um colega.",
+        "Nasci na Jamaica, em 1986.",
+        "Sou conhecido pelo jeito descontraído e por adorar dançar.",
+        "Foi meu treinador de críquete quem percebeu minha velocidade e me mandou para o atletismo.",
+        "Em 2005, passei a treinar com Glen Mills.",
+        "Ao todo, ganhei oito medalhas de ouro olímpicas.",
+        "Em 2019, estreei como produtor musical de dancehall."
       ],
       "etiquetas": [
         "atletismo",
         "olimpíadas"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Usain_Bolt",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        }
       ]
     },
     {
@@ -133,30 +261,62 @@
       "categoria": "pessoa",
       "resposta": "Gustavo Kuerten",
       "dicas": [
-        "Nasci em Florianópolis, em 1976.",
-        "Fui tricampeão de Roland Garros.",
-        "Ganhei meu primeiro Grand Slam em 1997, quando era apenas o 66º do ranking.",
-        "Em 2001, desenhei um coração no saibro de Paris.",
-        "Meu técnico de longa data foi Larri Passos.",
-        "Fui o primeiro brasileiro a terminar um ano como número 1 do ranking da ATP.",
-        "Meu pai morreu quando eu tinha 8 anos, enquanto arbitrava uma partida de tênis.",
-        "Meu irmão caçula, Guilherme, tinha paralisia cerebral e inspirou meu instituto.",
-        "Em 2000, venci a Masters Cup em Lisboa derrotando Sampras e Agassi.",
-        "Em 1997, joguei Roland Garros com um uniforme azul e amarelo que marcou época.",
-        "Problemas no quadril encurtaram minha carreira.",
-        "Jogava com uma faixa na cabeça e o cabelo cacheado.",
-        "Meu backhand era de uma mão só.",
-        "Fiz minha despedida em Roland Garros, em 2008.",
-        "Entrei no Hall da Fama do tênis em 2012.",
+        "Costumo pegar ondas nas praias da cidade onde nasci.",
+        "Venci um francês em 1999 numa Copa Davis num quinto set que terminou em 9 a 7.",
         "Na abertura da Rio 2016, levei a tocha olímpica para dentro do Maracanã.",
-        "Sou torcedor do Avaí.",
-        "Tenho ascendência alemã.",
-        "Meu esporte se joga com raquete.",
-        "Sou o maior tenista masculino da história do Brasil."
+        "Em 2000, venci Sampras e Agassi em jogos seguidos e levei um torneio em Lisboa.",
+        "Entrei no Hall da Fama Internacional do Tênis em 2012.",
+        "Meu pai morreu quando eu tinha 8 anos, enquanto arbitrava uma partida de tênis.",
+        "Conheci meu técnico de longa data, Larri Passos, quando tinha 14 anos.",
+        "Em 2000, terminei o ano como número 1 do mundo no tênis.",
+        "Em 2010, recebi o troféu Philippe Chatrier, a maior honraria do tênis mundial.",
+        "Em 1997, ganhei meu primeiro Grand Slam quando era apenas o 66º do ranking.",
+        "No fim de 2001, o quadril passou a me atrapalhar e depois precisei de cirurgia.",
+        "Jogava com a mão direita e batia o backhand com uma mão só.",
+        "Nas três vezes em que fui campeão em Paris, eliminei o russo Kafelnikov nas quartas de final.",
+        "Em 2001, desenhei um enorme coração no saibro de Paris.",
+        "Fui tricampeão em Roland Garros.",
+        "Recebi meu primeiro troféu em Paris das mãos de dois ídolos: Björn Borg e Guillermo Vilas.",
+        "Nasci em Florianópolis, em 1976.",
+        "Minha família tem origem principalmente alemã.",
+        "No futebol, torço pelo Avaí.",
+        "Em 2008, na minha despedida de Paris, entrei em quadra com o mesmo uniforme azul e amarelo de 1997."
       ],
       "etiquetas": [
         "tênis",
         "brasil"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Gustavo_Kuerten",
+          "dicas": [
+            1,
+            7,
+            9,
+            10,
+            11,
+            18,
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Gustavo_Kuerten",
+          "dicas": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            20
+          ]
+        }
       ]
     },
     {
@@ -164,31 +324,68 @@
       "categoria": "pessoa",
       "resposta": "Oscar Schmidt",
       "dicas": [
-        "Nasci em Natal, no Rio Grande do Norte, em 1958.",
-        "Cresci em Brasília, onde comecei a jogar.",
-        "Joguei cinco Olimpíadas pelo Brasil.",
+        "Disputei cinco Olimpíadas pelo Brasil.",
+        "Um garoto que morava na Itália me via jogar e me tinha como ídolo: Kobe Bryant.",
+        "Morri em 2026, aos 68 anos.",
+        "Nasci numa cidade, mas foi em Brasília, já adolescente, que comecei no basquete.",
+        "Entrei no Hall da Fama do basquete dos Estados Unidos em 2013.",
+        "Meu número da sorte era o 14.",
+        "Em 2001, ultrapassei a marca de pontos de Kareem Abdul-Jabbar.",
+        "Em 1998, tentei a política e me candidatei a senador por São Paulo.",
+        "Um sobrinho meu foi campeão olímpico, mas no vôlei de praia.",
         "Marquei mais de mil pontos em Jogos Olímpicos.",
-        "Em 1987, fui campeão pan-americano vencendo os Estados Unidos em Indianápolis.",
-        "Na final do Pan de 1987, marquei 46 pontos.",
-        "Fui escolhido no draft da NBA, mas preferi seguir defendendo a Seleção.",
-        "Joguei muitos anos na Itália.",
-        "Meu arremesso de três pontos era famoso.",
-        "Entrei no Hall da Fama do basquete, nos Estados Unidos, em 2013.",
-        "Meu irmão Tadeu é apresentador de TV.",
-        "Em Seul 1988, marquei 55 pontos contra a Espanha.",
-        "Joguei também na Espanha, pelo Valladolid.",
-        "Encerrei a carreira em 2003, no Flamengo, aos 45 anos.",
-        "A partir de 2011, tratei um tumor no cérebro.",
-        "Minha última Olimpíada foi em Atlanta 1996.",
-        "Virei palestrante motivacional depois de parar.",
-        "Sou o maior ídolo do basquete masculino brasileiro.",
-        "Meu esporte se joga com cestas e cinco jogadores por time.",
-        "Sou um dos maiores cestinhas da história do basquete."
+        "Nasci em Natal, no Rio Grande do Norte, em 1958.",
+        "Meu primeiro treinador me passou um trabalho especial de coordenação para melhorar o arremesso.",
+        "Um irmão meu ficou conhecido como jornalista e apresentador de TV.",
+        "Em Seul 1988, marquei 55 pontos num só jogo, contra a Espanha.",
+        "Passei boa parte da carreira na Itália, onde fui várias vezes o cestinha do campeonato.",
+        "Em 1987, fui campeão pan-americano vencendo os Estados Unidos em plena Indianápolis.",
+        "Fui escolhido pelos New Jersey Nets no draft de 1984, mas preferi não entrar na NBA.",
+        "Meu pai era militar e tinha ascendência alemã.",
+        "Encerrei a carreira em 2003, jogando pelo Flamengo.",
+        "Também joguei na Espanha, pelo Valladolid, e fui cestinha do campeonato de lá."
       ],
       "etiquetas": [
         "basquete",
         "brasil",
         "olimpíadas"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Oscar_Schmidt",
+          "dicas": [
+            1,
+            2,
+            5,
+            7,
+            10,
+            15,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Oscar_Schmidt",
+          "dicas": [
+            3,
+            4,
+            6,
+            8,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bruno_Schmidt",
+          "dicas": [
+            9
+          ]
+        }
       ]
     },
     {
@@ -196,31 +393,63 @@
       "categoria": "pessoa",
       "resposta": "Muhammad Ali",
       "dicas": [
+        "Em 1978, um gibi me colocou para enfrentar o Superman.",
+        "Em 1974, encarei George Foreman no Zaire, na chamada “Rumble in the Jungle”.",
+        "Minha terceira luta contra Joe Frazier foi em Manila, sob um calor de quase 38 graus.",
+        "Costumava anunciar antes da luta em que assalto ia derrubar o adversário.",
+        "Minha filha Laila também se tornou boxeadora profissional.",
+        "Em 1990, fui ao Iraque falar com Saddam Hussein e consegui a libertação de reféns americanos.",
+        "Lancei discos de poesia falada que foram indicados ao Grammy.",
+        "Comecei a treinar boxe aos 12 anos, depois que um ladrão levou minha bicicleta.",
+        "Em 2005, recebi do presidente George W. Bush a Medalha Presidencial da Liberdade.",
+        "Em 1976, enfrentei o japonês Antonio Inoki.",
+        "Perdi meus títulos por me recusar a lutar na Guerra do Vietnã.",
+        "Minha estrela na Calçada da Fama de Hollywood fica numa parede, para ninguém pisar.",
+        "Fui o primeiro peso-pesado a conquistar o cinturão três vezes.",
+        "Nos Jogos de 1996, em Atlanta, coube a mim acender a chama olímpica.",
+        "Fui ouro olímpico em Roma, em 1960.",
+        "Contei num livro que joguei minha medalha olímpica num rio, depois de sofrer racismo num restaurante.",
         "Nasci em Louisville, no Kentucky, em 1942.",
-        "Comecei no boxe aos 12 anos, depois que roubaram minha bicicleta.",
-        "Fui ouro olímpico em Roma 1960.",
-        "Meu nome de batismo era Cassius Clay.",
-        "Ganhei meu primeiro título mundial dos pesos-pesados contra Sonny Liston, em 1964.",
-        "Me converti ao islamismo.",
-        "Perdi meu título por me recusar a servir na Guerra do Vietnã.",
-        "Em 1971, perdi para Joe Frazier na chamada “Luta do Século”.",
-        "Em 1974, venci George Foreman no Zaire, na luta conhecida como “Rumble in the Jungle”.",
-        "Dizia que flutuava como borboleta e picava como abelha.",
-        "Fui campeão mundial dos pesos-pesados três vezes.",
-        "Enfrentei Joe Frazier de novo em Manila, em 1975.",
-        "Em 1976, enfrentei o lutador japonês Antonio Inoki numa luta mista.",
-        "Acendi a pira olímpica nos Jogos de Atlanta, em 1996.",
-        "Convivi por décadas com o mal de Parkinson.",
-        "Minha filha Laila também foi boxeadora.",
-        "Will Smith me interpretou no cinema.",
-        "Costumava dizer que eu era o maior de todos.",
-        "Morri em 2016, nos Estados Unidos.",
-        "Sou considerado um dos maiores boxeadores da história."
+        "Will Smith foi indicado ao Oscar por me interpretar num filme de 2001.",
+        "Fui campeão mundial dos pesos-pesados pela primeira vez ao derrotar Sonny Liston, em 1964.",
+        "Meu nome de batismo era Cassius Clay."
       ],
       "etiquetas": [
         "boxe",
         "lutas",
         "estados unidos"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Muhammad_Ali",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Hollywood_Walk_of_Fame",
+          "dicas": [
+            12
+          ]
+        }
       ]
     },
     {
@@ -228,30 +457,67 @@
       "categoria": "pessoa",
       "resposta": "Ronaldo Fenômeno",
       "dicas": [
-        "Nasci no Rio de Janeiro, em 1976.",
-        "Comecei no São Cristóvão e me profissionalizei no Cruzeiro.",
-        "Fui à Copa de 1994 com 17 anos, mas não entrei em campo.",
-        "Joguei no PSV, da Holanda.",
-        "Fui artilheiro do Campeonato Espanhol pelo Barcelona.",
-        "Defendi Inter e Milan, os dois grandes rivais de Milão.",
-        "Usava a camisa 9 da Seleção.",
-        "Tive uma convulsão horas antes da final da Copa de 1998.",
-        "Sofri lesões gravíssimas no joelho quando jogava na Inter.",
-        "Na final da Copa de 2002, fiz os dois gols contra a Alemanha.",
+        "Séries de lesões no joelho me deixaram quase três anos parado.",
+        "Em 2021, virei sócio majoritário do clube que me revelou.",
+        "Mesmo torcendo pelo Flamengo, assinei com o Corinthians na minha volta ao Brasil.",
+        "Fiz um corte de cabelo estranho na Copa de 2002 para a imprensa parar de falar da minha lesão na perna.",
+        "Nasci em Itaguaí, em 1976, e fui criado no bairro carioca de Bento Ribeiro.",
+        "Aos 20 anos, jogando pelo Barcelona, fui o mais jovem eleito melhor do mundo pela FIFA.",
+        "Fui dono de um time da Espanha, o Valladolid.",
+        "Nasci no dia 18 de setembro, mas só fui registrado no dia 22.",
         "Fui o artilheiro da Copa de 2002, com oito gols.",
-        "Em 2002, usei um corte de cabelo com um tufo só na frente.",
-        "Fui eleito melhor jogador do mundo pela FIFA três vezes.",
-        "Ganhei a Bola de Ouro em 1997 e em 2002.",
-        "Joguei no Real Madrid.",
+        "Defendi a Inter e o Milan, os dois grandes rivais de Milão.",
+        "Queria treinar no Flamengo, mas não tinha dinheiro para as conduções e fui parar no São Cristóvão.",
+        "Eu me profissionalizei no Cruzeiro, em 1993.",
+        "Marquei os dois gols do Brasil na final da Copa de 2002.",
+        "Ganhei a Bola de Ouro duas vezes.",
         "Marquei 15 gols em Copas do Mundo.",
-        "Em 2006, superei o recorde de gols em Copas do alemão Gerd Müller.",
-        "Voltei ao Brasil para jogar no Corinthians.",
-        "Encerrei a carreira em 2011.",
-        "Em 2021, comprei o Cruzeiro, clube que me revelou."
+        "Na Inter, meus colegas comemoravam meus gols ajoelhados, fingindo engraxar minha chuteira.",
+        "Foi Romário quem me aconselhou a ir para o PSV, da Holanda.",
+        "Fui à Copa de 1994 com 17 anos, como o mais novo do grupo campeão.",
+        "Em 2000, fui nomeado embaixador da boa vontade do programa da ONU para o desenvolvimento.",
+        "Joguei no Real Madrid na era dos “Galácticos”, ao lado de Zidane e Figo."
       ],
       "etiquetas": [
         "futebol",
         "brasil"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ronaldo_(Brazilian_footballer)",
+          "dicas": [
+            1,
+            3,
+            4,
+            6,
+            9,
+            10,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ronaldo_Nazário",
+          "dicas": [
+            2,
+            5,
+            7,
+            8,
+            11,
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2002_FIFA_World_Cup_final",
+          "dicas": [
+            13
+          ]
+        }
       ]
     },
     {
@@ -259,30 +525,82 @@
       "categoria": "coisa",
       "resposta": "Vôlei",
       "dicas": [
-        "Fui inventado em 1895, nos Estados Unidos.",
-        "Meu criador, William Morgan, era professor da ACM.",
-        "Há uma rede alta no meio da quadra.",
-        "Cada time tem seis jogadores em quadra.",
-        "Cada time pode tocar na bola até três vezes antes de mandá-la para o outro lado.",
-        "Um jogador de defesa usa camisa de cor diferente: o líbero.",
-        "As partidas são em melhor de cinco sets.",
-        "O set decisivo vai até 15 pontos.",
-        "A seleção masculina do Brasil foi ouro olímpico em 1992, 2004 e 2016.",
-        "A seleção feminina do Brasil foi ouro olímpico em 2008 e 2012.",
-        "Tenho uma versão na areia, jogada em duplas.",
-        "Saque, manchete, levantamento e cortada são meus fundamentos.",
-        "Bernardinho foi técnico campeão olímpico no meu esporte.",
-        "Estreei nas Olimpíadas em Tóquio 1964.",
-        "Bernard ficou famoso pelo saque “Jornada nas Estrelas”.",
-        "A “Geração de Prata” levou o Brasil ao pódio em Los Angeles 1984.",
+        "Meu primeiro nome foi Mintonette, pela semelhança com o badminton.",
+        "Há uma rede no meio da quadra, mais alta para os homens que para as mulheres.",
+        "Em mim, a seleção feminina do Brasil foi ouro em Pequim 2008 e em Londres 2012.",
+        "Fui pensado como uma opção menos cansativa que o basquete, para homens de negócios de meia-idade.",
+        "Comigo, o Brasil ganhou o ouro olímpico masculino em Barcelona 1992.",
+        "Cada time tem seis jogadores dentro da quadra.",
+        "Um craque brasileiro ficou famoso com o saque “Jornada nas Estrelas”, que subia lá no alto.",
+        "Tenho uma versão jogada na areia, em duplas, olímpica desde 1996.",
+        "Foi nas Filipinas, em 1916, que apareceram meu levantamento e minha cortada.",
         "Minha quadra mede 18 por 9 metros.",
-        "Os jogadores giram de posição num rodízio.",
-        "Giba foi um dos grandes ídolos brasileiros do meu esporte.",
-        "A linha de ataque fica a 3 metros da rede."
+        "Em 1983, um jogo meu entre Brasil e União Soviética levou mais de 95 mil pessoas ao Maracanã.",
+        "Um especialista em defesa, o líbero, usa camisa de cor diferente dos companheiros.",
+        "Cada equipe pode dar no máximo três toques antes de mandar a bola para o outro lado.",
+        "Fui inventado em 1895 por um professor de educação física da ACM, nos Estados Unidos.",
+        "Quem recupera o saque precisa fazer todo o time girar no sentido horário.",
+        "Meu nome em inglês surgiu quando um espectador notou que a bola era rebatida no ar.",
+        "Bernardinho levou a seleção masculina do Brasil a dois ouros olímpicos.",
+        "Desde as mudanças de 1999, quem vence a disputa da bola marca ponto, mesmo sem ter sacado.",
+        "Já houve época em que meus sets iam até 21 pontos.",
+        "Estreei nas Olimpíadas em Tóquio, em 1964."
       ],
       "etiquetas": [
         "modalidade",
         "olimpíadas"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Voleibol",
+          "dicas": [
+            1,
+            6,
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Volleyball",
+          "dicas": [
+            2,
+            4,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Seleção_Brasileira_de_Voleibol_Feminino",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Seleção_Brasileira_de_Voleibol_Masculino",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bernard_Rajzman",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bernardinho",
+          "dicas": [
+            17
+          ]
+        }
       ]
     },
     {
@@ -290,31 +608,88 @@
       "categoria": "coisa",
       "resposta": "Judô",
       "dicas": [
+        "A cor da faixa indica a graduação do praticante.",
+        "Se a luta termina empatada, vence quem pontuar primeiro no chamado “golden score”.",
+        "A ideia do quimono azul nas competições partiu do gigante holandês Anton Geesink.",
+        "O Dia Mundial criado em minha homenagem cai em 28 de outubro, aniversário do meu fundador.",
         "Fui criado no Japão por Jigoro Kano, em 1882.",
-        "Meu nome em japonês significa “caminho suave”.",
-        "Lutamos num tatame, vestindo um quimono grosso.",
-        "A cor da faixa indica a graduação; a preta é das mais altas.",
-        "O golpe perfeito, que encerra a luta, se chama ippon.",
-        "Estreei nas Olimpíadas em Tóquio 1964.",
-        "Aurélio Miguel foi o primeiro brasileiro campeão olímpico no meu esporte, em 1988.",
-        "Rogério Sampaio foi ouro em Barcelona 1992.",
-        "Sarah Menezes foi a primeira brasileira campeã olímpica no meu esporte.",
-        "Rafaela Silva foi ouro nos Jogos do Rio, em 2016.",
-        "Até Paris 2024, fui o esporte que mais deu medalhas olímpicas ao Brasil.",
-        "Um ponto menor que o golpe perfeito se chama waza-ari.",
-        "Sou uma arte marcial de quedas e imobilizações, sem socos nem chutes.",
-        "O árbitro diz “hajime” para começar a luta.",
-        "As lutas são divididas por categorias de peso.",
-        "Nas competições, o quimono pode ser branco ou azul.",
-        "As mulheres estrearam nos Jogos Olímpicos no meu esporte em Barcelona 1992.",
-        "Mitsuyo Maeda, mestre da minha arte, ensinou Carlos Gracie no Brasil.",
-        "Cumprimentamos com uma reverência antes e depois da luta.",
-        "O seoi-nage é um dos meus golpes mais conhecidos."
+        "Minha primeira escola funcionou dentro de um templo budista de Tóquio.",
+        "Em competição, socos e golpes de ataque ao corpo do outro são proibidos: valem quedas e imobilizações.",
+        "Estreei nas Olimpíadas nos Jogos de Tóquio, em 1964.",
+        "Em 1988, as mulheres me disputaram nos Jogos só como demonstração, antes de valer medalha em 1992.",
+        "A primeira medalha olímpica do Brasil em mim veio em 1972, com um atleta nascido no Japão.",
+        "Um japonês apelidado de Conde Koma me levou ao Brasil, e dali nasceu o jiu-jitsu dos Gracie.",
+        "Em Barcelona 1992, um brasileiro quase desconhecido foi campeão lutando com um quimono emprestado.",
+        "Em Londres 2012, a piauiense Sarah Menezes foi a primeira brasileira a ganhar ouro comigo.",
+        "Rafaela Silva, criada na Cidade de Deus, foi campeã mundial e olímpica comigo.",
+        "Quando o adversário é derrubado de costas num movimento perfeito, a luta pode acabar na hora.",
+        "Meu nome em japonês quer dizer “caminho suave”.",
+        "Quem me pratica aprende a cair com segurança e treina sobre um tatame.",
+        "Depois da estreia olímpica, fui deixado de fora dos Jogos de 1968.",
+        "Dois golpes quase perfeitos, os waza-ari, valem um golpe completo e encerram a luta.",
+        "Aurélio Miguel ganhou em mim um ouro olímpico em Seul, em 1988."
       ],
       "etiquetas": [
         "modalidade",
         "lutas",
         "olimpíadas"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Judo",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            17,
+            18
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Judô",
+          "dicas": [
+            5,
+            11,
+            15,
+            16,
+            19
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Chiaki_Ishii",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Rogério_Sampaio",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Sarah_Menezes",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Rafaela_Silva",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Aurélio_Miguel",
+          "dicas": [
+            20
+          ]
+        }
       ]
     },
     {
@@ -322,30 +697,82 @@
       "categoria": "coisa",
       "resposta": "Tocha olímpica",
       "dicas": [
-        "Sou acesa em Olímpia, na Grécia, com os raios do sol e um espelho.",
-        "Meu revezamento moderno começou nos Jogos de Berlim, em 1936.",
-        "A ideia do meu revezamento foi de Carl Diem, organizador dos Jogos de 1936.",
-        "Sou levada de mão em mão por milhares de pessoas.",
-        "No fim da viagem, acendo a pira na cerimônia de abertura.",
-        "Atrizes vestidas de sacerdotisas gregas participam da cerimônia em que sou acesa.",
-        "Carrego o fogo dos Jogos Olímpicos.",
-        "Em 2016, percorri o Brasil antes dos Jogos do Rio.",
-        "Já subi ao topo do Everest, em 2008.",
-        "Já mergulhei na Grande Barreira de Corais, antes dos Jogos de Sydney.",
-        "Já fui levada ao espaço, apagada.",
-        "Cada edição dos Jogos me dá um design diferente.",
-        "Se meu fogo apaga, ele é reaceso com uma chama reserva vinda da original.",
-        "Também apareço antes dos Jogos de Inverno.",
-        "Em 2008, meu revezamento pelo mundo sofreu protestos ligados ao Tibete.",
-        "Em 2024, cheguei à França a bordo do veleiro Belem, em Marselha.",
-        "Vanderlei Cordeiro de Lima acendeu a pira do Rio 2016 com o fogo que eu trouxe.",
-        "Sou um objeto segurado com uma mão, geralmente de metal.",
-        "Tenho uma chama acesa na ponta.",
-        "Ser escolhido para me carregar é uma grande honra."
+        "Um dos meus modelos foi feito para seguir acesa com vento de 65 km/h.",
+        "Em 1976, meu fogo atravessou o oceano transformado em sinal de rádio enviado por satélite.",
+        "Nos templos gregos antigos, o fogo sagrado inspirou a ideia da chama que levo.",
+        "Antes dos Jogos de 2016, passei por mais de 300 cidades brasileiras.",
+        "O fogo que carrego só é apagado na cerimônia de encerramento.",
+        "Em 2024, cruzei o Mediterrâneo até Marselha num veleiro de três mastros.",
+        "Numa cerimônia, uma atriz no papel de sacerdotisa me entrega ao primeiro carregador.",
+        "Em 2008, meu percurso pelo mundo foi marcado por protestos em favor do Tibete.",
+        "Em 1956, um estudante enganou o público na Austrália com uma imitação feita com uma cueca em chamas.",
+        "Em 2000, um mergulhador me levou acesa por baixo d'água na Grande Barreira de Corais.",
+        "A viagem antes dos Jogos de Pequim foi a mais longa da minha história: 137 mil quilômetros.",
+        "Em 1992, um arqueiro acendeu a pira disparando uma flecha com o meu fogo.",
+        "Em 2016, quem ia acender a pira comigo era Pelé, mas ele recusou por estar doente.",
+        "Se o céu nublado atrapalha o espelho no dia de acender, usam um fogo reserva do ensaio.",
+        "Já viajei de canoa indígena, de camelo e até de Concorde.",
+        "Já fui levada ao espaço por astronautas, mas sem a chama.",
+        "Em 2008, fiz uma subida até o topo do monte Everest.",
+        "Minha viagem costuma terminar no estádio principal, na cerimônia de abertura dos Jogos.",
+        "Meu fogo costuma ser aceso na Grécia, antes de viajar até a sede dos Jogos.",
+        "Meu revezamento moderno estreou nos Jogos de Berlim, em 1936."
       ],
       "etiquetas": [
         "objeto",
         "olimpíadas"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/2008_Summer_Olympics_torch_relay",
+          "dicas": [
+            1,
+            8,
+            11,
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Olympic_flame",
+          "dicas": [
+            2,
+            3,
+            5,
+            7,
+            9,
+            14,
+            15,
+            16,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2016_Summer_Olympics_torch_relay",
+          "dicas": [
+            4,
+            13,
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2024_Summer_Olympics_torch_relay",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2000_Summer_Olympics_torch_relay",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1992_Summer_Olympics",
+          "dicas": [
+            12
+          ]
+        }
       ]
     },
     {
@@ -353,31 +780,68 @@
       "categoria": "coisa",
       "resposta": "Taça Jules Rimet",
       "dicas": [
-        "Fui o primeiro troféu da Copa do Mundo.",
-        "Meu nome homenageia um francês que presidiu a FIFA.",
-        "Fui esculpida pelo francês Abel Lafleur.",
+        "Sou de prata banhada a ouro, com uma base de lápis-lazúli.",
+        "Em 2015, acharam num porão da FIFA em Zurique a minha antiga base, trocada em 1954.",
+        "Depois de 1970, passei a pertencer de vez ao Brasil.",
+        "Um cachorro me achou embrulhada em jornal, no pé de uma cerca viva.",
+        "Eu media cerca de 35 centímetros e pesava quase 4 quilos.",
+        "A Itália me ganhou duas vezes seguidas, em 1934 e 1938.",
+        "A CBF encomendou uma réplica minha feita pela Eastman Kodak.",
+        "Em 1966, fui roubada na Inglaterra enquanto estava exposta em Londres.",
         "Represento Nice, a deusa grega da vitória.",
-        "Sou de prata banhada a ouro, com base de lápis-lazúli.",
-        "O Uruguai foi o primeiro país a me erguer, em 1930.",
-        "Na Segunda Guerra, fiquei escondida numa caixa de sapatos, debaixo de uma cama na Itália.",
-        "Fui roubada na Inglaterra em 1966 e um cachorro chamado Pickles me encontrou.",
-        "A Itália me conquistou em 1934 e em 1938.",
-        "Em 1958, Bellini me ergueu acima da cabeça, um gesto que virou tradição.",
-        "O Brasil ficou comigo para sempre ao ser tricampeão em 1970.",
-        "Carlos Alberto Torres me ergueu no México, em 1970.",
-        "Fui roubada da sede da CBF, no Rio, em 1983.",
-        "Nunca fui recuperada; acredita-se que me derreteram.",
-        "Fui disputada de 1930 a 1970.",
-        "Fui substituída por um troféu criado pelo italiano Silvio Gazzaniga.",
-        "A Inglaterra me ganhou uma única vez, em 1966.",
-        "Hoje a CBF exibe uma réplica minha.",
-        "Sou um troféu de futebol.",
-        "Sou dourada e tenho a forma de uma figura com asas."
+        "Meu nome original era simplesmente “Vitória”; só em 1946 mudaram.",
+        "Os ingleses chegaram a fabricar em segredo uma cópia minha para exibir no lugar da original.",
+        "Acredita-se que os ladrões me derreteram.",
+        "Viajei para a minha primeira competição, em 1930, de navio, no mesmo barco do dirigente que me daria nome.",
+        "O animal que me resgatou foi convidado para o banquete dos campeões de 1966.",
+        "Na sede da CBF, eu ficava num armário com vidro à prova de balas, mas fui roubada assim mesmo.",
+        "O primeiro país a me conquistar foi o Uruguai, em 1930.",
+        "Na Segunda Guerra, um dirigente italiano me escondeu numa caixa de sapatos debaixo da cama.",
+        "O dono do cão que me encontrou ganhou quase cinco mil libras de recompensa.",
+        "Fui criada por um francês, Abel Lafleur, e fiquei pronta em 1929.",
+        "O capitão Bellini me ergueu no ar para os fotógrafos verem melhor, e o gesto ficou."
       ],
       "etiquetas": [
         "objeto",
         "futebol",
         "copa do mundo"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jules_Rimet_Trophy",
+          "dicas": [
+            1,
+            4,
+            5,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17,
+            20
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Taça_Jules_Rimet",
+          "dicas": [
+            2,
+            3,
+            6,
+            9,
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pickles_(dog)",
+          "dicas": [
+            14,
+            18
+          ]
+        }
       ]
     },
     {
@@ -385,31 +849,73 @@
       "categoria": "coisa",
       "resposta": "Super Bowl",
       "dicas": [
-        "Sou a grande final da NFL, a liga de futebol americano.",
-        "Minha primeira edição foi em janeiro de 1967.",
-        "Minhas edições são numeradas em algarismos romanos.",
-        "O Green Bay Packers venceu as duas primeiras edições.",
-        "O troféu do campeão leva o nome do técnico Vince Lombardi.",
-        "Costumo acontecer num domingo do início de fevereiro.",
-        "Meu show do intervalo é famosíssimo.",
-        "Os comerciais exibidos durante mim estão entre os mais caros da TV.",
+        "Em 2004, Justin Timberlake arrancou parte da roupa de Janet Jackson no meu intervalo.",
+        "Desde 1987, é costume um jogador campeão dizer na minha festa que vai para a Disney.",
+        "Nasci de um acordo de fusão, em 1966, entre duas ligas rivais.",
+        "O Green Bay Packers venceu as minhas duas primeiras edições.",
+        "O famoso comercial que apresentou o computador Macintosh, em 1984, passou na minha transmissão.",
+        "Nos Estados Unidos, só o Dia de Ação de Graças se come mais do que no meu dia.",
+        "Em 2020, Shakira e Jennifer Lopez dividiram o palco do meu intervalo.",
         "Tom Brady me venceu sete vezes.",
-        "Em 1993, Michael Jackson fez o show do meu intervalo.",
-        "Em 2004, meu show do intervalo teve um incidente polêmico com Janet Jackson.",
-        "Em 2020, Shakira e Jennifer Lopez dividiram meu show do intervalo.",
-        "Em 2023, Rihanna se apresentou grávida no meu intervalo.",
-        "Coloco frente a frente os campeões das conferências AFC e NFC.",
-        "Os jogadores do time vencedor recebem anéis de campeão.",
-        "Nasci do acordo entre duas ligas rivais, a NFL e a AFL.",
-        "Sou um dos programas mais vistos da história da TV americana.",
-        "Em 2017, tive minha primeira prorrogação, com a virada do Patriots sobre o Falcons.",
-        "Asas de frango são a comida típica das festas para me assistir.",
-        "Em 2014, o Seattle Seahawks me venceu pela primeira vez."
+        "Meu troféu leva o nome de um técnico, Vince Lombardi.",
+        "Minhas edições são contadas em algarismos romanos.",
+        "Os anunciantes pagam o preço mais alto do ano para aparecer nos meus intervalos.",
+        "Em 2023, Rihanna cantou grávida no meu intervalo.",
+        "Minha primeira edição foi disputada em janeiro de 1967.",
+        "Só em 2017 uma partida minha foi para a prorrogação pela primeira vez.",
+        "Só na minha 50ª edição troquei os algarismos romanos por números comuns.",
+        "Desde 2022, sou disputado no segundo domingo de fevereiro.",
+        "Meu nome veio à cabeça de um dono de time porque os filhos dele brincavam com uma bola que quicava muito.",
+        "Em 2013, um apagão no estádio de Nova Orleans interrompeu o meu jogo.",
+        "Em 1993, a liga topou doar dinheiro à fundação de Michael Jackson para ele cantar no meu intervalo.",
+        "Os artistas que cantam no meu intervalo não recebem cachê da liga."
       ],
       "etiquetas": [
         "competição",
         "futebol americano",
         "estados unidos"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_LIV_halftime_show",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_LVII_halftime_show",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_halftime_show",
+          "dicas": [
+            19,
+            20
+          ]
+        }
       ]
     },
     {
@@ -417,31 +923,88 @@
       "categoria": "coisa",
       "resposta": "Skate",
       "dicas": [
-        "Nasci na Califórnia, quando surfistas quiseram surfar no asfalto.",
-        "Tenho uma prancha de madeira, quatro rodinhas e dois eixos chamados trucks.",
-        "Estreei nas Olimpíadas em Tóquio 2020, disputada em 2021.",
-        "Rayssa Leal foi prata olímpica comigo aos 13 anos.",
-        "Kelvin Hoefler ganhou comigo a primeira medalha do Brasil em Tóquio 2020.",
-        "Pedro Barros foi prata olímpica no park.",
-        "Nas Olimpíadas, tenho as provas street e park.",
-        "O ollie, salto sem usar as mãos, é minha manobra básica.",
-        "Tony Hawk fez o primeiro 900 da história em 1999.",
-        "Bob Burnquist é uma lenda brasileira da vertical e da mega rampa.",
-        "Nos anos 1970, os Z-Boys me levaram para piscinas vazias.",
-        "Rodinhas de uretano me revolucionaram nos anos 1970.",
-        "Em 1988, o prefeito Jânio Quadros me proibiu em São Paulo.",
-        "Uma lixa no meu tampo evita que os pés escorreguem.",
-        "A rampa em forma de U onde sou usado se chama half-pipe.",
-        "Em Paris 2024, Rayssa Leal levou o bronze comigo.",
-        "Augusto Akio foi bronze no park em Paris 2024.",
-        "Sandro Dias, o Mineirinho, foi campeão mundial na vertical.",
-        "O longboard é uma versão mais comprida de mim.",
-        "Um videogame com o nome de Tony Hawk me popularizou entre os jogadores."
+        "Um skatista carioca acumulou 30 medalhas nos X Games.",
+        "De 1978 a 1989, era proibido ter ou vender um de mim na Noruega.",
+        "Em 1999, Tony Hawk fez comigo o primeiro “900” documentado, duas voltas e meia no ar.",
+        "A pista em forma de U onde me usam se chama half-pipe.",
+        "Aos 13 anos, uma brasileira chamada de Fadinha ganhou prata olímpica comigo.",
+        "Em 1973, Frank Nasworthy me revolucionou com rodinhas de uretano.",
+        "Na seca de 1976 na Califórnia, andavam comigo dentro de piscinas vazias.",
+        "Minha tábua costuma ser feita de várias camadas finas de madeira prensadas.",
+        "Estreei nas Olimpíadas nos Jogos de Tóquio, disputados em 2021.",
+        "Um videogame com o nome de Tony Hawk, de 1999, me levou para os consoles.",
+        "Uma lixa colada em cima de mim ajuda os pés a não escorregarem.",
+        "O brasileiro Pedro Barros ganhou a prata olímpica na modalidade park.",
+        "Nos anos 1960, uma dupla americana gravou uma canção sobre surfar na calçada para falar de mim.",
+        "Meu empurrão veio de surfistas da Califórnia que queriam se divertir também nas ruas.",
+        "Os dois eixos de metal que seguram minhas rodas se chamam trucks.",
+        "Há uma versão minha mais comprida, boa para descer ladeiras, chamada longboard.",
+        "Em 1986, o prefeito Jânio Quadros mandou a polícia apreender quem me usasse no Ibirapuera.",
+        "Em 1976, um garoto da Flórida, Alan Gelfand, inventou o salto sem as mãos que é base de quase tudo.",
+        "Há um dia mundial dedicado a mim, comemorado em 21 de junho.",
+        "O brasileiro Mineirinho, apelidado de “Rei do 540”, foi hexacampeão mundial me usando."
       ],
       "etiquetas": [
         "modalidade",
         "olimpíadas",
         "radical"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bob_Burnquist",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Skate",
+          "dicas": [
+            2,
+            4,
+            6,
+            8,
+            11,
+            14,
+            15,
+            16,
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Tony_Hawk",
+          "dicas": [
+            3,
+            10
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Rayssa_Leal",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Skateboarding",
+          "dicas": [
+            7,
+            9,
+            13,
+            18,
+            19
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Pedro_Barros",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Sandro_Dias",
+          "dicas": [
+            20
+          ]
+        }
       ]
     },
     {
@@ -449,31 +1012,68 @@
       "categoria": "lugar",
       "resposta": "Maracanã",
       "dicas": [
-        "Fui inaugurado em 1950, para a Copa do Mundo.",
-        "Meu nome popular vem de uma ave da família dos papagaios.",
-        "Meu nome oficial homenageia o jornalista Mário Filho.",
+        "Em 2021, Messi ganhou no meu gramado seu primeiro título com a seleção principal da Argentina.",
+        "Um show de Tina Turner aqui, em 1988, entrou para o Livro dos Recordes pelo tamanho do público.",
+        "Tenho uma Calçada da Fama onde craques deixam a marca dos pés.",
+        "Um rei do futebol marcou aqui o milésimo gol da carreira.",
+        "Meu nome oficial homenageia um jornalista que era irmão de Nelson Rodrigues.",
+        "Tenho uma estátua do capitão Bellini, que ergueu a taça na Copa de 1958.",
+        "Zico marcou 333 gols aqui, a maior marca de um jogador no local.",
+        "Meu apelido vem de umas aves que existiam em grande quantidade no local antes da obra.",
+        "Sediei a abertura e o encerramento dos Jogos Olímpicos de 2016.",
+        "Além da grama natural, meu campo tem uma parte de grama sintética.",
+        "Fui aberto em 1950, para receber uma Copa do Mundo.",
+        "Ao meu lado há um ginásio que ganhou meu apelido no diminutivo.",
+        "Em 1950, o Brasil perdeu aqui o jogo decisivo da Copa para o Uruguai.",
+        "Em 1980, Frank Sinatra cantou aqui para 175 mil pessoas.",
+        "Em 2014, recebi a Copa de novo e fui o único estádio dela que também tinha sido usado em 1950.",
+        "Sediei a abertura e o encerramento dos Jogos Pan-Americanos de 2007.",
         "Fico na Zona Norte do Rio de Janeiro.",
-        "Em 1950, o Uruguai venceu o Brasil aqui no jogo decisivo da Copa.",
-        "Já recebi quase 200 mil pessoas num só jogo.",
-        "Pelé marcou seu milésimo gol aqui.",
-        "Sediei a final da Copa de 2014, vencida pela Alemanha.",
-        "Sediei as cerimônias de abertura e encerramento da Rio 2016.",
-        "Flamengo e Fluminense mandam seus jogos aqui.",
-        "Ao meu lado há um ginásio com meu nome no diminutivo.",
-        "Em 1980, Frank Sinatra fez um show histórico aqui.",
-        "Em 1990, Paul McCartney tocou aqui para um público enorme.",
-        "Zico é o maior artilheiro da minha história.",
-        "Uma estátua de Bellini fica na minha entrada.",
-        "Sediei a final da Copa das Confederações de 2013: Brasil 3 a 0 na Espanha.",
-        "Em 2023, o Fluminense venceu a Libertadores aqui contra o Boca Juniors.",
-        "Fui reformado para a Copa de 2014.",
-        "Já fui considerado o maior estádio do mundo.",
-        "Sou o estádio mais famoso do Brasil."
+        "Em 1991, o Rock in Rio foi realizado no meu gramado, com Prince e Guns N' Roses.",
+        "Meus lugares mais baratos ficavam num setor bem perto do campo, chamado de Geral.",
+        "Um clássico carioca de 1963 levou mais de 190 mil torcedores às minhas arquibancadas."
       ],
       "etiquetas": [
         "estádio",
         "futebol",
         "rio de janeiro"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/2021_Copa_América_Final",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Maracanã_Stadium",
+          "dicas": [
+            2,
+            7,
+            9,
+            11,
+            13,
+            14,
+            15,
+            16,
+            18,
+            20
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Estádio_do_Maracanã",
+          "dicas": [
+            3,
+            4,
+            5,
+            6,
+            8,
+            10,
+            12,
+            17,
+            19
+          ]
+        }
       ]
     },
     {
@@ -481,31 +1081,78 @@
       "categoria": "lugar",
       "resposta": "Interlagos",
       "dicas": [
-        "Fico na Zona Sul de São Paulo.",
-        "Meu nome oficial homenageia o piloto José Carlos Pace.",
-        "Fico entre duas represas, Guarapiranga e Billings.",
-        "Fui inaugurado em 1940.",
+        "Minha pista tem cerca de 4,3 km de extensão.",
+        "De 1981 a 1989, o Grande Prêmio do Brasil saiu daqui e foi para Jacarepaguá.",
+        "Fui inaugurado em 1940 pelo interventor Adhemar de Barros.",
+        "O Kiss, em 1999, e o Iron Maiden, em 2009, já fizeram shows aqui.",
         "Minha pista é percorrida no sentido anti-horário.",
-        "Minha primeira curva leva o nome de Ayrton Senna.",
-        "Recebo o Grande Prêmio de Fórmula 1 no Brasil.",
-        "Emerson Fittipaldi venceu aqui o primeiro GP do Brasil válido pelo Mundial, em 1973.",
-        "José Carlos Pace venceu aqui, em 1975, sua única corrida na F1.",
-        "Senna venceu aqui em 1991, terminando preso na sexta marcha.",
-        "Nos anos 1980, o GP do Brasil foi levado daqui para Jacarepaguá.",
-        "Em 2008, Hamilton foi campeão aqui na última volta.",
-        "Felipe Massa venceu aqui em 2006 e 2008.",
-        "Kimi Räikkönen foi campeão aqui em 2007.",
-        "Jenson Button e Sebastian Vettel também conquistaram títulos da F1 aqui.",
-        "Tenho um trecho famoso chamado Descida do Lago.",
-        "Desde 2021, a corrida de F1 aqui se chama GP de São Paulo.",
-        "Em 2024, Verstappen venceu aqui na chuva largando em 17º.",
-        "Minha pista tem pouco mais de 4 km de extensão.",
-        "Sou o autódromo mais famoso do Brasil."
+        "Fico na Zona Sul da cidade de São Paulo.",
+        "O piloto que me dá o nome oficial venceu aqui sua única corrida na F1, em 1975.",
+        "Desde 2021, a corrida de Fórmula 1 que recebo se chama Grande Prêmio de São Paulo.",
+        "Em 2009, Jenson Button garantiu aqui o título mundial largando em 14º.",
+        "Fernando Alonso conquistou aqui seus dois títulos mundiais.",
+        "Em 2008, Hamilton garantiu aqui o título passando Timo Glock nas últimas curvas.",
+        "Em 2024, os restos mortais de um piloto foram sepultados dentro do meu terreno.",
+        "Kimi Räikkönen foi campeão mundial aqui em 2007, depois de chegar à prova em terceiro lugar.",
+        "Desde 2014, recebo a versão brasileira do festival Lollapalooza.",
+        "Foi por sugestão de um piloto tricampeão que ganhei a descida em S logo depois da largada.",
+        "Tenho curvas chamadas Ferradura e Laranjinha.",
+        "Meu apelido vem da posição entre duas represas, Guarapiranga e Billings.",
+        "Meu nome oficial homenageia, desde 1985, um piloto morto em 1977.",
+        "Em 1973, Emerson Fittipaldi venceu aqui o primeiro GP do Brasil válido pelo Mundial de F1.",
+        "Em 2024, Verstappen venceu aqui na chuva largando em 17º."
       ],
       "etiquetas": [
         "autódromo",
         "fórmula 1",
         "são paulo"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Interlagos_Circuit",
+          "dicas": [
+            1,
+            8,
+            9,
+            10,
+            13,
+            14,
+            16,
+            17,
+            19
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Autódromo_de_Interlagos",
+          "dicas": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            15,
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/José_Carlos_Pace",
+          "dicas": [
+            7,
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2008_Brazilian_Grand_Prix",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2024_São_Paulo_Grand_Prix",
+          "dicas": [
+            20
+          ]
+        }
       ]
     },
     {
@@ -513,30 +1160,87 @@
       "categoria": "lugar",
       "resposta": "Wimbledon",
       "dicas": [
-        "Sou o torneio de tênis mais antigo do mundo, disputado desde 1877.",
-        "Fico em Londres.",
-        "Jogo em quadras de grama.",
-        "Os jogadores precisam vestir branco.",
-        "Morangos com creme são minha tradição.",
-        "Sou organizado pelo All England Club.",
         "Sou um dos quatro torneios do Grand Slam.",
-        "Maria Esther Bueno venceu minha chave de simples três vezes.",
-        "Roger Federer me venceu oito vezes.",
-        "Martina Navratilova me venceu nove vezes em simples.",
-        "Sou disputado entre junho e julho.",
-        "Em 2010, Isner e Mahut jogaram aqui a partida mais longa da história, com mais de 11 horas.",
-        "A família real assiste aos jogos de um camarote especial.",
-        "Em 2013, Andy Murray acabou aqui com 77 anos de espera por um campeão britânico.",
-        "Minha quadra central ganhou teto retrátil em 2009.",
-        "Até 2022, não havia jogos no domingo do meio do torneio.",
-        "Minhas bolas só passaram a ser amarelas em 1986.",
-        "Fãs assistem aos jogos num telão, sentados numa colina gramada.",
-        "Sou o único Grand Slam jogado na grama.",
-        "Minha quadra mais famosa se chama Centre Court."
+        "Só em 2009 minha quadra principal ganhou um teto retrátil.",
+        "A brasileira Maria Esther Bueno ganhou aqui o título de simples três vezes.",
+        "Uma marca fornece minhas bolas desde 1902, no patrocínio esportivo mais antigo do mundo.",
+        "Membros da família real assistem aos jogos de um camarote especial.",
+        "Em mim se joga sobre grama de verdade, ao ar livre.",
+        "Até 2022, o domingo do meio do torneio era, por tradição, de descanso.",
+        "Em 2010, uma partida aqui durou 11 horas e 5 minutos, espalhadas por três dias.",
+        "Os tenistas são obrigados a se vestir de branco.",
+        "Roger Federer venceu aqui oito títulos de simples.",
+        "Meu torneio é o mais antigo do mundo no seu esporte, disputado desde 1877.",
+        "Fico na cidade de Londres.",
+        "Tenho um gavião contratado para espantar os pombos.",
+        "Martina Navratilova foi campeã de simples aqui nove vezes.",
+        "Quem não tem ingresso ainda pode entrar numa fila no dia para ver jogo nas quadras principais.",
+        "Meu primeiro campeão, em 1877, era um jogador de um esporte de raquete chamado “rackets”.",
+        "O clube que me organiza nasceu em 1868 para jogar croqué.",
+        "Entre 1936 e 2013, nenhum britânico foi campeão de simples masculino aqui.",
+        "Comer morango com creme é uma tradição do meu público.",
+        "Só em 1986 minhas bolas deixaram de ser brancas e passaram a amarelas, por causa da TV em cores."
       ],
       "etiquetas": [
         "tênis",
         "londres"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Torneio_de_Wimbledon",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Wimbledon_Championships",
+          "dicas": [
+            2,
+            4,
+            5,
+            6,
+            7,
+            9,
+            11,
+            12,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Maria_Bueno",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Isner–Mahut_match_at_the_2010_Wimbledon_Championships",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Roger_Federer",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Rufus_the_Hawk",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Martina_Navratilova",
+          "dicas": [
+            14
+          ]
+        }
       ]
     },
     {
@@ -544,62 +1248,107 @@
       "categoria": "ano",
       "resposta": "2014",
       "dicas": [
-        "Neste ano, o Brasil sediou a Copa do Mundo pela segunda vez.",
-        "Neste ano, a Alemanha venceu o Brasil por 7 a 1 no Mineirão.",
-        "Neste ano, a Alemanha foi tetracampeã mundial no Maracanã.",
-        "Neste ano, Mario Götze fez o gol do título mundial na prorrogação.",
-        "Neste ano, James Rodríguez foi artilheiro da Copa.",
-        "Neste ano, Neymar fraturou uma vértebra nas quartas de final contra a Colômbia.",
-        "Neste ano, os Jogos de Inverno foram em Sochi, na Rússia.",
-        "Neste ano, Lewis Hamilton conquistou seu segundo título na F1.",
-        "Neste ano, Klose se tornou o maior artilheiro da história das Copas.",
-        "Neste ano, a Costa Rica chegou às quartas de final da Copa.",
+        "Neste ano, a Índia se tornou o primeiro país asiático a colocar uma sonda em Marte.",
+        "Neste ano, uma selfie da apresentadora do Oscar com vários astros virou o tuíte mais retuitado até então.",
+        "Neste ano, o carioca Artur Avila foi o primeiro latino-americano a ganhar a Medalha Fields.",
         "Neste ano, o Real Madrid conquistou sua décima Champions League.",
-        "Neste ano, o Cruzeiro foi bicampeão brasileiro.",
-        "Neste ano, o San Lorenzo ganhou sua primeira Libertadores.",
-        "Neste ano, Luis Suárez mordeu um zagueiro italiano na Copa.",
-        "Neste ano, o mascote da Copa foi o tatu-bola Fuleco.",
-        "Neste ano, o Brasil terminou a Copa em quarto lugar.",
-        "Neste ano, Felipão deixou a Seleção e Dunga voltou a ser o técnico.",
-        "Neste ano, o Seattle Seahawks ganhou seu primeiro Super Bowl.",
-        "Neste ano, o Atlético-MG venceu o Cruzeiro na final da Copa do Brasil.",
-        "Neste ano, a Copa do Mundo teve 12 cidades-sede brasileiras."
+        "Neste ano, o desafio do balde de gelo tomou conta das redes sociais.",
+        "Neste ano, o voo 370 da Malaysia Airlines desapareceu dos radares.",
+        "Neste ano, um atacante uruguaio mordeu um zagueiro italiano durante a Copa.",
+        "Neste ano, uma sonda chamada Philae fez o primeiro pouso da história num cometa.",
+        "Neste ano, a jovem paquistanesa Malala Yousafzai ganhou o Nobel da Paz.",
+        "Neste ano, a Escócia votou em plebiscito e decidiu continuar no Reino Unido.",
+        "Neste ano, a África Ocidental viveu o maior surto de Ebola da história.",
+        "Neste ano, o mascote de uma Copa tinha um nome que juntava “futebol” e “ecologia”.",
+        "Neste ano, morreu o mexicano que criou e viveu o Chaves.",
+        "Neste ano, o candidato à Presidência Eduardo Campos morreu num acidente de avião.",
+        "Neste ano, Lewis Hamilton ganhou seu segundo título mundial na Fórmula 1.",
+        "Neste ano, o Brasil perdeu por 7 a 1 uma semifinal de Copa do Mundo para a Alemanha.",
+        "Neste ano, os Jogos Olímpicos de Inverno foram em Sochi, na Rússia.",
+        "Neste ano, a Igreja Universal inaugurou em São Paulo o Templo de Salomão.",
+        "Neste ano, a Rússia anexou a Crimeia.",
+        "Neste ano, o Brasil sancionou o Marco Civil da Internet."
       ],
       "etiquetas": [
-        "copa do mundo",
-        "futebol"
-      ]
-    },
-    {
-      "id": "esporte-1994",
-      "categoria": "ano",
-      "resposta": "1994",
-      "dicas": [
-        "Neste ano, o Brasil foi tetracampeão mundial de futebol.",
-        "Neste ano, a final da Copa foi decidida nos pênaltis contra a Itália.",
-        "Neste ano, Roberto Baggio chutou por cima o pênalti decisivo da Copa.",
-        "Neste ano, Romário foi eleito o melhor jogador da Copa.",
-        "Neste ano, Ayrton Senna morreu em Ímola.",
-        "Neste ano, Roland Ratzenberger também morreu no GP de San Marino.",
-        "Neste ano, Michael Schumacher conquistou seu primeiro título na F1.",
-        "Neste ano, a Copa do Mundo foi disputada nos Estados Unidos.",
-        "Neste ano, Maradona foi cortado da Copa por doping.",
-        "Neste ano, a final da Copa foi no Rose Bowl, em Pasadena.",
-        "Neste ano, os Jogos de Inverno foram em Lillehammer, na Noruega.",
-        "Neste ano, a Copa do Mundo passou a dar três pontos por vitória.",
-        "Neste ano, Bebeto comemorou um gol embalando um bebê imaginário.",
-        "Neste ano, o Plano Real foi lançado no Brasil.",
-        "Neste ano, Michael Jordan estava jogando beisebol.",
-        "Neste ano, Dunga ergueu a taça como capitão da Seleção.",
-        "Neste ano, Parreira foi o técnico campeão do mundo.",
-        "Neste ano, o Vélez Sarsfield venceu o São Paulo na final da Libertadores.",
-        "Neste ano, o Brasil foi campeão mundial de basquete feminino.",
-        "Neste ano, George Foreman voltou a ser campeão dos pesos-pesados, aos 45 anos."
+        "esporte",
+        "mundo"
       ],
-      "etiquetas": [
-        "copa do mundo",
-        "futebol",
-        "fórmula 1"
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/2014",
+          "dicas": [
+            1,
+            6,
+            8,
+            9,
+            10,
+            11,
+            17,
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/86th_Academy_Awards",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Artur_Avila",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2014_UEFA_Champions_League_Final",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ice_Bucket_Challenge",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Luis_Suárez_(footballer,_born_1987)",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Fuleco",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/2014",
+          "dicas": [
+            13,
+            14,
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2014_Formula_One_World_Championship",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Marco_Civil_da_Internet",
+          "dicas": [
+            20
+          ]
+        }
       ]
     },
     {
@@ -607,30 +1356,212 @@
       "categoria": "ano",
       "resposta": "2016",
       "dicas": [
-        "Neste ano, o Rio de Janeiro sediou os Jogos Olímpicos.",
-        "Neste ano, o futebol masculino do Brasil ganhou seu primeiro ouro olímpico.",
-        "Neste ano, Neymar bateu o pênalti do ouro contra a Alemanha, no Maracanã.",
-        "Neste ano, Rafaela Silva foi ouro no judô.",
-        "Neste ano, o avião da Chapecoense caiu na Colômbia.",
-        "Neste ano, Michael Phelps ganhou cinco ouros e se despediu.",
-        "Neste ano, Thiago Braz foi ouro no salto com vara.",
-        "Neste ano, Isaquias Queiroz ganhou três medalhas na canoagem.",
-        "Neste ano, o vôlei masculino do Brasil foi ouro olímpico.",
-        "Neste ano, o Leicester City foi campeão inglês contra todas as previsões.",
-        "Neste ano, Portugal venceu a Eurocopa.",
-        "Neste ano, Nico Rosberg foi campeão da F1 e se aposentou logo depois.",
-        "Neste ano, o Chicago Cubs acabou com um jejum de 108 anos no beisebol.",
-        "Neste ano, Muhammad Ali morreu.",
-        "Neste ano, o Palmeiras foi campeão brasileiro.",
-        "Neste ano, o Cleveland Cavaliers virou uma final da NBA que perdia por 3 a 1.",
-        "Neste ano, Simone Biles ganhou quatro ouros na ginástica.",
-        "Neste ano, Kobe Bryant se aposentou.",
-        "Neste ano, Robson Conceição ganhou o primeiro ouro olímpico do boxe brasileiro.",
-        "Neste ano, os Jogos Paralímpicos também foram no Brasil."
+        "Neste ano, o cantor David Bowie morreu em Nova York, dois dias depois de fazer aniversário.",
+        "Neste ano, o Chicago Cubs voltou a ganhar a World Series do beisebol depois de 108 anos.",
+        "Neste ano, o avião que levava a Chapecoense caiu perto de Medellín.",
+        "Neste ano, o futebol masculino do Brasil ganhou seu primeiro ouro olímpico, nos pênaltis, contra a Alemanha.",
+        "Neste ano, a Organização Mundial da Saúde alertou para o surto do vírus Zika.",
+        "Neste ano, o ex-presidente cubano Fidel Castro morreu aos 90 anos.",
+        "Neste ano, Leonardo DiCaprio finalmente ganhou seu primeiro Oscar.",
+        "Neste ano, Donald Trump venceu sua primeira eleição para presidente dos Estados Unidos.",
+        "Neste ano, um brasileiro saltou 6,03 m com vara, ficou com o ouro olímpico e bateu o recorde dos Jogos.",
+        "Neste ano, o Leicester foi campeão inglês quando as apostas pagavam 5.000 para 1.",
+        "Neste ano, o ator Domingos Montagner morreu afogado no rio São Francisco, durante a novela “Velho Chico”.",
+        "Neste ano, o jogo Pokémon Go virou febre no mundo todo.",
+        "Neste ano, o vazamento dos “Panama Papers” fez o primeiro-ministro da Islândia cair.",
+        "Neste ano, o Senado brasileiro aprovou o impeachment de Dilma Rousseff.",
+        "Neste ano, os britânicos votaram para sair da União Europeia.",
+        "Neste ano, Madre Teresa de Calcutá foi declarada santa.",
+        "Neste ano, cientistas anunciaram a primeira detecção das ondas gravitacionais previstas por Einstein.",
+        "Neste ano, o Cleveland Cavaliers foi o primeiro time a virar uma final da NBA perdendo por 3 a 1.",
+        "Neste ano, a América do Sul recebeu os Jogos Olímpicos pela primeira vez.",
+        "Neste ano, um cantor e compositor americano, Bob Dylan, ganhou o Nobel de Literatura."
       ],
       "etiquetas": [
-        "olimpíadas",
+        "esporte",
+        "mundo",
         "rio de janeiro"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/David_Bowie",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2016",
+          "dicas": [
+            2,
+            3,
+            5,
+            8,
+            10,
+            12,
+            14,
+            15,
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_–_Men's_tournament",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/2016",
+          "dicas": [
+            6,
+            13,
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/88th_Academy_Awards",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Thiago_Braz",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Domingos_Montagner",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mother_Teresa",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2016_NBA_Finals",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2016_Nobel_Prize_in_Literature",
+          "dicas": [
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esporte-1970",
+      "categoria": "ano",
+      "resposta": "1970",
+      "dicas": [
+        "Neste ano, Paul McCartney anunciou que estava fora dos Beatles.",
+        "Neste ano, morreu o general francês Charles de Gaulle.",
+        "Neste ano, o goleiro inglês Gordon Banks fez uma defesa lendária numa cabeçada de Pelé.",
+        "Neste ano, um tanque explodiu na nave Apollo 13, que teve de voltar sem pousar na Lua.",
+        "Neste ano, Salvador Allende se tornou presidente do Chile.",
+        "Neste ano, o filme \"Love Story\" fez muita gente chorar nos cinemas.",
+        "Neste ano, estreou na Globo a novela \"Irmãos Coragem\".",
+        "Neste ano, a cantora Janis Joplin morreu aos 27 anos.",
+        "Neste ano, aconteceu a primeira Maratona de Nova York.",
+        "Neste ano, começou a construção da rodovia Transamazônica.",
+        "Neste ano, uma sonda pousou em Vênus e transmitiu dados de lá.",
+        "Neste ano, o jumbo Boeing 747 começou a levar passageiros.",
+        "Neste ano, o Brasil conquistou o tricampeonato mundial de futebol, no México.",
+        "Neste ano, a Copa do Mundo teve cartões amarelo e vermelho pela primeira vez.",
+        "Neste ano, Emerson Fittipaldi venceu sua primeira corrida de Fórmula 1.",
+        "Neste ano, foi comemorado o primeiro Dia da Terra.",
+        "Neste ano, morreu o guitarrista Jimi Hendrix.",
+        "Neste ano, um robô soviético sobre rodas começou a andar na Lua.",
+        "Neste ano, o Egito terminou de construir a grande represa de Assuã.",
+        "Neste ano, Jochen Rindt se tornou campeão de Fórmula 1 depois de morto."
+      ],
+      "etiquetas": [
+        "anos 70",
+        "copa do mundo",
+        "futebol"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1970",
+          "dicas": [
+            1,
+            2,
+            4,
+            5,
+            8,
+            11,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pelé",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Love_Story_(1970_film)",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Irm%C3%A3os_Coragem",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1970_New_York_City_Marathon",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Rodovia_Transamaz%C3%B4nica",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Boeing_747",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/1970",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1970_United_States_Grand_Prix",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Earth_Day",
+          "dicas": [
+            16
+          ]
+        }
       ]
     }
   ]

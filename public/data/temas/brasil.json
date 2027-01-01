@@ -7,31 +7,58 @@
       "categoria": "pessoa",
       "resposta": "Tom Jobim",
       "dicas": [
-        "Nasci no Rio de Janeiro, em 1927.",
-        "Sou considerado um dos criadores da bossa nova.",
-        "Morri em Nova York, em 1994.",
-        "Compus \"Garota de Ipanema\" com Vinicius de Moraes.",
-        "O aeroporto internacional do Galeão, no Rio, leva meu nome.",
-        "Fiz com Vinicius as músicas da peça \"Orfeu da Conceição\", de 1956.",
-        "Gravei um álbum inteiro ao lado de Frank Sinatra, em 1967.",
-        "Meu instrumento principal era o piano.",
-        "Compus \"Águas de Março\".",
-        "Toquei no disco \"Getz/Gilberto\", que ganhou o Grammy de álbum do ano.",
-        "Gravei um disco histórico com Elis Regina, em 1974.",
-        "Sou compositor, pianista, cantor e arranjador.",
-        "Compus \"Desafinado\" e \"Samba de Uma Nota Só\" com Newton Mendonça.",
-        "Compus \"Chega de Saudade\" com Vinicius de Moraes.",
-        "Participei do famoso concerto de bossa nova no Carnegie Hall, em 1962.",
-        "Meu nome artístico é um apelido bem curto.",
-        "Minha canção \"Sabiá\", feita com Chico Buarque, venceu um festival em 1968.",
-        "Uma canção minha está entre as mais regravadas da história.",
-        "Cantei a natureza brasileira em discos como \"Urubu\" e \"Matita Perê\".",
-        "Compus \"Wave\", gravada por músicos do mundo todo."
+        "Um tio-bisavô meu, senador, foi médico de Dom Pedro II.",
+        "O aeroporto do Galeão, no Rio, ganhou o meu nome.",
+        "Em 1974, em Los Angeles, fiz um álbum famoso com Elis Regina.",
+        "Os pássaros e a Mata Atlântica aparecem muito nas minhas letras.",
+        "Há quem me chame de pai da bossa nova.",
+        "Um compositor alemão que trouxe a música atonal para o Brasil foi meu professor.",
+        "Fiz com um poeta as músicas da peça \"Orfeu da Conceição\".",
+        "Uma banda americana de rock alternativo, o Heatmiser, deu meu nome a uma faixa.",
+        "Estou no disco \"Getz/Gilberto\", o primeiro de jazz a levar o Grammy de álbum do ano.",
+        "O mascote das Paralimpíadas do Rio, em 2016, ganhou meu nome artístico.",
+        "Um dos meus maiores sucessos fala de uma moça de um bairro de praia carioca.",
+        "Gravei um disco inteiro com Frank Sinatra.",
+        "Ella Fitzgerald dedicou um disco às minhas canções.",
+        "Ajudei a misturar o novo samba brasileiro com o jazz.",
+        "Me apresentei no Carnegie Hall, em Nova York, em 1962.",
+        "Quando criança, eu odiava piano: achava coisa de menina e preferia jogar futebol.",
+        "Foi meu padrasto quem me deu o primeiro piano.",
+        "Nasci no Rio em 1927 e morri em Nova York em 1994.",
+        "Sou compositor, pianista, violonista, arranjador e cantor.",
+        "Meu sobrenome homenageia uma freguesia portuguesa perto do Porto."
       ],
       "etiquetas": [
         "música",
         "bossa nova",
         "rio de janeiro"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tom_Jobim",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        }
       ]
     },
     {
@@ -39,31 +66,58 @@
       "categoria": "pessoa",
       "resposta": "Carmen Miranda",
       "dicas": [
-        "Nasci em Portugal, em 1909.",
-        "Usava turbantes enfeitados com frutas.",
-        "Vim para o Brasil ainda bebê.",
-        "Fui apelidada de \"Pequena Notável\".",
-        "Fiz sucesso em Hollywood nos anos 1940.",
-        "Cantei \"O que é que a baiana tem?\", de Dorival Caymmi.",
-        "Antes da fama, trabalhei numa loja de chapéus.",
-        "Morri em Beverly Hills, em 1955.",
-        "Meu conjunto de acompanhamento se chamava Bando da Lua.",
-        "Usava sapatos plataforma altíssimos para parecer mais alta.",
-        "Minha irmã Aurora também foi cantora.",
-        "Fiz muito sucesso em 1930 com a marchinha \"Taí\".",
-        "Estreei na Broadway em 1939.",
-        "Há um museu dedicado a mim no Aterro do Flamengo, no Rio.",
-        "Respondi às críticas com a canção \"Disseram que voltei americanizada\".",
-        "Fui um símbolo da Política da Boa Vizinhança entre Brasil e EUA.",
-        "Tenho uma estrela na Calçada da Fama de Hollywood.",
-        "Sou cantora e atriz.",
-        "Meu corpo voltou ao Rio, e uma multidão acompanhou meu enterro.",
-        "Cantei \"The Lady in the Tutti-Frutti Hat\" num filme de 1943."
+        "O Rio tem um museu dedicado a mim, no Aterro do Flamengo.",
+        "Fui do Cassino da Urca para os palcos da Broadway.",
+        "Ganhei um apelido por causa da minha baixa estatura.",
+        "Meu cortejo fúnebre no Rio reuniu cerca de meio milhão de pessoas.",
+        "Minhas mãos e meus sapatos de plataforma ficaram marcados no cimento, em Hollywood.",
+        "Fui a primeira sul-americana a ganhar uma estrela na Calçada da Fama.",
+        "Meu figurino mais famoso era o de baiana.",
+        "Segundo o Tesouro americano, cheguei a ser a mulher mais bem paga dos Estados Unidos.",
+        "Quando jovem, aprendi a fazer chapéus numa loja.",
+        "Meu apelido de infância, que virou nome artístico, veio do gosto de um tio por ópera.",
+        "Fui caricaturada em desenhos como Tom & Jerry e os Looney Tunes.",
+        "Eu cantava, dançava e atuava.",
+        "Meu grupo de acompanhamento se chamava Bando da Lua.",
+        "Fui convidada a me apresentar para o presidente Roosevelt na Casa Branca.",
+        "Fiz catorze filmes nos Estados Unidos.",
+        "Minha irmã Aurora também era cantora e cantou ao meu lado num filme.",
+        "Nasci em Portugal e cheguei ao Brasil com menos de um ano de idade.",
+        "Em 1930, um disco meu vendeu 35 mil cópias, um recorde na época.",
+        "Fui acusada de voltar \"americanizada\" e respondi com uma música.",
+        "Fui a primeira cantora do rádio brasileiro a assinar contrato com uma emissora."
       ],
       "etiquetas": [
         "música",
         "cinema",
         "hollywood"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Carmen_Miranda",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        }
       ]
     },
     {
@@ -71,31 +125,68 @@
       "categoria": "pessoa",
       "resposta": "Tarsila do Amaral",
       "dicas": [
-        "Sou pintora.",
-        "Nasci em Capivari, no interior de São Paulo, em 1886.",
-        "Pintei \"Abaporu\", em 1928.",
+        "Estudei em Paris com Fernand Léger, entre outros mestres.",
+        "Em 2018, o MoMA de Nova York fez uma exposição só com obras minhas.",
+        "Venho de uma família rica de fazendeiros de café do interior paulista.",
+        "Quando aconteceu a Semana de Arte Moderna, em 1922, eu estava na Europa.",
+        "Durante anos escrevi uma coluna semanal sobre arte num jornal de São Paulo.",
         "Fui casada com o escritor Oswald de Andrade.",
-        "Estudei pintura em Paris com Fernand Léger.",
-        "Pintei \"Operários\", tela cheia de rostos de trabalhadores.",
-        "Dei um quadro meu de presente de aniversário ao meu marido.",
-        "Não participei da Semana de Arte Moderna de 1922: estava em Paris.",
-        "Sou um dos grandes nomes do modernismo brasileiro.",
-        "Pintei \"A Negra\", em 1923.",
-        "Uma obra minha inspirou o Manifesto Antropófago.",
+        "Meu quadro mais famoso foi um presente de aniversário, ainda sem título, para o meu marido.",
+        "Quando adolescente, fui à escola em Barcelona, na Espanha.",
         "Fiz parte do Grupo dos Cinco, com Anita Malfatti e Mário de Andrade.",
-        "Minha tela mais famosa está no MALBA, em Buenos Aires.",
-        "Minha obra tem as fases Pau-Brasil, Antropofágica e Social.",
-        "Usei cores vivas que eu chamava de cores caipiras.",
-        "Pintei \"A Cuca\", em 1924.",
-        "Venho de uma família de fazendeiros de café.",
-        "Morri em São Paulo, em 1973.",
-        "O nome da minha tela mais famosa vem do tupi e quer dizer \"homem que come gente\".",
-        "Viajei à União Soviética em 1931, e minha pintura ganhou tom social."
+        "Sou pintora e um dos grandes nomes do modernismo no Brasil.",
+        "Uma tela minha inspirou o Manifesto Antropófago.",
+        "Numa carta de 1923, escrevi à família: \"Quero ser a pintora do meu país\".",
+        "Há uma cratera no planeta Mercúrio com o meu sobrenome.",
+        "Pintei \"A Negra\" em Paris, em 1923.",
+        "Em 1933, pintei \"Operários\".",
+        "Na minha fase Pau-Brasil, as cores ficaram bem vivas.",
+        "Depois de uma viagem à União Soviética, passei um mês presa.",
+        "Nasci em Capivari, em 1886.",
+        "Também compus uma canção, cuja partitura só foi achada em 2021.",
+        "Minha tela mais famosa foi parar num museu de Buenos Aires."
       ],
       "etiquetas": [
         "arte",
         "pintura",
         "modernismo"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tarsila_do_Amaral",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Tarsila_do_Amaral",
+          "dicas": [
+            8,
+            16
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Abaporu",
+          "dicas": [
+            20
+          ]
+        }
       ]
     },
     {
@@ -103,31 +194,68 @@
       "categoria": "pessoa",
       "resposta": "Oscar Niemeyer",
       "dicas": [
-        "Sou arquiteto.",
-        "Nasci no Rio de Janeiro, em 1907.",
-        "Morri em 2012, aos 104 anos.",
-        "Projetei os principais prédios de Brasília.",
-        "Projetei a Catedral de Brasília.",
-        "Projetei o conjunto da Pampulha, em Belo Horizonte, a convite de JK.",
-        "Ganhei o Prêmio Pritzker em 1988.",
-        "Projetei o Museu de Arte Contemporânea de Niterói.",
-        "Projetei o Sambódromo do Rio de Janeiro.",
-        "Projetei o Edifício Copan, em São Paulo.",
-        "Fui membro do Partido Comunista.",
-        "Participei do projeto da sede da ONU, em Nova York.",
-        "Adorava curvas e dizia que o ângulo reto não me atraía.",
-        "Trabalhei com Lúcio Costa, autor do Plano Piloto de Brasília.",
-        "Projetei o Palácio da Alvorada.",
-        "Casei de novo aos 98 anos.",
-        "Vivi em Paris durante parte da ditadura militar.",
-        "Trabalhei com Le Corbusier no prédio do Ministério da Educação, no Rio.",
-        "Projetei o Memorial da América Latina, em São Paulo.",
-        "Projetei a Oca e outros prédios do Parque Ibirapuera."
+        "O suíço Le Corbusier foi a minha grande influência.",
+        "Na Itália, projetei a sede da editora Mondadori.",
+        "Depois do golpe de 1964, deixei o país e abri um escritório em Paris.",
+        "Trabalhava muito com concreto armado.",
+        "Quando jovem, eu era boêmio e frequentava a Lapa e o clube do Fluminense.",
+        "Ganhei o Prêmio Pritzker, um dos maiores da arquitetura, em 1988.",
+        "Projetei o sambódromo onde desfilam as escolas do Rio.",
+        "Meu primeiro grande trabalho solo foi um conjunto na Pampulha, em Belo Horizonte.",
+        "Fidel Castro teria dito que ele e eu éramos os últimos comunistas do planeta.",
+        "Desenhei um parque de São Paulo para os 400 anos da cidade.",
+        "Desenhei os prédios públicos de uma capital planejada, inaugurada em 1960.",
+        "Do outro lado da Baía de Guanabara, em Niterói, desenhei um museu.",
+        "Vivi 104 anos.",
+        "Fiz para meu pai uma casa de fim de semana a partir de um galinheiro.",
+        "Integrei a equipe que desenhou a sede da ONU, em Nova York.",
+        "Projetei de graça, como doação, a sede do Partido Comunista Francês.",
+        "Imaginei para Caracas um museu em forma de pirâmide de cabeça para baixo.",
+        "Sou famoso pelas curvas e pelas formas livres.",
+        "Por causa das minhas ideias políticas, os Estados Unidos chegaram a me negar visto.",
+        "Criei o Copan, um prédio de linhas sinuosas no centro de São Paulo."
       ],
       "etiquetas": [
         "arquitetura",
         "brasília",
         "rio de janeiro"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Oscar_Niemeyer",
+          "dicas": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            8,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Oscar_Niemeyer",
+          "dicas": [
+            2,
+            7,
+            9,
+            10,
+            18,
+            19
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Edifício_Copan",
+          "dicas": [
+            20
+          ]
+        }
       ]
     },
     {
@@ -135,30 +263,67 @@
       "categoria": "pessoa",
       "resposta": "Jorge Amado",
       "dicas": [
-        "Sou escritor.",
-        "Nasci no sul da Bahia, em 1912.",
-        "Escrevi \"Capitães da Areia\".",
-        "Escrevi \"Gabriela, Cravo e Canela\".",
+        "Vivi exilado na Argentina, no Uruguai, em Paris e em Praga.",
+        "Fiz faculdade de direito, mas nunca advoguei.",
+        "Comprei minha casa com o dinheiro que a Metro pagou para filmar um romance meu.",
+        "No exílio, fui vigiado tanto pela CIA quanto pelos soviéticos.",
+        "Meus livros estão entre os mais adaptados para cinema, teatro e televisão no Brasil.",
+        "Sou escritor e nasci na Bahia.",
+        "Deixei o Partido Comunista em 1956, depois das denúncias contra Stalin.",
+        "Jean-Paul Sartre elogiou um romance meu como o melhor exemplo de romance popular.",
         "Fui casado com a escritora Zélia Gattai.",
-        "Escrevi \"Dona Flor e Seus Dois Maridos\".",
-        "Em 1945, fui eleito deputado federal pelo Partido Comunista.",
-        "Em 1937, exemplares dos meus livros foram queimados em praça pública em Salvador.",
-        "Muitos romances meus viraram novelas e filmes.",
-        "Escrevi \"Tieta do Agreste\".",
-        "Ganhei o Prêmio Camões em 1994.",
-        "Meu primeiro romance foi \"O País do Carnaval\".",
-        "Escrevi sobre as terras do cacau em \"Terras do Sem-Fim\".",
-        "Morri em Salvador, em 2001.",
-        "Minhas cinzas foram enterradas sob uma mangueira no quintal de casa.",
-        "Escrevi \"A Morte e a Morte de Quincas Berro Dágua\".",
-        "Uma fundação dedicada à minha obra fica no Pelourinho.",
-        "Sou um dos autores brasileiros mais traduzidos no mundo.",
-        "Fui eleito para a Academia Brasileira de Letras.",
-        "Escrevi \"Mar Morto\", sobre a vida dos saveiristas."
+        "Minhas cinzas foram enterradas no quintal da minha casa, no Rio Vermelho.",
+        "Muitos dos meus romances têm o tempero e as crenças do povo baiano, como o candomblé.",
+        "Tive um posto de honra num terreiro: eu era Obá de Xangô.",
+        "Criei uma mulher que acaba dividida entre dois maridos.",
+        "Como deputado, fui o autor da emenda que garantiu a liberdade religiosa no Brasil.",
+        "Uma fundação que leva o meu nome fica no Largo do Pelourinho.",
+        "Fui eleito deputado federal por São Paulo, e não pelo meu estado.",
+        "Em 1994, ganhei o Prêmio Camões.",
+        "Em 1937, mais de 800 exemplares de um romance meu foram queimados em praça pública.",
+        "Ocupei a cadeira 23 da Academia Brasileira de Letras.",
+        "Escrevi sobre meninos de rua que vivem num trapiche de Salvador."
       ],
       "etiquetas": [
         "literatura",
         "bahia"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Jorge_Amado",
+          "dicas": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Jorge_Amado",
+          "dicas": [
+            3,
+            8
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Capitães_da_Areia",
+          "dicas": [
+            18
+          ]
+        }
       ]
     },
     {
@@ -166,30 +331,62 @@
       "categoria": "pessoa",
       "resposta": "Silvio Santos",
       "dicas": [
-        "Sou apresentador de televisão.",
-        "Nasci no Rio de Janeiro, em 1930.",
-        "Meu nome de batismo era Senor Abravanel.",
-        "Comecei a vida como camelô no centro do Rio.",
-        "Fundei o SBT, em 1981.",
-        "Jogava aviõezinhos de dinheiro para a plateia.",
-        "Meu bordão mais famoso era \"Quem quer dinheiro?\".",
-        "Fui dono do Baú da Felicidade.",
-        "Tentei ser candidato a presidente em 1989, mas fui impugnado.",
-        "Em 2001, fui mantido refém dentro da minha própria casa.",
-        "Tive seis filhas.",
-        "Sou filho de imigrantes judeus sefarditas.",
-        "Usava o microfone preso ao peito.",
-        "Apresentei o \"Show do Milhão\".",
-        "Apresentei programas aos domingos por décadas.",
-        "Morri em 2024, aos 93 anos.",
-        "Fui dono da Tele Sena.",
-        "Apresentei a \"Porta da Esperança\".",
-        "Fui dono da marca de cosméticos Jequiti.",
-        "Trabalhei como locutor de rádio no começo da carreira."
+        "Assumi o Baú da Felicidade, um negócio que um amigo do rádio não queria mais.",
+        "Para não sair do ar em São Paulo, mandei um parceiro comprar em segredo uma fatia da TV Record.",
+        "Apresentei o \"Topa Tudo por Dinheiro\".",
+        "Também fui dono de um banco, que vendi em 2011.",
+        "Nasci na Lapa, no Rio de Janeiro, mas fiz a carreira em São Paulo.",
+        "Numa barca entre Rio e Niterói, montei um bar com bingo para os passageiros.",
+        "Um amigo me apelidou de \"Peru que Fala\" porque eu ficava vermelho com as brincadeiras dele.",
+        "Ao longo da carreira, gravei muitas marchinhas de carnaval.",
+        "Larguei um emprego de locutor de rádio depois de um mês porque vender na rua pagava mais.",
+        "Fui dono da Tele Sena e de uma marca de cosméticos.",
+        "Em 1970, apareci como personagem na primeira edição do gibi da Mônica.",
+        "Fui pai de seis filhas.",
+        "Durante muito tempo, trabalhei com um microfone preso à gravata.",
+        "Meus pais eram imigrantes judeus, um nascido na atual Grécia e outro na atual Turquia.",
+        "Na juventude, ganhei a vida como camelô.",
+        "Meu nome de batismo é Senor Abravanel.",
+        "Em 1989, tentei ser presidente, mas minha candidatura foi barrada.",
+        "No Exército, fui paraquedista.",
+        "Meu nome artístico começou com minha mãe, que me chamava assim por ser mais fácil de decorar.",
+        "Criei o Teleton na minha emissora junto com Hebe Camargo."
       ],
       "etiquetas": [
         "televisão",
         "empresário"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Silvio_Santos",
+          "dicas": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Silvio_Santos",
+          "dicas": [
+            2,
+            9,
+            12
+          ]
+        }
       ]
     },
     {
@@ -197,30 +394,72 @@
       "categoria": "coisa",
       "resposta": "Feijoada",
       "dicas": [
-        "Sou um prato.",
-        "Levo feijão preto.",
-        "Sou servida com arroz, couve, farofa e laranja.",
-        "Levo carne-seca, linguiça, paio e costela de porco.",
-        "No Rio, sou tradicional às quartas e aos sábados.",
-        "As carnes salgadas ficam de molho na véspera para dessalgar.",
-        "Uma lenda diz que nasci nas senzalas, mas historiadores contestam.",
-        "Tenho parentes como o cassoulet francês e o cozido português.",
-        "Muita gente me considera o prato nacional do Brasil.",
-        "Costumo ser acompanhada de caipirinha.",
-        "Na versão completa, levo orelha, pé e rabo de porco.",
-        "Cozinho por horas em panela grande.",
-        "Depois de me comer, muita gente pede uma soneca.",
-        "Folha de louro costuma entrar no meu tempero.",
-        "Torresmo é um acompanhamento comum.",
-        "Meu caldo é escuro e grosso.",
-        "Restaurantes me servem em buffet no sábado.",
-        "A laranja me acompanha para ajudar a cortar a gordura.",
-        "Sou um cozido de grãos com carnes.",
-        "Costumo reunir família e amigos num almoço demorado."
+        "Há quem me espere toda quarta-feira e no fim de semana.",
+        "Uma lenda diz que fui inventada nas senzalas, mas a história não confirma.",
+        "Câmara Cascudo dizia que sou uma solução europeia elaborada no Brasil.",
+        "Em 1840, um padre escreveu que faziam de mim o \"enterro dos ossos\" do jantar da véspera.",
+        "Na véspera, o feijão fica de molho, com a água trocada algumas vezes.",
+        "Comparam-me a um prato francês feito com feijão branco e carne de ganso ou pato.",
+        "Um viajante francês de 1860 achou meu aspecto repugnante, mas gostou do sabor.",
+        "O grão escuro que uso é nativo da América do Sul.",
+        "Um restaurante do Rio chamado G. Lobo me deixou famosa e sumiu com o alargamento de uma rua.",
+        "Meu primeiro registro conhecido com o nome completo é um anúncio num jornal do Recife, em 1827.",
+        "Costumo chegar à mesa com arroz, couve e farofa.",
+        "Sou muito servida em reuniões de família e datas festivas.",
+        "O torresmo só virou meu acompanhante no século 19.",
+        "Uma fruta me acompanha para equilibrar o sabor forte e ajudar na digestão.",
+        "Na minha terra de origem, Portugal, meus parentes usam feijão branco ou vermelho.",
+        "Em Pernambuco, há uma versão minha feita com feijão mulatinho.",
+        "Em versões completas, há quem ponha orelha, pé e rabo.",
+        "Muita receita manda pôr folhas de louro no meu preparo.",
+        "Paio, linguiça e carne-seca costumam entrar na minha panela.",
+        "Na minha versão clássica, o feijão é preto."
       ],
       "etiquetas": [
         "comida",
         "prato típico"
+      ],
+      "fontes": [
+        {
+          "url": "https://blog.blablacar.com.br/curiosidades/feijoada",
+          "dicas": [
+            1,
+            14,
+            19
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Feijoada_à_brasileira",
+          "dicas": [
+            2,
+            4,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17,
+            20
+          ]
+        },
+        {
+          "url": "https://www.em.com.br/emfoco/2026/12/21/a-historia-de-que-a-feijoada-nasceu-na-senzala-tem-pouca-base-documental/",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://www.receiteria.com.br/receita/feijoada-completa/",
+          "dicas": [
+            5,
+            18
+          ]
+        }
       ]
     },
     {
@@ -228,62 +467,136 @@
       "categoria": "coisa",
       "resposta": "Brigadeiro",
       "dicas": [
-        "Sou um doce.",
-        "Sou feito de leite condensado, chocolate em pó e manteiga.",
-        "Sou enrolado em bolinhas.",
-        "Costumo vir coberto de chocolate granulado.",
-        "Sou presença obrigatória em festas de aniversário.",
-        "Meu nome homenageia Eduardo Gomes, candidato a presidente em 1945.",
-        "No Rio Grande do Sul, me chamam de negrinho.",
+        "Meu sucesso em outros países tem muito a ver com os brasileiros que se mudaram para lá.",
+        "Não preciso de fogão: dá para me fazer no micro-ondas.",
+        "Há quem diga que os gaúchos evitavam meu nome por fidelidade a Getúlio Vargas.",
+        "O militar que inspirou meu nome perdeu a eleição para o general Dutra.",
+        "Dizem que comecei como um jeito de arrecadar dinheiro para uma campanha política.",
         "Sou servido em forminhas de papel.",
-        "Tenho um primo branco feito com coco.",
-        "Estou no ponto quando desgrudo do fundo da panela.",
-        "Passam manteiga nas mãos antes de me enrolar.",
+        "No Rio Grande do Sul, sou conhecido por outro nome.",
+        "Há pesquisadores que dizem que já existia antes da campanha que me batizou.",
+        "Meu principal ingrediente é bem doce: o leite condensado.",
+        "Há quem me chame de doce paulista, mas uma versão diz que nasci das mãos de uma carioca.",
+        "Costumo dividir a mesa com o cajuzinho e o beijinho.",
+        "Costumo ser enrolado em bolinhas.",
         "Também posso ser comido de colher, num potinho.",
-        "Surgi na década de 1940.",
-        "Há lojas especializadas só em versões gourmet de mim.",
-        "Sou feito em fogo baixo, mexendo sem parar.",
-        "Divido a mesa de festa com o beijinho e o cajuzinho.",
-        "Sou pequeno, redondo e marrom.",
-        "Tem gente que me come quente, direto da panela.",
-        "Viro recheio e cobertura de bolo.",
-        "Sou feito em poucos minutos e com poucos ingredientes."
+        "Numa versão da minha história, a receita original levava até ovos.",
+        "Dizem que fui criado por mulheres do Pacaembu, bairro de São Paulo.",
+        "Quando junto chocolate preto e branco, ganho o nome de \"dois amores\".",
+        "Receitas antigas minhas citam um chocolate apelidado de \"Chocolate do Padre\".",
+        "Minha cobertura mais comum é o granulado de chocolate.",
+        "Sou presença comum nas festas de aniversário.",
+        "Quando surgi, as duas únicas fábricas brasileiras do meu principal ingrediente eram da Nestlé."
       ],
       "etiquetas": [
         "doce",
         "festa",
         "comida"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Brigadeiro",
+          "dicas": [
+            1,
+            6,
+            10,
+            12,
+            13,
+            16
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Brigadeiro_(doce)",
+          "dicas": [
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9,
+            11,
+            14,
+            15,
+            17,
+            18,
+            19,
+            20
+          ]
+        }
       ]
     },
     {
       "id": "brasil-saci-perere",
-      "categoria": "coisa",
+      "categoria": "pessoa",
       "resposta": "Saci-Pererê",
       "dicas": [
-        "Sou personagem do folclore brasileiro.",
-        "Tenho uma perna só.",
-        "Uso um gorro vermelho.",
-        "Fumo cachimbo.",
-        "Apareço nos redemoinhos de vento.",
-        "Dizem que dá para me prender com uma peneira e guardar numa garrafa.",
-        "Quem pega meu gorro passa a mandar em mim.",
-        "Adoro fazer tranças na crina dos cavalos.",
-        "Monteiro Lobato escreveu um livro sobre mim, em 1921.",
+        "Sou o mascote oficial do Internacional, de Porto Alegre.",
+        "Dizem que tenho um furo em cada palma da mão e passo um fósforo aceso por eles.",
+        "Quer fugir de mim? Atravesse um riacho, porque tenho medo de perder meus poderes na água.",
+        "Um escritor perguntou sobre mim aos leitores de um jornal e, em 1918, fez um livro com as respostas.",
+        "Quando a pipoca não estoura direito, a culpa pode ser minha.",
+        "Dizem que posso viajar carregado por um redemoinho.",
+        "Se jogarem uma corda cheia de nós no meu caminho, sou obrigado a parar e desatar um por um.",
+        "Ganhei uma data própria, 31 de outubro, para fazer frente ao Dia das Bruxas.",
+        "Não largo o meu cachimbo.",
+        "Parte do meu nome vem de uma palavra tupi que quer dizer \"ir aos saltos\".",
+        "Há quem diga que, no começo, meu nome era o de um pássaro da família do cuco.",
+        "Minha carapuça me dá poderes mágicos.",
         "Apareço nas histórias do Sítio do Picapau Amarelo.",
-        "Meu dia é 31 de outubro, a mesma data do Halloween.",
-        "Sou um menino negro muito travesso.",
-        "Sou mascote do Internacional, de Porto Alegre.",
-        "Uma versão diz que perdi a perna numa luta de capoeira.",
-        "Dizem que nasço dentro de gomos de bambu.",
-        "Escondo objetos e prego peças nas pessoas.",
-        "Dizem que eu azedo o leite só de brincadeira.",
-        "Minha lenda mistura raízes indígenas, africanas e europeias.",
-        "Costumo assobiar para assustar os viajantes.",
-        "Dizem que sumo e apareço num piscar de olhos."
+        "Villa-Lobos compôs uma marcha para piano com o meu nome.",
+        "Assusto quem viaja à noite com um assovio que ninguém sabe de onde vem.",
+        "Dá para me prender numa garrafa fechada com rolha.",
+        "Gosto de fazer tranças nos pelos dos animais depois de cansá-los de tanto correr.",
+        "Atrapalho as cozinheiras: faço a comida queimar e troco o sal pelo açúcar.",
+        "Chiquinha Gonzaga já compunha uma música sobre mim em 1909.",
+        "Nos quadrinhos, Ziraldo me pôs numa turma com o índio Tininim."
       ],
       "etiquetas": [
         "folclore",
         "lenda"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Sport_Club_Internacional",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Saci_(Brazilian_folklore)",
+          "dicas": [
+            2,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            16
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Saci",
+          "dicas": [
+            4,
+            6,
+            10,
+            12,
+            14,
+            15,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Dia_do_Saci",
+          "dicas": [
+            8
+          ]
+        }
       ]
     },
     {
@@ -291,31 +604,73 @@
       "categoria": "coisa",
       "resposta": "Festa Junina",
       "dicas": [
-        "Homenageio Santo Antônio, São João e São Pedro.",
-        "Tenho quadrilha.",
-        "Tenho fogueira.",
-        "Minhas comidas típicas incluem pamonha, canjica e pé de moleque.",
-        "Tenho bandeirinhas coloridas penduradas.",
-        "As pessoas se vestem de caipira, com chapéu de palha e roupa xadrez.",
-        "Campina Grande e Caruaru disputam quem me faz maior.",
-        "Tenho encenação de casamento na roça.",
-        "Tenho correio elegante.",
-        "O grito \"anarriê\" vem do francês \"en arrière\".",
-        "Em São Luís, o bumba meu boi é a grande atração.",
-        "Meu dia mais importante é 24 de junho.",
-        "Sirvo quentão e vinho quente.",
-        "Tenho pau de sebo e pescaria.",
-        "Fui trazida ao Brasil pelos portugueses.",
-        "Forró e baião são a trilha sonora.",
-        "Minhas comidas são feitas com milho, colhido nesta época.",
-        "O lugar onde aconteço é chamado de arraial ou arraiá.",
-        "Aconteço no inverno.",
-        "Movimento muito a economia do Nordeste."
+        "Em Salvador, criei até um tipo de samba ligado ao candomblé.",
+        "No século 16, um jesuíta contou que os indígenas da Bahia pulavam as minhas fogueiras.",
+        "Em mim, uma dança de casais gira em torno de um casamento de mentira.",
+        "Acontecem em mim brincadeiras como pescaria e jogo de argolas.",
+        "Santo Antônio, um dos meus homenageados, é alvo de simpatias de quem quer casar.",
+        "No Maranhão, fogueiras de cestos de palha encerram a minha temporada no dia de São Marçal.",
+        "Nas noites frias, sirvo vinho quente e uma bebida de nome bem apropriado.",
+        "Comigo, muita gente veste xadrez e chapéu de palha para parecer do interior.",
+        "Conta-se que minha fogueira lembra o sinal que Isabel acendeu para avisar Maria de um nascimento.",
+        "Numa das minhas corridas, as crianças pulam numa perna só.",
+        "Em algumas cidades, fazem comigo uma \"guerra de espadas\", hoje proibida por causa dos acidentes.",
+        "Em mim, ainda se grita \"anarriê\", que vem do francês para \"para trás\".",
+        "Minha trilha sonora tem muita sanfona e triângulo.",
+        "Numa das minhas brincadeiras, o objetivo é escalar um mastro engordurado para pegar um prêmio.",
+        "O milho vira pamonha, curau e bolo nas minhas barracas.",
+        "Quem me trouxe ao Brasil foram os portugueses, na época da colônia.",
+        "Soltar um enfeite voador de papel, antes típico de mim, hoje é crime ambiental.",
+        "Na Europa antiga, um monge explicava que minhas fogueiras serviam para espantar dragões.",
+        "Campina Grande e Caruaru têm algumas das minhas maiores versões.",
+        "Homenageio Santo Antônio, São João e São Pedro."
       ],
       "etiquetas": [
         "festa",
         "tradição",
         "nordeste"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Festa_junina_no_Brasil",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            13,
+            14,
+            15,
+            16,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://www.em.com.br/trends/2026/06/7437436-qual-a-origem-dos-simbolos-da-quadrilha-junina-conheca-a-historia.html",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Balão_junino",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Festa_junina",
+          "dicas": [
+            18
+          ]
+        }
       ]
     },
     {
@@ -323,31 +678,63 @@
       "categoria": "coisa",
       "resposta": "Berimbau",
       "dicas": [
-        "Sou um instrumento musical.",
-        "Tenho uma corda só, de arame.",
-        "Acompanho a capoeira.",
-        "Sou feito de uma vara de madeira curvada e uma cabaça.",
-        "Pareço um arco de flecha.",
-        "Sou tocado com uma baqueta e uma moeda ou pedra.",
-        "O caxixi, um chocalho de palha, me acompanha.",
-        "Tenho origem africana.",
-        "Na roda, há três tipos de mim: gunga, médio e viola.",
-        "Comando o ritmo e a velocidade da roda.",
-        "Minha madeira mais tradicional é a biriba.",
-        "Encostar a cabaça na barriga muda o meu som.",
-        "Meus toques têm nomes como São Bento Grande e Angola.",
-        "Muitos mestres usam arame de pneu velho na minha corda.",
-        "Naná Vasconcelos ficou famoso no mundo me tocando.",
-        "Sou um símbolo da cultura baiana.",
-        "Sou vendido como lembrança nas feiras de Salvador.",
-        "Sou tocado de pé, segurado com uma só mão.",
-        "Minha cabaça funciona como caixa de ressonância.",
-        "Estudiosos me ligam a um arco musical de Angola."
+        "Tradicionalmente, a madeira do meu arco é a biriba.",
+        "Meu arame muitas vezes é tirado de dentro de um pneu de carro.",
+        "Um dos meus toques servia para avisar os capoeiristas de que a polícia estava chegando.",
+        "Na roda posso ser três: gunga, médio e viola.",
+        "O francês Debret pintou um homem me tocando em 1826.",
+        "Na roda, sou eu quem dita o ritmo e o estilo do jogo.",
+        "Na época em que a capoeira era proibida, prendiam uma foice em mim e eu virava arma.",
+        "O som muda quando me encostam na barriga ou me afastam dela.",
+        "Meu nome vem do quimbundo, uma língua africana.",
+        "O pernambucano Naná Vasconcelos me levou para o jazz do mundo todo.",
+        "Tenho uma única corda, esticada num arco de madeira.",
+        "Max Cavalera, do Sepultura, já me usou em várias músicas de metal.",
+        "Quem me toca segura um chocalho na mesma mão da vareta.",
+        "Quem me toca usa uma pedra ou uma moeda para mudar o meu som.",
+        "No sul de Moçambique, um instrumento como eu é chamado de xitende.",
+        "Baden Powell e Vinicius de Moraes fizeram uma canção sobre mim.",
+        "Colorido e enfeitado, viro lembrança de viagem para turista.",
+        "Os africanos escravizados que me trouxeram para o Brasil vieram de Angola.",
+        "Descendentes de africanos na Índia tocam um parente meu, chamado malunga.",
+        "Alguns dos meus toques se chamam \"Angola\" e \"São Bento Grande\"."
       ],
       "etiquetas": [
         "música",
         "instrumento",
         "bahia"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Berimbau",
+          "dicas": [
+            1,
+            2,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Berimbau",
+          "dicas": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        }
       ]
     },
     {
@@ -355,30 +742,62 @@
       "categoria": "coisa",
       "resposta": "Caipirinha",
       "dicas": [
-        "Sou uma bebida.",
-        "Sou feita de cachaça, limão, açúcar e gelo.",
-        "O limão é amassado dentro do copo.",
-        "Um decreto federal define a minha receita.",
-        "Costumo acompanhar a feijoada.",
-        "Com vodca no lugar da cachaça, ganho outro nome.",
-        "Sou preparada na hora, direto no copo em que sou servida.",
-        "Sou servida em copo baixo.",
-        "Uma história diz que venho de um remédio caseiro contra a gripe espanhola.",
-        "Estou na lista oficial de coquetéis da Associação Internacional de Bartenders.",
-        "Também sou feita com morango, maracujá ou kiwi.",
-        "Um socador de madeira ajuda a me preparar.",
-        "Sou o drinque brasileiro mais famoso no exterior.",
-        "Se o limão for amassado demais, fico amarga.",
-        "Minha origem é ligada ao interior de São Paulo.",
-        "Sou pedida em bares de praia.",
-        "Sou muito forte para quem não está acostumado.",
-        "Minha versão com saquê é comum em restaurantes japoneses.",
-        "O limão tahiti é o mais usado na minha receita.",
-        "Sou um coquetel."
+        "O açúcar vem da mesma planta que dá a minha bebida alcoólica.",
+        "Há quem diga que descendo da poncha, uma bebida da ilha da Madeira.",
+        "Em Cabo Verde, também me preparam com o grogue, o rum de lá.",
+        "Minha receita clássica leva quatro coisas, e uma delas é a cachaça.",
+        "No século 19, eu era vista como um substituto do uísque e do vinho importados.",
+        "O folclorista Câmara Cascudo me liga aos fazendeiros da região de Piracicaba.",
+        "Dizem que a Semana de Arte Moderna de 1922 ajudou a me espalhar pelo Brasil.",
+        "Gente faz versões minhas com morango, maracujá ou kiwi.",
+        "Numa versão antiga da minha receita, havia alho e mel.",
+        "Em muitos países me fazem com a fruta \"errada\", porque confundem o limão brasileiro.",
+        "Há quem conte que marinheiros me inventaram para fugir do escorbuto.",
+        "Há quem diga que comecei como um remédio contra a gripe espanhola.",
+        "Estou na lista oficial de coquetéis da associação internacional de bartenders.",
+        "Por aqui, o limão da minha receita costuma ser um verde chamado tahiti.",
+        "Um filme brasileiro de 2001 brinca que o Doutor Watson me inventou para Sherlock Holmes.",
+        "Tradicionalmente, sou preparada no mesmo copo em que vou ser servida.",
+        "Em 2019, ganhei o título de patrimônio imaterial do Rio, mesmo não tendo nascido lá.",
+        "Quando trocam a minha bebida alcoólica por vodca, viro outra coisa.",
+        "Um decreto assinado pelo presidente Lula, em 2009, define o que leva o meu nome.",
+        "Uma versão diz que Tarsila do Amaral me servia às visitas em Paris."
       ],
       "etiquetas": [
         "bebida",
         "drinque"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Caipirinha",
+          "dicas": [
+            1,
+            2,
+            8,
+            14,
+            15
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Caipirinha",
+          "dicas": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        }
       ]
     },
     {
@@ -386,31 +805,83 @@
       "categoria": "coisa",
       "resposta": "Carnaval",
       "dicas": [
-        "Aconteço antes da Quaresma.",
-        "Termino na Quarta-feira de Cinzas.",
-        "Tenho desfiles de escolas de samba na Sapucaí.",
-        "O trio elétrico foi inventado para mim em Salvador, em 1950.",
-        "Em Olinda, tenho bonecos gigantes pelas ladeiras.",
-        "O Galo da Madrugada, no Recife, é um dos meus blocos.",
-        "Frevo e maracatu são meus ritmos em Pernambuco.",
-        "Tenho fantasias, confete e serpentina.",
-        "Chiquinha Gonzaga compôs \"Ó Abre Alas\" para mim.",
-        "O Rei Momo recebe a chave da cidade.",
-        "Minha data muda todo ano, conforme a Páscoa.",
-        "Tenho blocos de rua.",
-        "Em Salvador, o folião usa abadá.",
-        "A apuração das notas das escolas do Rio é na quarta-feira.",
-        "Tenho comissão de frente, mestre-sala e porta-bandeira.",
-        "Tenho marchinhas.",
-        "Mangueira, Portela e Beija-Flor brilham em mim.",
-        "Aconteço em fevereiro ou em março.",
-        "Sou a maior festa popular do Brasil.",
-        "Sou feriado em muitas cidades."
+        "Tenho um rei que comanda a folia.",
+        "Darcy Ribeiro foi o mentor da passarela que o Rio fez para mim, projetada por Niemeyer.",
+        "Sou considerado a maior festa popular do Brasil.",
+        "A primeira escola de samba, de 1929, se chamava \"Deixa Falar\".",
+        "Pela tradição, quem quisesse ser meu rei precisava pesar pelo menos 120 quilos.",
+        "Em 1950, Dodô e Osmar criaram em Salvador um palco sobre rodas para me animar.",
+        "Minha data é contada a partir do Domingo de Páscoa.",
+        "A primeira disputa oficial de escolas de samba foi organizada por um jornal, em 1932.",
+        "Em 1993, lançaram uma roupa nova para quem sai no bloco, no lugar das antigas mortalhas.",
+        "Meu antepassado, o entrudo, já tinha registro em Pernambuco em 1533.",
+        "Aconteço nos quatro dias que vêm antes da Quaresma.",
+        "O primeiro \"trio\" de Salvador era um Ford 1929 apelidado de fobica.",
+        "Chiquinha Gonzaga compôs \"Ó Abre Alas\" para um cordão que me festejava.",
+        "No meu passado, atiravam das janelas bolas de cera cheias de água e até de urina.",
+        "O mestre-sala e a porta-bandeira vieram de um rancho criado por um baiano no século 19.",
+        "Em 1931, um boneco gigante chamado Homem da Meia-Noite estreou em mim nas ladeiras de Olinda.",
+        "Em mim, escolas desfilam num lugar feito só para isso: o sambódromo.",
+        "No Recife e em Olinda, o frevo toma conta de mim.",
+        "O primeiro boneco gigante do país surgiu em 1919, no sertão de Pernambuco, por influência de um padre belga.",
+        "O Galo da Madrugada, um dos meus blocos, já foi parar no Guinness."
       ],
       "etiquetas": [
         "festa",
         "música",
         "tradição"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Carnaval_do_Brasil",
+          "dicas": [
+            1,
+            3,
+            4,
+            5,
+            7,
+            10,
+            11,
+            13,
+            14,
+            17,
+            18,
+            20
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Sambódromo_da_Marquês_de_Sapucaí",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Trio_elétrico",
+          "dicas": [
+            6,
+            12
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Carnaval_do_Rio_de_Janeiro",
+          "dicas": [
+            8,
+            15
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Abadá",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Boneco_de_Olinda",
+          "dicas": [
+            16,
+            19
+          ]
+        }
       ]
     },
     {
@@ -418,31 +889,88 @@
       "categoria": "lugar",
       "resposta": "Salvador",
       "dicas": [
-        "Sou uma cidade.",
+        "Diz a tradição que tenho uma igreja para cada dia do ano.",
+        "O Olodum surgiu em mim em 1979, como bloco de carnaval.",
+        "Uma mãe de santo me chamou de \"Roma Africana\", apelido que virou \"Roma Negra\".",
+        "Sou dividida entre uma Cidade Alta e uma Cidade Baixa.",
+        "Meu carnaval já foi citado pelo Guinness como a maior festa de rua do mundo.",
+        "Perdi o posto de capital para o Rio de Janeiro em 1763.",
+        "Quem nasce em mim é chamado de soteropolitano.",
+        "Nas minhas ruas é comum achar baianas vendendo acarajé.",
         "Fui a primeira capital do Brasil.",
-        "Fui fundada por Tomé de Sousa, em 1549.",
-        "Meu centro histórico se chama Pelourinho.",
-        "O Elevador Lacerda liga minha Cidade Alta à Cidade Baixa.",
-        "Tenho a Igreja do Senhor do Bonfim, famosa pelas fitinhas.",
-        "Sou capital da Bahia.",
-        "Fico na Baía de Todos-os-Santos.",
-        "Tenho o Farol da Barra.",
-        "Em 2 de fevereiro, celebro Iemanjá no bairro do Rio Vermelho.",
-        "Em janeiro, tenho a Lavagem do Bonfim.",
-        "Tenho o Mercado Modelo.",
-        "O Olodum nasceu aqui.",
-        "Michael Jackson gravou um clipe nas minhas ruas em 1996.",
-        "Meu carnaval tem trios elétricos no circuito Barra-Ondina.",
-        "O Dique do Tororó tem esculturas de orixás.",
-        "Me chamam de \"Roma Negra\".",
-        "Fui capital até 1763, quando a sede passou ao Rio.",
-        "Acarajé é vendido pelas baianas nas minhas ruas.",
-        "Tenho o estádio da Fonte Nova."
+        "Num lago meu, orixás gigantes parecem flutuar sobre a água.",
+        "No dia 2 de fevereiro, uma multidão vai às minhas praias celebrar Iemanjá.",
+        "A Unesco me incluiu na sua rede de cidades criativas como \"Cidade da Música\".",
+        "O português Tomé de Sousa me fundou em 1549.",
+        "Em janeiro, baianas lavam com água de cheiro a escadaria de uma das minhas igrejas.",
+        "Em 2014, cerca de 82% dos meus moradores se declaravam negros.",
+        "Treze anos antes da minha fundação oficial, um donatário já tinha criado um arraial por aqui.",
+        "Em mim funciona, desde 1873, o primeiro elevador instalado no Brasil.",
+        "Em 1924, uma oferenda do candomblé trocou um lago meu pelo mar e virou uma grande festa.",
+        "Michael Jackson gravou um clipe no meu centro histórico, com o Olodum.",
+        "Meu centro histórico virou Patrimônio Mundial da Unesco em 1985."
       ],
       "etiquetas": [
         "cidade",
         "bahia",
         "nordeste"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Salvador_(Bahia)",
+          "dicas": [
+            1,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            13,
+            15,
+            16,
+            17
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Olodum",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Salvador,_Bahia",
+          "dicas": [
+            5,
+            12,
+            20
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Dique_do_Tororó",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Festa_de_Iemanjá",
+          "dicas": [
+            11,
+            18
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Lavagem_do_Bonfim",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/They_Don't_Care_About_Us",
+          "dicas": [
+            19
+          ]
+        }
       ]
     },
     {
@@ -450,31 +978,64 @@
       "categoria": "lugar",
       "resposta": "Cristo Redentor",
       "dicas": [
-        "Sou um monumento.",
-        "Fui inaugurado em 1931.",
-        "Fico no alto do Corcovado.",
-        "Tenho 30 metros de altura, fora o pedestal de 8 metros.",
-        "Estou de braços abertos.",
-        "Sou feito de concreto armado e revestido de pedra-sabão.",
-        "Fui eleito uma das Sete Maravilhas do Mundo Moderno, em 2007.",
-        "Fico no Rio de Janeiro.",
-        "O escultor francês Paul Landowski participou da minha criação.",
-        "Fico dentro do Parque Nacional da Tijuca.",
-        "Um trem de cremalheira sobe até perto de mim.",
-        "Sou atingido por raios várias vezes por ano.",
-        "Meu estilo é art déco.",
-        "Tenho uma capela na minha base.",
-        "Fico a mais de 700 metros de altitude.",
-        "Meu rosto foi esculpido pelo romeno Gheorghe Leonida.",
-        "Fui construído com doações de fiéis católicos.",
-        "O engenheiro Heitor da Silva Costa fez meu projeto.",
-        "Sou um dos maiores símbolos do Brasil.",
-        "Vejo a Baía de Guanabara e o Pão de Açúcar lá de cima."
+        "Há uma capela dentro do meu pedestal.",
+        "Sou a estátua mais alta do mundo no estilo art déco.",
+        "Queriam que o inventor do rádio, Marconi, acendesse minhas luzes lá de Roma, mas o mau tempo atrapalhou.",
+        "Antes de mim, já se subia de trem ao mirante onde hoje estou.",
+        "Meu rosto foi obra de um escultor romeno.",
+        "Moro dentro do Parque Nacional da Tijuca.",
+        "Tenho uns trinta metros de altura, sem contar o pedestal.",
+        "Fui inaugurado num 12 de outubro, dia de Nossa Senhora Aparecida.",
+        "Em 2007, entrei numa lista das sete maravilhas do mundo moderno.",
+        "A Igreja Batista foi contra a minha construção e chamou a ideia de idolatria.",
+        "Doações de católicos brasileiros pagaram a minha construção.",
+        "Fico voltado de frente para a Baía de Guanabara.",
+        "Recebo cerca de 2 milhões de visitantes por ano no morro onde estou.",
+        "Em 1998, um comercial de pneus pôs Ronaldo Fenômeno no meu lugar.",
+        "Já perdi um pedaço de dedo por causa de um raio.",
+        "Em 2012, a paisagem carioca de que faço parte virou Patrimônio da Humanidade.",
+        "A Princesa Isabel recusou uma estátua em sua homenagem no lugar onde hoje estou.",
+        "Quem projetou minha figura principal na França foi o escultor Paul Landowski.",
+        "Meu revestimento é de pedra-sabão.",
+        "Minha cabeça foi montada em São Gonçalo antes de subir o morro."
       ],
       "etiquetas": [
         "rio de janeiro",
         "monumento",
-        "turismo"
+        "turismo",
+        "7 maravilhas"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cristo_Redentor",
+          "dicas": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            16,
+            17,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Christ_the_Redeemer_(statue)",
+          "dicas": [
+            3,
+            14,
+            15,
+            18
+          ]
+        }
       ]
     },
     {
@@ -482,31 +1043,68 @@
       "categoria": "lugar",
       "resposta": "Cataratas do Iguaçu",
       "dicas": [
-        "Sou um conjunto de quedas d'água.",
+        "Um explorador espanhol, Cabeza de Vaca, me registrou por volta de 1541.",
+        "A usina de Itaipu fica pouco acima do ponto onde as minhas águas encontram outro grande rio.",
         "Fico na fronteira entre o Brasil e a Argentina.",
-        "Tenho cerca de 275 quedas.",
-        "Minha queda mais famosa é a Garganta do Diabo.",
-        "Fico no oeste do Paraná.",
-        "Fui eleita uma das Sete Maravilhas Naturais do mundo.",
-        "Sou Patrimônio Natural da Humanidade pela Unesco.",
-        "Quatis circulam pelas trilhas ao meu redor.",
-        "Passeios de barco levam turistas até debaixo das minhas águas.",
-        "Fico perto da tríplice fronteira com o Paraguai.",
-        "A usina de Itaipu fica perto de mim.",
-        "Meu nome vem do tupi-guarani e quer dizer \"água grande\".",
-        "A maior parte das minhas quedas fica do lado argentino.",
-        "O lado brasileiro tem a vista panorâmica mais famosa.",
-        "Arco-íris aparecem com frequência na minha névoa.",
-        "O Parque das Aves fica ao lado da minha entrada.",
-        "Sou bem mais larga que as famosas quedas do Niágara.",
-        "O filme \"A Missão\", de 1986, foi gravado aqui.",
-        "Meu lado brasileiro fica num parque nacional criado em 1939.",
-        "Sou formada por um rio que deságua no Paraná logo adiante."
+        "Aparecem cenas minhas no filme \"Pantera Negra\", da Marvel.",
+        "O parque nacional que me protege do lado brasileiro nasceu em 1939.",
+        "Dizem que Eleanor Roosevelt, ao me ver, exclamou: \"Pobre Niágara!\".",
+        "Santos Dumont ficou tão impressionado comigo que fez pressão para criarem um parque.",
+        "Apareci no cinema no filme \"A Missão\".",
+        "Vista de cima, minha forma lembra a letra J ao contrário.",
+        "Quase 80% das minhas quedas ficam do lado argentino.",
+        "Uma lenda diz que um deus furioso me criou para separar um casal que fugia de canoa.",
+        "Minha parte mais famosa é a Garganta do Diabo.",
+        "Perto de mim, dá para ver o ponto onde três países se encontram.",
+        "Na época de chuva, minha vazão pode aumentar dez vezes.",
+        "Sou um conjunto de cerca de 275 quedas.",
+        "Os parques que me cercam, dos dois países, são Patrimônio Mundial da Unesco.",
+        "Meus dois degraus são formados por três camadas de basalto.",
+        "O engenheiro André Rebouças já defendia em 1876 que eu virasse área preservada.",
+        "Meu nome vem do tupi ou guarani e quer dizer \"água grande\".",
+        "Do lado brasileiro, uma passarela oferece uma vista panorâmica de mim."
       ],
       "etiquetas": [
         "natureza",
         "paraná",
         "turismo"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cataratas_do_Iguaçu",
+          "dicas": [
+            1,
+            5,
+            8,
+            11,
+            14,
+            15,
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Iguazu_Falls",
+          "dicas": [
+            2,
+            3,
+            4,
+            6,
+            9,
+            10,
+            12,
+            13,
+            16,
+            17,
+            18,
+            20
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Parque_Nacional_do_Iguaçu",
+          "dicas": [
+            7
+          ]
+        }
       ]
     },
     {
@@ -514,31 +1112,78 @@
       "categoria": "lugar",
       "resposta": "Pantanal",
       "dicas": [
-        "Sou um bioma.",
-        "Fico em Mato Grosso e Mato Grosso do Sul.",
-        "Sou uma das maiores planícies alagáveis do planeta.",
-        "Também me estendo pela Bolívia e pelo Paraguai.",
-        "O tuiuiú é a minha ave-símbolo.",
-        "Vivo entre cheias e secas ao longo do ano.",
-        "Sou um dos melhores lugares do mundo para ver onças-pintadas.",
-        "Tenho jacarés aos milhares.",
-        "O rio Paraguai é o principal rio que me drena.",
-        "Virei título de novela em 1990 e de novo em 2022.",
-        "Sou o menor bioma do Brasil em área.",
-        "Sofri incêndios devastadores em 2020.",
-        "A arara-azul-grande vive em mim.",
-        "Corumbá e Poconé são portas de entrada para mim.",
-        "Sou Patrimônio Natural da Humanidade pela Unesco.",
-        "Comitivas de peões tocam boiadas pelas minhas terras.",
-        "Capivaras e ariranhas são comuns aqui.",
-        "A pesca esportiva atrai muitos turistas para os meus rios.",
-        "Fico no Centro-Oeste do Brasil.",
-        "Na cheia, muitas fazendas só são alcançadas de barco ou avião."
+        "Minha vida se divide entre a época da seca e a das águas.",
+        "O rio Paraguai é o grande rio que me alimenta.",
+        "Contam-se em mim mais de 460 espécies de aves.",
+        "Muita gente achava que eu era um resto de oceano, mas os geólogos dizem que nunca houve mar aqui.",
+        "Também avanço pela Bolívia e pelo Paraguai.",
+        "Ocupo menos de 2% do território brasileiro.",
+        "Um levantamento de 1996 contou 10 milhões de jacarés em mim.",
+        "Capivaras, jacarés e ariranhas vivem nas minhas águas e margens.",
+        "Em 2020, um incêndio sem precedentes destruiu um quarto de mim.",
+        "No Brasil, estou dividido entre dois estados do Centro-Oeste.",
+        "Quem gosta de peixe encontra em mim pintado, dourado e pacu.",
+        "Dei nome a uma novela que a Rede Manchete exibiu em 1990.",
+        "A água que cai nas cabeceiras do meu principal rio leva quatro meses ou mais para me atravessar.",
+        "Apesar do calor, na seca posso até registrar geada e temperatura abaixo de zero.",
+        "A arara-azul-grande é uma das minhas moradoras mais famosas.",
+        "Em mim vive uma das maiores e mais saudáveis populações de onças-pintadas do planeta.",
+        "Sou uma planície que fica alagada em grande parte.",
+        "Minha ave-símbolo é o tuiuiú.",
+        "Os canais por onde minhas águas escorrem na vazante são chamados de corixos.",
+        "Além dos bichos selvagens, milhares de fazendas criam gado por aqui, com até 8 milhões de cabeças."
       ],
       "etiquetas": [
         "natureza",
         "bioma",
         "centro-oeste"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Pantanal",
+          "dicas": [
+            1,
+            2,
+            4,
+            5,
+            8,
+            11,
+            13,
+            14,
+            15,
+            17,
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pantanal",
+          "dicas": [
+            3,
+            7,
+            9,
+            16,
+            20
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Biomas_do_Brasil",
+          "dicas": [
+            6,
+            10
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Pantanal_(telenovela_de_1990)",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tuiuiú",
+          "dicas": [
+            18
+          ]
+        }
       ]
     },
     {
@@ -546,31 +1191,68 @@
       "categoria": "lugar",
       "resposta": "Fernando de Noronha",
       "dicas": [
-        "Sou um arquipélago.",
-        "Pertenço a Pernambuco.",
-        "Cobro uma taxa diária de preservação dos visitantes.",
-        "Minha Baía do Sancho já foi eleita a melhor praia do mundo.",
-        "Golfinhos-rotadores aparecem aos montes numa das minhas baías.",
-        "Já fui um presídio.",
-        "Tive uma base militar americana na Segunda Guerra.",
-        "Sou formado por 21 ilhas e ilhotas.",
-        "Tenho dois morros famosos chamados Dois Irmãos.",
-        "Tartarugas marinhas desovam nas minhas praias.",
-        "Tenho um Parque Nacional Marinho desde 1988.",
-        "Meu nome vem de um comerciante português do século 16.",
-        "Meu relógio fica uma hora adiantado em relação a Brasília.",
-        "Minha vila principal é a Vila dos Remédios.",
-        "Fui território federal de 1942 a 1988.",
-        "Sou Patrimônio Natural da Humanidade, junto com o Atol das Rocas.",
-        "O Morro do Pico é meu ponto mais alto.",
-        "Tenho águas transparentes, ótimas para mergulho.",
-        "O número de visitantes aqui é controlado.",
-        "Fico no oceano Atlântico, longe da costa do Nordeste."
+        "Na Segunda Guerra, os americanos construíram um aeroporto em mim.",
+        "Capoeiristas já foram mandados presos para mim, em 1890.",
+        "Charles Darwin passou por mim durante a viagem do navio Beagle.",
+        "Meu relógio anda uma hora à frente do de Brasília.",
+        "Surgi de atividade vulcânica, no meio do Atlântico.",
+        "Quando eu era presídio, cortaram minha mata para os presos não fazerem jangadas e fugirem.",
+        "Meu ponto mais alto é uma rocha vulcânica de uns 323 metros.",
+        "Uma praia minha foi eleita a melhor do mundo por usuários do TripAdvisor.",
+        "Quem gosta de mergulho vem muito para as minhas águas.",
+        "Durante muito tempo funcionei como presídio.",
+        "Golfinhos rotadores costumam se reunir nas minhas águas.",
+        "Sou administrado por Pernambuco.",
+        "Um pirata galês conhecido como Black Bart passou nove semanas em mim, em 1719.",
+        "Fui território federal até 1988.",
+        "O ex-governador Miguel Arraes ficou preso em mim depois do golpe de 1964.",
+        "Tartarugas marinhas e tubarões se alimentam nas minhas águas.",
+        "Sou um arquipélago com 21 ilhas, ilhotas e rochedos.",
+        "Em 2001, a Unesco me declarou Patrimônio Natural da Humanidade.",
+        "Meu nome vem de um comerciante português que me recebeu de presente do rei.",
+        "Trouxeram um lagarto para acabar com meus ratos, mas um é do dia e os outros, da noite."
       ],
       "etiquetas": [
         "ilha",
         "praia",
         "pernambuco"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Fernando_de_Noronha",
+          "dicas": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Fusos_horários_no_Brasil",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Fernando_de_Noronha",
+          "dicas": [
+            7,
+            13
+          ]
+        }
       ]
     },
     {
@@ -578,31 +1260,63 @@
       "categoria": "lugar",
       "resposta": "Lençóis Maranhenses",
       "dicas": [
-        "Sou um parque nacional.",
-        "Tenho dunas de areia branca a perder de vista.",
-        "Lagoas de água da chuva se formam entre as minhas dunas.",
-        "Barreirinhas é a principal porta de entrada.",
-        "Fico no Maranhão.",
-        "Tenho a Lagoa Azul e a Lagoa Bonita.",
-        "Virei Patrimônio Natural da Humanidade em 2024.",
-        "O rio Preguiças passa perto de mim.",
-        "Pareço um deserto, mas chove muito aqui.",
-        "Minhas lagoas ficam mais cheias no meio do ano.",
-        "Turistas chegam a mim em caminhonetes 4x4.",
-        "Atins e Caburé são vilarejos perto de mim.",
-        "O filme \"Casa de Areia\", de 2005, foi gravado aqui.",
-        "Fico no litoral do Nordeste.",
-        "O vento muda o desenho das minhas dunas.",
-        "Mesmo tão perto do mar, minhas lagoas são de água doce.",
+        "Minha sede fica a uns 260 quilômetros de São Luís.",
         "Fui criado como parque nacional em 1981.",
-        "Fico a algumas horas de carro de São Luís.",
-        "Dá para nadar em águas verdes e azuis entre a areia.",
-        "Na seca, muitas das minhas lagoas desaparecem."
+        "Em mim vive a traíra, um peixe que passa a seca dormindo enfiado na lama.",
+        "Algumas das minhas dunas chegam a 40 metros de altura.",
+        "O rio Preguiças corta o meu território.",
+        "Tenho cara de deserto, mas chove bastante por aqui.",
+        "Quem me visita pode tomar banho nas minhas lagoas.",
+        "Boa parte da minha areia é trazida do interior por rios, e o vento a empurra de volta.",
+        "Fico no litoral, e minhas praias dão no oceano Atlântico.",
+        "Tenho dentro de mim oásis, como um chamado Queimada dos Britos.",
+        "Virei Patrimônio Mundial da Unesco em 2024.",
+        "Tenho um mar de dunas a perder de vista.",
+        "O vento forte faz parte da minha paisagem.",
+        "Já fiz papel de outro planeta, Vormir, nos filmes dos Vingadores.",
+        "Tenho uma tartaruga só da região, a pininga.",
+        "Na época das chuvas, o espaço entre as minhas dunas vira lagoa.",
+        "O filme brasileiro \"Casa de Areia\" me usou como cenário.",
+        "Por baixo da areia há uma rocha que não deixa a água escoar.",
+        "Um filme indiano em língua tâmil gravou uma música nas minhas areias.",
+        "Barreirinhas é um dos municípios onde me espalho."
       ],
       "etiquetas": [
         "natureza",
         "nordeste",
         "parque nacional"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Parque_Nacional_dos_Lençóis_Maranhenses",
+          "dicas": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            9,
+            11,
+            13,
+            15,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Lençóis_Maranhenses_National_Park",
+          "dicas": [
+            4,
+            8,
+            10,
+            12,
+            14,
+            16,
+            17,
+            18,
+            19
+          ]
+        }
       ]
     },
     {
@@ -610,30 +1324,82 @@
       "categoria": "ano",
       "resposta": "1960",
       "dicas": [
-        "Neste ano, Brasília foi inaugurada.",
-        "Neste ano, a capital do Brasil deixou de ser o Rio de Janeiro.",
-        "Neste ano, foi criado o Estado da Guanabara.",
-        "Neste ano, Jânio Quadros foi eleito presidente.",
+        "Neste ano, dezessete países africanos ficaram independentes.",
+        "Neste ano, a TV Cultura entrou no ar em São Paulo.",
+        "Neste ano, estreou na TV o desenho \"Os Flintstones\".",
         "Neste ano, nasceu Ayrton Senna.",
+        "Neste ano, o Sri Lanka, então Ceilão, deu ao mundo a primeira mulher eleita primeira-ministra.",
+        "Neste ano, os Beatles começaram a tocar em clubes de Hamburgo, na Alemanha.",
+        "Neste ano, Jânio Quadros venceu a eleição para presidente.",
+        "Neste ano, o maior terremoto já registrado atingiu o Chile.",
+        "Neste ano, o Rio de Janeiro virou o estado da Guanabara.",
+        "Neste ano, dois homens desceram pela primeira vez ao ponto mais fundo dos oceanos.",
+        "Neste ano, o etíope Abebe Bikila venceu a maratona olímpica correndo descalço.",
+        "Neste ano, as cadelas Belka e Strelka viajaram ao espaço num satélite soviético.",
+        "Neste ano, os Estados Unidos anunciaram a aprovação da primeira pílula anticoncepcional.",
         "Neste ano, nasceu Diego Maradona.",
-        "Neste ano, John Kennedy foi eleito presidente dos EUA.",
-        "Neste ano, Roma sediou os Jogos Olímpicos.",
-        "Neste ano, o terremoto mais forte já registrado atingiu o Chile.",
-        "Neste ano, 17 países africanos ficaram independentes.",
-        "Neste ano, Hitchcock lançou \"Psicose\".",
-        "Neste ano, Juscelino Kubitschek era o presidente do Brasil.",
+        "Neste ano, agentes israelenses capturaram o nazista Adolf Eichmann na Argentina.",
         "Neste ano, o primeiro laser funcionou.",
-        "Neste ano, Cassius Clay, futuro Muhammad Ali, ganhou ouro olímpico.",
-        "Neste ano, João Goulart foi eleito vice-presidente.",
-        "Neste ano, o Brasil ganhou bronze no basquete masculino olímpico.",
-        "Neste ano, Maria Esther Bueno venceu Wimbledon.",
-        "Neste ano, a pílula anticoncepcional foi aprovada nos EUA.",
-        "Neste ano, uma inauguração no dia de Tiradentes mudou o país.",
-        "Neste ano, a Nigéria e o Congo ficaram independentes."
+        "Neste ano, John Kennedy derrotou Richard Nixon por pequena margem nas eleições americanas.",
+        "Neste ano, Hitchcock lançou \"Psicose\".",
+        "Neste ano, uma nova capital do Brasil foi inaugurada no dia de Tiradentes.",
+        "Neste ano, o filme \"Ben-Hur\" levou 11 Oscars numa só noite."
       ],
       "etiquetas": [
         "brasília",
         "história"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1960",
+          "dicas": [
+            1,
+            3,
+            5,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/1960_no_Brasil",
+          "dicas": [
+            2,
+            9
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/1960",
+          "dicas": [
+            4,
+            7,
+            8,
+            14,
+            17,
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Beatles",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Psycho_(1960_film)",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ben-Hur_(1959_film)",
+          "dicas": [
+            20
+          ]
+        }
       ]
     }
   ]
