@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "total": 203,
+  "total": 243,
   "temas": [
     {
       "id": "brasil",
@@ -90,6 +90,18 @@
       "id": "personagens",
       "nome": "Personagens",
       "arquivo": "temas/personagens.json",
+      "total": 40,
+      "porCategoria": {
+        "pessoa": 40,
+        "coisa": 0,
+        "lugar": 0,
+        "ano": 0
+      }
+    },
+    {
+      "id": "pessoas-famosas",
+      "nome": "Pessoas famosas",
+      "arquivo": "temas/pessoas-famosas.json",
       "total": 40,
       "porCategoria": {
         "pessoa": 40,
