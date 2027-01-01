@@ -2155,6 +2155,778 @@
           ]
         }
       ]
+    },
+    {
+      "id": "geografia-big-ben",
+      "categoria": "lugar",
+      "resposta": "Big Ben",
+      "dicas": [
+        "Fui erguida na reconstrução de um palácio destruído por um incêndio em 1834.",
+        "Na Segunda Guerra, meus mostradores ficavam apagados à noite para não guiar os bombardeiros.",
+        "Fui desenhada em estilo neogótico.",
+        "Estou um pouco inclinado, por causa do solo mole onde me construíram.",
+        "Tenho uma sala-prisão, usada pela última vez em 1880 com um deputado que protestou contra um juramento.",
+        "A rigor, meu nome é o do grande sino, mas todo mundo usa para o relógio e a torre.",
+        "Para acertar meu horário, colocam ou tiram moedas antigas do meu pêndulo.",
+        "Em 2012, a construção onde fico ganhou o nome de uma rainha, em homenagem ao seu jubileu.",
+        "Quando ficaram prontos, meus ponteiros e mostradores eram azuis.",
+        "Tenho quatro mostradores e marco as horas com badaladas.",
+        "Minhas badaladas são transmitidas pelo rádio da BBC.",
+        "Em 1941, um operário esqueceu um martelo perto do mecanismo e me parou por doze horas.",
+        "Meu relógio ainda funciona com o mecanismo original.",
+        "Meu primeiro sino rachou nos testes, e o substituto também rachou e continua em uso com a rachadura.",
+        "Na virada do ano, o país espera minhas badaladas para começar a festa.",
+        "Para subir até o meu campanário, são 334 degraus.",
+        "Uma luz no meu alto se acende quando os deputados trabalham depois do anoitecer.",
+        "Dizem que meu apelido pode ter vindo de um campeão inglês de boxe peso-pesado.",
+        "Fico ao lado do Parlamento britânico, na ponta norte do palácio.",
+        "Em 1949, um bando de estorninhos pousou num ponteiro meu e me atrasou mais de quatro minutos."
+      ],
+      "etiquetas": [
+        "europa",
+        "monumento"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Big_Ben",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geografia-dubai",
+      "categoria": "lugar",
+      "resposta": "Dubai",
+      "dicas": [
+        "Só encontraram petróleo no meu mar em 1966.",
+        "Tenho uma estação de esqui coberta, com neve e até pinguins.",
+        "Tenho um hotel de luxo com o formato de uma vela de barco.",
+        "Antes dos arranha-céus, eu era um povoado que vivia de pérolas e de pesca.",
+        "Minha polícia tem carros como Lamborghini e Bugatti.",
+        "Um lago artificial no meu centro tem fontes que “dançam” em espetáculos coreografados.",
+        "Aqui fica o Burj Khalifa, o prédio mais alto do mundo quando inaugurado, em 2010.",
+        "Tenho um mirante de 150 metros de altura em forma de moldura gigante.",
+        "Tenho um museu em forma de anel oco, coberto por um poema em caligrafia árabe.",
+        "Nos anos 1960, comerciantes meus enviavam muito ouro para a Índia, onde a importação era proibida.",
+        "Sediei uma Exposição Universal com o nome de 2020, que só aconteceu em 2021 e 2022.",
+        "Os trens do meu metrô andam sem condutor.",
+        "Tenho ilhas artificiais que, vistas do alto, formam o desenho de uma palmeira.",
+        "Sou a cidade mais populosa dos Emirados Árabes Unidos.",
+        "No heliponto de um hotel meu, Federer e Agassi já jogaram tênis.",
+        "Meus arranha-céus formam um dos perfis urbanos mais cheios de prédios altos do mundo.",
+        "Fico na costa do Golfo Pérsico.",
+        "Um shopping meu tem um aquário enorme, com tubarões e arraias.",
+        "Em 1841, um surto de varíola fez moradores se mudarem para o outro lado do meu canal.",
+        "Em 2025, cerca de 92% dos meus moradores eram estrangeiros."
+      ],
+      "etiquetas": [
+        "ásia",
+        "cidade"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dubai",
+          "dicas": [
+            1,
+            4,
+            10,
+            14,
+            16,
+            17,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ski_Dubai",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Burj_Al_Arab",
+          "dicas": [
+            3,
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Dubai_Police_Force",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Dubai_Fountain",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Burj_Khalifa",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Dubai_Frame",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Museum_of_the_Future",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Expo_2020",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Dubai_Metro",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Palm_Jumeirah",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Dubai_Mall",
+          "dicas": [
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geografia-estatua-da-liberdade",
+      "categoria": "lugar",
+      "resposta": "Estátua da Liberdade",
+      "dicas": [
+        "Sou inspirada numa deusa romana.",
+        "Atravessei o oceano desmontada, em caixotes, a bordo de um navio.",
+        "Sou verde hoje, mas quando cheguei tinha cor de cobre.",
+        "Fico numa pequena ilha no porto de Nova York.",
+        "Nos meus primeiros quinze anos, quem me administrava era o órgão responsável pelos faróis.",
+        "Na minha mão esquerda seguro uma tábua com a data 4 de julho de 1776.",
+        "Meu braço com a tocha ficou anos exposto numa praça antes de eu estar pronta, para ajudar a arrecadar dinheiro.",
+        "Aos meus pés há uma corrente quebrada.",
+        "O primeiro rebite da minha pele foi cravado no dedão do pé.",
+        "Dizem que meu rosto foi inspirado na mãe do escultor.",
+        "Um poema de Emma Lazarus, que fala em massas ansiosas por respirar livres, ficou ligado a mim.",
+        "Uso uma coroa com raios na cabeça.",
+        "No fim do filme O Planeta dos Macacos, de 1968, apareço meio enterrada na areia.",
+        "Quem projetou minha estrutura interna de ferro foi o construtor de uma famosa torre francesa.",
+        "Um dono de jornal prometeu publicar o nome de cada doador para conseguir pagar o meu pedestal.",
+        "Antes de criar o meu projeto, meu escultor foi à Itália ver um colosso de São Carlos Borromeu, feito de cobre sobre ferro.",
+        "Seguro uma tocha no alto com a mão direita.",
+        "Fui um presente do povo francês.",
+        "Na noite da minha inauguração, minha luz era tão fraca que um jornal me comparou a um vaga-lume.",
+        "Muitos imigrantes que chegavam de navio me viam como um sinal de boas-vindas."
+      ],
+      "etiquetas": [
+        "américa",
+        "monumento"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Statue_of_Liberty",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geografia-nova-york",
+      "categoria": "lugar",
+      "resposta": "Nova York",
+      "dicas": [
+        "No filme de 1933, o gorila King Kong escala um arranha-céu meu.",
+        "Em 1626, holandeses compraram a minha principal ilha por um valor de 60 florins.",
+        "Estima-se que se falem 800 línguas nas minhas ruas.",
+        "Sou chamada de a cidade que nunca dorme.",
+        "Quando eu era uma colônia holandesa, meu nome homenageava Amsterdã.",
+        "Minha ponte do Brooklyn foi inaugurada em 1883 como a primeira travessia fixa do East River.",
+        "Sou formada por cinco grandes distritos.",
+        "Em 1673, os holandeses me retomaram e me rebatizaram em homenagem ao príncipe de Orange.",
+        "A cultura hip-hop nasceu em festas de rua num bairro meu.",
+        "Meus táxis amarelos são um símbolo famoso.",
+        "Uma loja de departamentos faz aqui, desde 1924, um famoso desfile de Ação de Graças com balões gigantes.",
+        "Wall Street, o coração das finanças, fica em mim.",
+        "Meu metrô, inaugurado em 1904, ajudou a unir numa só cidade os distritos recém-juntados.",
+        "Tenho um parque enorme e famoso no meio de Manhattan, com lagos e até um zoológico.",
+        "Abrigo a sede da Organização das Nações Unidas.",
+        "Minha estação Grand Central tem mais plataformas que qualquer outra estação ferroviária do mundo.",
+        "Na virada do ano, uma bola luminosa desce na Times Square.",
+        "Em 2001, o atentado de 11 de setembro atingiu minhas torres do World Trade Center.",
+        "Fui a capital onde o primeiro presidente do meu país tomou posse.",
+        "Um jornalista de corridas de cavalo ajudou a popularizar meu apelido nos anos 1920."
+      ],
+      "etiquetas": [
+        "américa",
+        "cidade"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/King_Kong_(1933_film)",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/New_York_City",
+          "dicas": [
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            12,
+            13,
+            15,
+            18,
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Brooklyn_Bridge",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Hip_hop_music",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Taxis_of_New_York_City",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Macy's_Thanksgiving_Day_Parade",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Central_Park",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Grand_Central_Terminal",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Times_Square_Ball",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Big_Apple",
+          "dicas": [
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geografia-paris",
+      "categoria": "lugar",
+      "resposta": "Paris",
+      "dicas": [
+        "O saibro de Roland Garros fica aqui.",
+        "O rio Sena me atravessa.",
+        "Em 1895, aconteceu aqui a primeira sessão paga de cinema dos irmãos Lumière.",
+        "Nos meus subterrâneos, antigas pedreiras guardam os ossos de mais de seis milhões de pessoas.",
+        "Aqui fica o museu do Louvre, onde está a Mona Lisa.",
+        "Em 2019, um incêndio atingiu a minha catedral de Notre-Dame.",
+        "Em 1906, Santos Dumont voou aqui com o seu 14-Bis.",
+        "Sediei os Jogos Olímpicos de verão em 1900, 1924 e 2024.",
+        "A mais famosa volta ciclística do mundo costuma terminar numa avenida minha.",
+        "Num desenho da Pixar, um ratinho que sonha ser chef vive aventuras nas minhas cozinhas.",
+        "Os romanos me chamavam de Lutécia.",
+        "Sou chamada de Cidade Luz.",
+        "Meu metrô começou a funcionar em 1900.",
+        "Um cabaré meu, com um moinho vermelho no telhado, é o berço do cancã moderno.",
+        "Meu nome vem de uma tribo gaulesa que vivia na região.",
+        "Minha rede de esgotos passa de 2.400 quilômetros.",
+        "Turistas passaram a prender cadeados de amor numa das minhas pontes e a jogar a chave no rio.",
+        "Sou um dos grandes centros mundiais da moda, com uma semana de desfiles famosa.",
+        "Meu lema em latim diz que sou sacudida pelas ondas, mas não afundo.",
+        "Meus distritos são numerados em espiral, no sentido horário."
+      ],
+      "etiquetas": [
+        "europa",
+        "cidade"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paris",
+          "dicas": [
+            1,
+            2,
+            6,
+            8,
+            11,
+            12,
+            13,
+            15,
+            16,
+            18,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Auguste_and_Louis_Lumière",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Catacombs_of_Paris",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mona_Lisa",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/14-bis",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Tour_de_France",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ratatouille_(film)",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Moulin_Rouge",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pont_des_Arts",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Fluctuat_nec_mergitur",
+          "dicas": [
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geografia-piramides-de-gize",
+      "categoria": "lugar",
+      "resposta": "Pirâmides de Gizé",
+      "dicas": [
+        "Dizem que, no século 9, um califa mandou cavar um túnel para entrar na maior de nós.",
+        "Somos três grandes, acompanhadas de outras bem menores.",
+        "Perto de nós escavaram a vila dos operários, com padarias, cervejarias e até um hospital.",
+        "O rio Nilo passa a alguns quilômetros de nós e serviu para transportar nossas pedras.",
+        "Somos do Egito Antigo e temos mais de quatro mil anos.",
+        "Os blocos de granito que vieram de longe para a maior de nós chegam a pesar 80 toneladas.",
+        "Fomos construídas para servir de túmulo a reis.",
+        "A maior de nós tem cerca de 2,3 milhões de blocos de pedra.",
+        "O diário de um inspetor, achado em 2013, conta como sua equipe levava pedra branca para a nossa obra.",
+        "Temos como vizinha uma estátua enorme com corpo de leão e cabeça humana.",
+        "Em 2017, cientistas usaram partículas vindas do céu e acharam um grande vazio escondido dentro da maior de nós.",
+        "Éramos cobertas de calcário branco e liso, que quase todo foi retirado ao longo dos séculos.",
+        "Muitos dos nossos operários recebiam parte do pagamento em cerveja, segundo alguns registros.",
+        "A mais antiga das maravilhas do mundo antigo está entre nós, e é a única que continua de pé.",
+        "Ao lado da maior de nós, acharam enterrado um barco desmontado, que foi remontado com mais de mil peças.",
+        "Por dentro da maior de nós há câmaras, corredores e uma grande galeria.",
+        "Ficamos na beira do deserto, pertinho da capital do país, o Cairo.",
+        "Os nomes dos três reis donos das maiores de nós são Quéops, Quéfren e Miquerinos.",
+        "Um historiador grego escreveu que a maior de nós levou 20 anos para ficar pronta, com 100 mil trabalhadores.",
+        "A maior de nós foi a construção mais alta do mundo feita pelo homem por mais de 3.700 anos."
+      ],
+      "etiquetas": [
+        "áfrica",
+        "história"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+          "dicas": [
+            1,
+            2,
+            6,
+            8,
+            11,
+            12,
+            16,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+          "dicas": [
+            3,
+            4,
+            5,
+            7,
+            9,
+            14,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Necrópole_de_Gizé",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Khufu_ship",
+          "dicas": [
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geografia-sushi",
+      "categoria": "coisa",
+      "resposta": "Sushi",
+      "dicas": [
+        "No século 19, em Edo, eu era comida rápida para a gente comum da cidade.",
+        "Em algumas versões, vou enrolado com a ajuda de uma esteirinha.",
+        "Meu ingrediente indispensável é o arroz temperado com vinagre.",
+        "O salmão só passou a ser usado em mim no fim dos anos 1980, vindo da Noruega.",
+        "Na forma mais conhecida, um bolinho de arroz moldado à mão leva uma fatia de peixe por cima.",
+        "Um documentário sobre um mestre de 85 anos, o Jiro, mostra a busca dele para me fazer perfeito.",
+        "No Japão, a tradição é me comer com as mãos.",
+        "Em 1941, um restaurante de Ginza criou minha versão em forma de barquinho, boa para ovas e recheios moles.",
+        "Muitas vezes venho enrolado numa folha de alga.",
+        "Meus antepassados eram peixes guardados em arroz fermentado por meses, e o arroz era jogado fora.",
+        "Meu nome vem de uma antiga palavra japonesa que significa “azedo”.",
+        "Costumo ser acompanhado de molho de soja.",
+        "Uma bolsinha de tofu frito recheada de arroz também é uma das minhas formas.",
+        "Costumo ser servido com fatias de gengibre em conserva.",
+        "Um chef de Vancouver, no Canadá, afirma ter criado uma das minhas versões mais famosas, a que leva abacate.",
+        "Uma raiz-forte ocidental costuma substituir meu tempero verde fora do Japão.",
+        "Já tive o tamanho de cerca de três vezes o de hoje.",
+        "Levo com frequência peixes como atum e salmão, ou outros frutos do mar.",
+        "Na minha versão em forma de cone, o recheio fica saindo pela abertura mais larga.",
+        "Em 1958, um japonês abriu o primeiro restaurante que me fazia passar numa esteira."
+      ],
+      "etiquetas": [
+        "comida",
+        "japão"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sushi",
+          "dicas": [
+            1,
+            2,
+            3,
+            5,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            17,
+            18,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Salmon_as_food",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Jiro_Dreams_of_Sushi",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/California_roll",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Wasabi",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Temaki",
+          "dicas": [
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geografia-toquio",
+      "categoria": "lugar",
+      "resposta": "Tóquio",
+      "dicas": [
+        "A estátua do cão Hachiko lembra um animal que esperava o dono numa estação minha.",
+        "Tenho a estação de trem mais movimentada do mundo.",
+        "O monstro Godzilla já destruiu meus prédios nos filmes.",
+        "No meu mercado de Tsukiji, visitantes acordavam cedo para ver o leilão de atum.",
+        "Em 1990, o terreno do palácio que fica no meu centro valia, numa estimativa, mais que a Califórnia inteira.",
+        "Minha torre laranja e branca foi inspirada na Torre Eiffel.",
+        "Meu nome atual quer dizer “Capital do Leste”.",
+        "Tenho uma torre de 634 metros chamada Skytree.",
+        "Um grande terremoto, em 1923, seguido de incêndios, me arrasou.",
+        "Minha região metropolitana está entre as maiores do mundo, com mais de 30 milhões de pessoas em 2025.",
+        "Num cruzamento meu, milhares de pessoas atravessam ao mesmo tempo quando o sinal abre.",
+        "Aqui fica a linha de metrô mais antiga da Ásia, aberta em 1927.",
+        "Quando o guia Michelin chegou aqui, em 2007, meus restaurantes levaram mais estrelas que os de qualquer cidade.",
+        "Um bairro meu, Harajuku, é conhecido pela moda jovem.",
+        "Bem pertinho de mim abriu, em 1983, o primeiro parque da Disney fora dos Estados Unidos.",
+        "Nasci de uma pequena vila de pescadores.",
+        "Meu nome antigo era Edo.",
+        "Um bairro meu, conhecido como Cidade Elétrica, é famoso pelas lojas de eletrônicos.",
+        "Administro ilhas vulcânicas espalhadas pelo oceano, algumas muito longe do meu centro.",
+        "Fui a primeira cidade da Ásia a receber as Olimpíadas."
+      ],
+      "etiquetas": [
+        "ásia",
+        "cidade"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hachikō",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Tokyo",
+          "dicas": [
+            2,
+            5,
+            7,
+            9,
+            10,
+            16,
+            17,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Godzilla",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Tsukiji_fish_market",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Tokyo_Tower",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Tokyo_Skytree",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Shibuya_Crossing",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Tokyo_Metro_Ginza_Line",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Michelin_Guide",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Harajuku",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Tokyo_Disneyland",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Akihabara",
+          "dicas": [
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geografia-torre-eiffel",
+      "categoria": "lugar",
+      "resposta": "Torre Eiffel",
+      "dicas": [
+        "Antes de eu ficar pronta, escritores, pintores e arquitetos assinaram um protesto contra mim.",
+        "Meu construtor mantinha um pequeno apartamento no meu topo, onde recebeu Thomas Edison.",
+        "À noite, milhares de lâmpadas me fazem cintilar.",
+        "Em 1901, Santos Dumont ganhou um prêmio ao voar de dirigível até mim e voltar em menos de meia hora.",
+        "Em 1910, um padre físico mediu no meu topo mais radiação que o esperado, uma pista para os raios cósmicos.",
+        "Ganhei em Las Vegas uma cópia com metade do meu tamanho.",
+        "Para não enferrujar, recebo cerca de 60 toneladas de tinta a cada sete anos.",
+        "Fui erguida para uma Exposição Universal que celebrava os cem anos de uma revolução.",
+        "Dizem que Guy de Maupassant, que me detestava, almoçava no meu restaurante para não ter de me ver.",
+        "Minha cor original era um marrom avermelhado.",
+        "Para subir só de escada até o meu segundo andar, são cerca de 600 degraus.",
+        "Durante quase dez anos, letreiros luminosos de uma montadora de carros enfeitaram três dos meus lados.",
+        "Quem desenhou meu projeto foram dois engenheiros da empresa que acabou me dando o nome.",
+        "Sou feita principalmente de ferro, com milhares de toneladas de metal.",
+        "Tenho gravados os nomes de 72 cientistas, engenheiros e matemáticos franceses.",
+        "Um vigarista me “vendeu” como sucata em duas ocasiões, no ano de 1925.",
+        "Era para eu ter sido desmontada em 1909.",
+        "Fico na ponta de um grande gramado chamado Campo de Marte.",
+        "Em 1940, franceses cortaram os cabos dos meus elevadores, que só foram consertados em 1946.",
+        "Fui a construção mais alta do mundo por cerca de 40 anos, até surgir o Chrysler Building."
+      ],
+      "etiquetas": [
+        "europa",
+        "monumento"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+          "dicas": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Torre_Eiffel",
+          "dicas": [
+            4
+          ]
+        }
+      ]
     }
   ]
 }

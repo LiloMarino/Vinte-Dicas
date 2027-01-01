@@ -29,6 +29,7 @@ Cada tema é um arquivo em `public/data/temas/<tema>.json`. O índice (`public/d
 - `id`: `<tema>-<resposta-sem-acento>`, só letras minúsculas, números e hífen. Não pode repetir entre temas.
 - `etiquetas`: opcional, para filtros futuros.
 - `fontes`: obrigatório. Cada item tem o endereço da página e os números (1 a 20) das dicas que ela confirma. As 20 dicas precisam estar cobertas. O site ignora este campo.
+- `areas` e `brasil`: obrigatórios nas cartas de ano (veja a regra 10). `areas` diz de que assunto é cada dica (`{"politica": [1, 7], "musica": [2]}`) e `brasil` lista os números das dicas sobre o Brasil (`[1, 4, 9]`). O site ignora os dois.
 - Se a resposta precisar de explicação, use parênteses: `"Titanic (o filme)"`. O texto entre parênteses não é conferido nas dicas.
 - Para um tema novo, basta criar o arquivo e rodar `pnpm dados`. O site carrega cada tema só quando ele está ligado nos filtros.
 
@@ -43,3 +44,6 @@ Cada tema é um arquivo em `public/data/temas/<tema>.json`. O índice (`public/d
 7. Escolha respostas que um grupo brasileiro comum tenha chance de conhecer.
 8. Nenhuma resposta se repete, nem em temas diferentes (o `pnpm dados` barra isso).
 9. Cartas inéditas: nada copiado de cartas de jogos publicados.
+10. Carta de ano é um retrato do ano: acontecimentos relevantes e impactantes de áreas diversas, nunca de um assunto só. Áreas: `politica`, `guerra`, `ciencia` (e tecnologia), `musica`, `telas` (cinema, TV e games), `letras` (livros, teatro e arte), `esporte`, `sociedade` (costumes, empresas, produtos, religião e obras) e `natureza` (desastres, clima e exploração). O `pnpm dados` barra a carta que fugir disto:
+    - **De 1900 em diante:** no mínimo 6 áreas, no máximo 4 dicas de cada (política, até 5) e de 7 a 12 dicas sobre o Brasil.
+    - **Antes de 1900:** no mínimo 4 áreas e no máximo 6 dicas de cada. De 1500 em diante, pelo menos uma dica do Brasil.

@@ -1473,7 +1473,7 @@
       "categoria": "ano",
       "resposta": "1969",
       "dicas": [
-        "Neste ano, nasceram Jennifer Aniston e Michael Schumacher.",
+        "Neste ano, depois de presos pela ditadura, Caetano Veloso e Gilberto Gil tiveram de deixar o país.",
         "Neste ano, começou a circular \"O Pasquim\", semanário que virou símbolo de humor contra a ditadura.",
         "Neste ano, Médici tomou posse como presidente do Brasil.",
         "Neste ano, uma batida policial num bar de Nova York deu início à revolta de Stonewall.",
@@ -1485,7 +1485,7 @@
         "Neste ano, saiu o disco \"Abbey Road\".",
         "Neste ano, foi criada a Embraer, tendo Ozires Silva como primeiro presidente.",
         "Neste ano, guerrilheiros sequestraram o embaixador dos Estados Unidos no Brasil.",
-        "Neste ano, estreou \"Vila Sésamo\" nos Estados Unidos.",
+        "Neste ano, o jornalista João Saldanha assumiu a seleção, que ganhou o apelido de “feras do Saldanha”.",
         "Neste ano, os Beatles fizeram a última apresentação ao vivo, num telhado em Londres.",
         "Neste ano, Charles de Gaulle renunciou depois de perder um referendo.",
         "Neste ano, um grupo de humoristas ingleses estreou na BBC o programa \"Monty Python\".",
@@ -1500,7 +1500,7 @@
       ],
       "fontes": [
         {
-          "url": "https://en.wikipedia.org/wiki/1969",
+          "url": "https://en.wikipedia.org/wiki/Caetano_Veloso",
           "dicas": [
             1
           ]
@@ -1572,7 +1572,7 @@
           ]
         },
         {
-          "url": "https://en.wikipedia.org/wiki/Sesame_Street",
+          "url": "https://pt.wikipedia.org/wiki/João_Saldanha",
           "dicas": [
             13
           ]
@@ -1619,6 +1619,52 @@
             20
           ]
         }
+      ],
+      "areas": {
+        "politica": [
+          3,
+          7,
+          12,
+          15
+        ],
+        "ciencia": [
+          8,
+          11,
+          18,
+          20
+        ],
+        "musica": [
+          1,
+          5,
+          10,
+          14
+        ],
+        "telas": [
+          6,
+          9,
+          16,
+          19
+        ],
+        "letras": [
+          2
+        ],
+        "esporte": [
+          13,
+          17
+        ],
+        "sociedade": [
+          4
+        ]
+      },
+      "brasil": [
+        1,
+        2,
+        3,
+        6,
+        11,
+        12,
+        13,
+        17
       ]
     },
     {
@@ -1772,6 +1818,54 @@
             20
           ]
         }
+      ],
+      "areas": {
+        "politica": [
+          4,
+          13,
+          20
+        ],
+        "ciencia": [
+          5,
+          10,
+          18
+        ],
+        "musica": [
+          1
+        ],
+        "telas": [
+          3,
+          8,
+          9
+        ],
+        "letras": [
+          12
+        ],
+        "esporte": [
+          2,
+          6,
+          7,
+          16
+        ],
+        "sociedade": [
+          11,
+          14,
+          15,
+          17
+        ],
+        "natureza": [
+          19
+        ]
+      },
+      "brasil": [
+        2,
+        3,
+        6,
+        7,
+        9,
+        14,
+        15,
+        19
       ]
     },
     {
@@ -1923,6 +2017,242 @@
           "url": "https://en.wikipedia.org/wiki/IMac_G3",
           "dicas": [
             20
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          2,
+          3,
+          5
+        ],
+        "ciencia": [
+          1,
+          7,
+          20
+        ],
+        "musica": [
+          4,
+          9
+        ],
+        "telas": [
+          8,
+          11,
+          15,
+          17
+        ],
+        "letras": [
+          18
+        ],
+        "esporte": [
+          6,
+          10,
+          13,
+          14
+        ],
+        "sociedade": [
+          12,
+          16,
+          19
+        ]
+      },
+      "brasil": [
+        4,
+        5,
+        8,
+        10,
+        12,
+        13,
+        19
+      ]
+    },
+    {
+      "id": "ciencia-aviao",
+      "categoria": "coisa",
+      "resposta": "Avião",
+      "dicas": [
+        "Em 1914, um jovem demonstrou em Paris o meu piloto automático voando com as mãos longe dos controles.",
+        "Um cientista australiano criou a caixa que grava as vozes dos meus pilotos.",
+        "Minha “caixa-preta”, na verdade, é pintada de laranja.",
+        "Em voos internacionais, posso dividir os passageiros em até quatro classes.",
+        "Um exemplar comercial meu é atingido por um raio, em média, pelo menos uma vez por ano.",
+        "Em 1927, Charles Lindbergh me pilotou sozinho e sem escalas de Nova York a Paris.",
+        "A primeira mulher a trabalhar como comissária dentro de mim, em 1930, era enfermeira.",
+        "A maioria dos meus modelos modernos recolhe as rodas durante o voo.",
+        "Um modelo meu pioneiro, de 1903, tinha a estrutura feita de madeira.",
+        "Na Primeira Guerra, o alemão apelidado de Barão Vermelho ficou famoso combatendo a bordo de mim.",
+        "Quem viaja em mim costuma fazer check-in, passar pela segurança e esperar no portão antes de embarcar.",
+        "Um modelo meu muito grande ganhou o apelido de Jumbo.",
+        "Meu primeiro modelo a jato apareceu na Alemanha, em 1939.",
+        "Em 1799, o inglês George Cayley já descrevia a minha ideia moderna, com asas fixas.",
+        "Aquele risco branco que deixo no céu é formado principalmente de cristais de gelo.",
+        "No Brasil, muita gente diz que fui inventado por Santos Dumont; em outros países, falam nos irmãos Wright.",
+        "Uma versão minha, franco-britânica, voava com o dobro da velocidade do som.",
+        "Minha descarga do banheiro costuma funcionar a vácuo.",
+        "Antes da decolagem, costumam ensinar aos meus passageiros como usar máscaras de oxigênio.",
+        "Nos Estados Unidos, meu banheiro tem de ter cinzeiro na porta, mesmo com o fumo proibido."
+      ],
+      "etiquetas": [
+        "transporte",
+        "invenção"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Autopilot",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Flight_recorder",
+          "dicas": [
+            2,
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Air_travel",
+          "dicas": [
+            4,
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Lightning_strike",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Charles_Lindbergh",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Flight_attendant",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Landing_gear",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Wright_Flyer",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Airplane",
+          "dicas": [
+            10,
+            13,
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Boeing_747",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Contrail",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Alberto_Santos_Dumont",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Concorde",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Aircraft_lavatory",
+          "dicas": [
+            18,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pre-flight_safety_demonstration",
+          "dicas": [
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ciencia-ornitorrinco",
+      "categoria": "coisa",
+      "resposta": "Ornitorrinco",
+      "dicas": [
+        "A fêmea da minha espécie se enrola em volta dos ovos para chocá-los.",
+        "Sou a única espécie viva da minha família.",
+        "Fui um dos mascotes das Olimpíadas de Sydney, em 2000.",
+        "Passo boa parte do dia na água, mas também vivo em terra: sou semiaquático.",
+        "Sob luz ultravioleta, meu pelo brilha em tons de azul-esverdeado e verde.",
+        "Gosto de cavar tocas nas margens de rios.",
+        "Nado usando principalmente as patas da frente, e tenho patas traseiras com membranas.",
+        "Não tenho mamilos: meu leite sai por poros da pele.",
+        "Quando mergulho, fecho olhos e ouvidos e caço sentindo correntes elétricas.",
+        "Minha cauda larga e achatada lembra a de um castor.",
+        "Não tenho um estômago que funcione.",
+        "Só sou encontrado na natureza no leste da Austrália e na Tasmânia.",
+        "Quando os primeiros cientistas me examinaram, em 1799, acharam que eu era uma fraude de vários bichos costurados.",
+        "O macho da minha espécie tem nas patas de trás um esporão que injeta veneno.",
+        "Quando filhote, tenho alguns dentes, mas os perco por volta da época em que deixo a toca.",
+        "Sou um mamífero, mas boto ovos.",
+        "Tenho dez cromossomos sexuais.",
+        "Meu nome científico junta palavras para “focinho de ave” e “parecido com pato”.",
+        "No desenho Phineas e Ferb, um bicho da minha espécie leva vida dupla como agente secreto.",
+        "Tenho um bico que parece o de um pato."
+      ],
+      "etiquetas": [
+        "animais",
+        "austrália"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Platypus",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Perry_the_Platypus",
+          "dicas": [
+            19
           ]
         }
       ]

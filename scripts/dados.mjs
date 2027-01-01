@@ -23,6 +23,31 @@ const chaveResposta = (texto) =>
     .trim()
     .replace(/^(o|a|os|as|the) /, '')
 
+// Carta de ano é um retrato do ano: áreas diversas, Brasil e mundo.
+const AREAS = ['politica', 'guerra', 'ciencia', 'musica', 'telas', 'letras', 'esporte', 'sociedade', 'natureza']
+
+function conferirAno(carta, onde) {
+  const ano = Number(carta.resposta)
+  const moderno = ano >= 1900
+  const areas = Object.entries(carta.areas ?? {})
+  const numeros = areas.flatMap(([, n]) => n).sort((a, b) => a - b)
+  if (numeros.length !== 20 || numeros.some((n, i) => n !== i + 1)) {
+    erros.push(`${onde}: "areas" deve trazer cada dica, de 1 a 20, uma única vez`)
+    return
+  }
+  for (const [area, dicas] of areas) {
+    const limite = !moderno ? 6 : area === 'politica' ? 5 : 4
+    if (!AREAS.includes(area)) erros.push(`${onde}: área desconhecida "${area}"`)
+    if (dicas.length > limite) erros.push(`${onde}: ${dicas.length} dicas de ${area} (máximo ${limite})`)
+  }
+  const minimo = moderno ? 6 : 4
+  if (areas.length < minimo) erros.push(`${onde}: só ${areas.length} áreas (mínimo ${minimo})`)
+  const brasil = new Set(carta.brasil ?? [])
+  if ([...brasil].some((n) => !Number.isInteger(n) || n < 1 || n > 20)) erros.push(`${onde}: "brasil" aponta para dica que não existe`)
+  if (moderno && (brasil.size < 7 || brasil.size > 12)) erros.push(`${onde}: ${brasil.size} dicas do Brasil (de 7 a 12)`)
+  if (!moderno && ano >= 1500 && !brasil.size) erros.push(`${onde}: nenhuma dica do Brasil`)
+}
+
 const erros = []
 const avisos = []
 const ids = new Map()
@@ -69,6 +94,7 @@ for (const arquivo of arquivos) {
       vistas.add(chave)
       if (dica.length > 140) avisos.push(`${onde}: dica ${n + 1} longa (${dica.length} caracteres)`)
     })
+    if (carta.categoria === 'ano') conferirAno(carta, onde)
     // Toda dica precisa de fonte.
     if (!Array.isArray(carta.fontes) || !carta.fontes.length) erros.push(`${onde}: falta "fontes"`)
     else {

@@ -1328,7 +1328,7 @@
         "Neste ano, a TV Cultura entrou no ar em São Paulo.",
         "Neste ano, estreou na TV o desenho \"Os Flintstones\".",
         "Neste ano, nasceu Ayrton Senna.",
-        "Neste ano, o Sri Lanka, então Ceilão, deu ao mundo a primeira mulher eleita primeira-ministra.",
+        "Neste ano, a brasileira Maria Esther Bueno foi bicampeã de simples no tênis de Wimbledon.",
         "Neste ano, os Beatles começaram a tocar em clubes de Hamburgo, na Alemanha.",
         "Neste ano, Jânio Quadros venceu a eleição para presidente.",
         "Neste ano, o maior terremoto já registrado atingiu o Chile.",
@@ -1343,7 +1343,7 @@
         "Neste ano, John Kennedy derrotou Richard Nixon por pequena margem nas eleições americanas.",
         "Neste ano, Hitchcock lançou \"Psicose\".",
         "Neste ano, uma nova capital do Brasil foi inaugurada no dia de Tiradentes.",
-        "Neste ano, o filme \"Ben-Hur\" levou 11 Oscars numa só noite."
+        "Neste ano, Carolina Maria de Jesus publicou Quarto de Despejo, o diário de uma favelada."
       ],
       "etiquetas": [
         "brasília",
@@ -1355,7 +1355,6 @@
           "dicas": [
             1,
             3,
-            5,
             10,
             11,
             12,
@@ -1383,6 +1382,12 @@
           ]
         },
         {
+          "url": "https://pt.wikipedia.org/wiki/Maria_Esther_Bueno",
+          "dicas": [
+            5
+          ]
+        },
+        {
           "url": "https://en.wikipedia.org/wiki/The_Beatles",
           "dicas": [
             6
@@ -1395,9 +1400,204 @@
           ]
         },
         {
-          "url": "https://en.wikipedia.org/wiki/Ben-Hur_(1959_film)",
+          "url": "https://pt.wikipedia.org/wiki/Quarto_de_Despejo",
           "dicas": [
             20
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          1,
+          7,
+          9,
+          17
+        ],
+        "guerra": [
+          15
+        ],
+        "ciencia": [
+          12,
+          13,
+          16
+        ],
+        "musica": [
+          6
+        ],
+        "telas": [
+          2,
+          3,
+          18
+        ],
+        "letras": [
+          20
+        ],
+        "esporte": [
+          4,
+          5,
+          11,
+          14
+        ],
+        "sociedade": [
+          19
+        ],
+        "natureza": [
+          8,
+          10
+        ]
+      },
+      "brasil": [
+        2,
+        4,
+        5,
+        7,
+        9,
+        19,
+        20
+      ]
+    },
+    {
+      "id": "brasil-coxinha",
+      "categoria": "coisa",
+      "resposta": "Coxinha",
+      "dicas": [
+        "Sou um salgado de origem paulista, que se espalhou pelo Brasil inteiro.",
+        "Há quem diga que nasci como substituto mais barato das peças de frango vendidas nas portas das fábricas.",
+        "Algumas receitas trocam o trigo por mandioca ou inhame na massa, para não levar glúten.",
+        "Em Minas Gerais, há uma tradição de me rechear com milho.",
+        "Já me fizeram doce, com recheio de brigadeiro.",
+        "Sou presença garantida em festas de aniversário.",
+        "Muita gente me pede com requeijão cremoso, tipo Catupiry.",
+        "Em Curitiba, há versões minhas com cheddar e pinhão.",
+        "A cidade paulista de Limeira faz uma festa só para mim.",
+        "Tenho formato de gota.",
+        "Já apareci em 31º lugar entre as comidas de rua preferidas do mundo.",
+        "Tenho um dia comemorativo: 18 de maio.",
+        "Em protestos no Brasil, em 2013, meu nome virou apelido para pessoas de direita.",
+        "Na cidade paranaense da Lapa, sou feita com farofa e massa de pastel, num formato que parece um canudo.",
+        "Minha massa tradicional leva farinha de trigo e caldo de galinha.",
+        "Uma versão minha de um distrito de Araraquara ficou famosa numa crônica de Ignácio de Loyola Brandão.",
+        "Conta a lenda que fui inventada para um filho da princesa Isabel que só aceitava um certo pedaço do frango.",
+        "Há versões veganas minhas recheadas com jaca.",
+        "Sou empanada e frita em óleo quente.",
+        "Meu recheio mais tradicional é frango desfiado."
+      ],
+      "etiquetas": [
+        "comida",
+        "salgado"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Coxinha",
+          "dicas": [
+            1,
+            2,
+            7,
+            9,
+            10,
+            11,
+            15,
+            16,
+            17,
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Coxinha",
+          "dicas": [
+            3,
+            4,
+            8,
+            13,
+            14,
+            20
+          ]
+        },
+        {
+          "url": "https://www.tudogostoso.com.br/noticias/festa-da-coxinha-em-limeira-brigadeiro-costela-brocolis-e-ate-coxinha-na-chapa-a9576.htm",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://mais.opovo.com.br/jornal/vidaearte/2026/05/15/coxinha-quem-resiste-conheca-diferentes-versoes-desta-delicia.html",
+          "dicas": [
+            6,
+            12,
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brasil-machado-de-assis",
+      "categoria": "pessoa",
+      "resposta": "Machado de Assis",
+      "dicas": [
+        "Um narrador meu dedica o livro ao verme que primeiro roeu o seu cadáver.",
+        "É de um romance meu a frase “Ao vencedor, as batatas”.",
+        "O cineasta Woody Allen citou um livro meu entre os cinco que mais o marcaram.",
+        "Casei com uma portuguesa chamada Carolina.",
+        "Nasci e morri no Rio de Janeiro, e vivi ali entre os séculos 19 e 20.",
+        "Muitos me consideram o maior nome da literatura brasileira.",
+        "Assinei textos com pseudônimos como Job, Lara e Lélio.",
+        "Há uma estátua minha em Madri, inaugurada em 1998.",
+        "Nunca frequentei uma universidade.",
+        "Sou considerado o introdutor do Realismo no Brasil.",
+        "Criei um médico que abre a Casa Verde, em Itaguaí, e começa a internar quase todo mundo.",
+        "Aos 17 anos, fui aprendiz de tipógrafo na Imprensa Nacional.",
+        "Escrevi romances, contos, peças, poemas e centenas de crônicas.",
+        "Nasci no Morro do Livramento, numa família pobre.",
+        "Dizem que vizinhos me viram queimar cartas num caldeirão, e dali saiu um apelido para mim.",
+        "Dizem que a palavra “panelinha” nasceu dos almoços que organizei com outros escritores.",
+        "Fui o primeiro presidente da Academia Brasileira de Letras.",
+        "Durante boa parte da vida fui também funcionário público, em ministérios.",
+        "Os leitores ainda discutem se Capitu, personagem minha, traiu o marido.",
+        "Publiquei o primeiro problema de xadrez de um autor brasileiro numa revista do país."
+      ],
+      "etiquetas": [
+        "literatura",
+        "escritor"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Memórias_Póstumas_de_Brás_Cubas",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Machado_de_Assis",
+          "dicas": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            20
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/O_Alienista",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Dom_Casmurro",
+          "dicas": [
+            19
           ]
         }
       ]

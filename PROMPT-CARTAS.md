@@ -38,7 +38,12 @@ Antes de escrever, leia o `CARTAS.md` (formato e regras) e liste as respostas qu
 - **Personagem de ficção** é `pessoa`, mesmo que seja bicho, robô ou boneco. Misture a vida dentro da história com os bastidores (quem criou, quem interpretou, de onde veio a ideia). Não cite o nome da obra ou da franquia se ele entregar na hora.
 - **Filme, série, livro e jogo** são `coisa`. No máximo duas dicas de elenco e uma de direção. Nunca o nome do protagonista se ele entregar. Prefira cena, objeto, bastidor e curiosidade de produção.
 - **Lugar:** inclui astros (Lua, Marte, Saturno) e lugares fictícios. Não diga o país e a cidade em dicas que juntas ou sozinhas apontem direto; no máximo uma dica de localização clara.
-- **Ano:** 20 acontecimentos de áreas diferentes (política, esporte, música, cinema, ciência, Brasil e mundo). No máximo três do mesmo assunto. Nada que já traga o ano na ponta da língua em mais de duas dicas.
+- **Ano:** um retrato do ano, com acontecimentos relevantes e impactantes de áreas diversas (política, guerra, ciência, música, cinema e TV, livros, esporte, costumes, natureza). Ninguém pode precisar entender de um assunto só para acertar.
+  - Misture Brasil e mundo, mais ou menos metade cada, e respeite os limites por área da regra 10 do `CARTAS.md`.
+  - Pergunte a cada dica: "alguém à mesa já ouviu falar disso?". Nada de fato miúdo para encher. No máximo três nascimentos ou mortes, só de gente muito conhecida.
+  - Vale o que começou, terminou, estreou, foi inventado ou descoberto naquele ano, não o que durou vários anos. Cuidado com estreia lá fora e no Brasil, eleição e posse, gravação e lançamento.
+  - Não escreva outro ano nem conta que entregue a resposta ("400 anos do descobrimento").
+  - As listas de acontecimentos por ano da Wikipédia servem para escolher fatos, mas erram datas: use como fonte a página do próprio acontecimento.
 
 ## Fontes
 
