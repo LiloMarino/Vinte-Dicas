@@ -217,9 +217,14 @@ export function ListaCartas({ indice, desativadas, onMudar }: Props) {
           return (
             <li
               key={carta.id}
-              className={cn('rounded-xl border bg-card transition-opacity', !ativa && 'opacity-55')}
+              className={cn('rounded-xl border bg-card', !ativa && 'border-dashed')}
             >
-              <div className="flex items-center gap-3 py-2 pr-3 pl-2">
+              <div
+                className={cn(
+                  'flex items-center gap-3 py-2 pr-3 pl-2 transition-opacity',
+                  !ativa && 'opacity-55',
+                )}
+              >
                 <button
                   type="button"
                   onClick={() => setAberta(expandida ? null : carta.id)}

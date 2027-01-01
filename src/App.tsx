@@ -347,6 +347,8 @@ export default function App() {
               })
             }
           />
+        ) : rodada && !erro ? (
+          <p className="py-16 text-center text-sm text-muted-foreground">Carregando a carta…</p>
         ) : (
           <Aviso titulo="Pronto para a primeira carta?">
             Sorteie uma carta e leia a categoria para a mesa. Cada jogador pede um número de 1 a 20, e você lê
