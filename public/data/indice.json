@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "total": 163,
+  "total": 203,
   "temas": [
     {
       "id": "brasil",
@@ -84,6 +84,18 @@
         "coisa": 3,
         "lugar": 4,
         "ano": 5
+      }
+    },
+    {
+      "id": "personagens",
+      "nome": "Personagens",
+      "arquivo": "temas/personagens.json",
+      "total": 40,
+      "porCategoria": {
+        "pessoa": 40,
+        "coisa": 0,
+        "lugar": 0,
+        "ano": 0
       }
     }
   ]

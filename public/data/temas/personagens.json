@@ -1,0 +1,2703 @@
+{
+  "tema": "personagens",
+  "nome": "Personagens",
+  "cartas": [
+    {
+      "id": "personagens-barbie",
+      "categoria": "pessoa",
+      "resposta": "Barbie",
+      "dicas": [
+        "Quem me fabrica é a Mattel.",
+        "Ganhei o nome por causa da filha da minha criadora.",
+        "Tenho uma irmã chamada Skipper.",
+        "Meu nome completo inclui Millicent.",
+        "Num filme de 2023, fui vivida por Margot Robbie.",
+        "No primeiro ano, venderam cerca de 350 mil unidades minhas.",
+        "Já tive inúmeras profissões, de médica a astronauta.",
+        "Andy Warhol pintou meu retrato.",
+        "Estreei numa feira de brinquedos em Nova York, em março de 1959.",
+        "Na estreia, eu usava um maiô listrado de preto e branco, como uma zebra.",
+        "O grupo Aqua fez um sucesso mundial sobre mim nos anos 1990.",
+        "Meus carros, como o conversível, costumam ser cor-de-rosa.",
+        "Meu filme chegou aos cinemas junto com outro grande sucesso, e a dupla virou fenômeno.",
+        "Fui inspirada numa boneca alemã que tinha saído de uma tirinha de jornal.",
+        "Em 1974, um trecho da Times Square ganhou meu nome por uma semana.",
+        "Em 2004, anunciaram que eu tinha terminado o namoro.",
+        "Tenho uma casa dos sonhos famosa.",
+        "Nos livros dos anos 1960, cresci numa cidade fictícia de Wisconsin.",
+        "Quem me criou foi Ruth Handler.",
+        "Meu namorado se chama Ken."
+      ],
+      "etiquetas": [
+        "brinquedos"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Barbie",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personagens-batman",
+      "categoria": "pessoa",
+      "resposta": "Batman",
+      "dicas": [
+        "Meu criador se inspirou em um filme de 1920 sobre o Zorro.",
+        "Quando criança, vi meus pais serem mortos por um assaltante.",
+        "Nasci para aproveitar o sucesso do Superman.",
+        "Minha base secreta fica dentro da propriedade da minha mansão.",
+        "Em 1988, os leitores decidiram por votação o destino de um parceiro meu, que acabou morto.",
+        "Meu mordomo é como um pai para mim.",
+        "Fui criado em 1939 e estreei numa revista de histórias policiais.",
+        "Meu parceiro de criação me moldou como um grande detetive, à moda de Sherlock Holmes.",
+        "Meu nome civil homenageia um rei escocês e um general americano.",
+        "Tenho um parceiro mirim chamado Robin.",
+        "Não uso armas de fogo.",
+        "No primeiro esboço, eu usava um colante vermelho e uma máscara pequena, só em volta dos olhos.",
+        "Um dos meus criadores só passou a ser creditado pela editora em 2015, depois de anos de briga da família.",
+        "Na TV dos anos 1960, Adam West me interpretou num tom de deboche.",
+        "No Brasil, uma das minhas vozes mais conhecidas é a de Márcio Seixas, que também dubla Morgan Freeman.",
+        "George Clooney e Val Kilmer estão entre os atores que já me viveram no cinema.",
+        "A escolha de um ator de comédias para me viver, em 1989, gerou polêmica entre os fãs.",
+        "Fora do uniforme, sou um playboy rico e filantropo.",
+        "Nos desenhos e games, a voz que mais me fez foi a do ator Kevin Conroy.",
+        "Decidi meu disfarce quando um bicho entrou voando pela minha janela."
+      ],
+      "etiquetas": [
+        "quadrinhos",
+        "cinema"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Batman",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            16,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/M%C3%A1rcio_Seixas",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Batman_(1989_film)",
+          "dicas": [
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personagens-branca-de-neve",
+      "categoria": "pessoa",
+      "resposta": "Branca de Neve",
+      "dicas": [
+        "Venho de um conto recolhido pelos irmãos Grimm.",
+        "Lavar as mãos é uma das coisas que exijo dos meus colegas de casa.",
+        "Fujo da minha madrasta e me escondo numa casa na floresta.",
+        "Enquanto meu filme era feito, gente do cinema o chamava de “a loucura de Disney”.",
+        "A primeira voz que me deu diálogos no Brasil foi a da cantora Dalva de Oliveira.",
+        "Minha estreia foi o primeiro longa de animação feito nos Estados Unidos.",
+        "Sou a primeira das princesas da Disney.",
+        "Meus anfitriões atendem por nomes como Dunga e Zangado.",
+        "A atriz que me deu voz em inglês descobriu o teste ouvindo a conversa do pai na extensão do telefone.",
+        "Mordi uma maçã envenenada.",
+        "A atriz Rachel Zegler me viveu numa versão com atores de 2025.",
+        "Os detalhes da casa onde me escondo sugerem que a história se passa na Floresta Negra.",
+        "Quem quer me matar pergunta a um espelho quem é a mais bela do reino.",
+        "Pelo meu primeiro filme, Walt Disney ganhou um Oscar especial: uma estatueta grande e sete pequenas.",
+        "Fui o primeiro personagem de ficção feminino a ganhar estrela na Calçada da Fama de Hollywood.",
+        "Só um beijo de amor verdadeiro pode me acordar.",
+        "Tenho cabelos pretos, pele muito clara e lábios vermelhos.",
+        "Depois que adormeço, sou deixada num caixão de vidro e ouro.",
+        "Os primeiros esboços meus pareciam demais com a Betty Boop, e o chefe não gostou.",
+        "Um caçador é enviado para acabar comigo."
+      ],
+      "etiquetas": [
+        "literatura",
+        "desenho"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Snow_White_(Disney_character)",
+          "dicas": [
+            1,
+            2,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(1937_film)",
+          "dicas": [
+            3,
+            4,
+            6,
+            14
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Branca_de_Neve_e_os_Sete_An%C3%B5es_(1937)",
+          "dicas": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personagens-buzz-lightyear",
+      "categoria": "pessoa",
+      "resposta": "Buzz Lightyear",
+      "dicas": [
+        "Meu romance no terceiro filme é com uma vaqueira.",
+        "Meu dono se chama Andy.",
+        "Meu arqui-inimigo, o imperador Zurg, é também meu pai.",
+        "Em um filme de 2022, minha versão de carne e osso na história ganhou a voz de Chris Evans.",
+        "Uso um traje de astronauta branco, verde e roxo.",
+        "No começo do projeto, eu seria um brinquedo de corda que tocava vários instrumentos sozinho.",
+        "Minhas cores verde e roxa eram um pedido de desculpas do diretor à esposa por trabalhar até tarde.",
+        "No Brasil, quem me dá voz nos filmes é Guilherme Briggs.",
+        "Antes do nome definitivo, já fui chamado de Lunar Larry nos esboços.",
+        "No terceiro filme, ligam o meu modo em espanhol.",
+        "Em inglês, minha voz principal é a do comediante Tim Allen.",
+        "Um herói de um antigo seriado de TV, o comandante Corry, ajudou a inspirar meu visual.",
+        "Meu vizinho malvado quis me explodir com um foguete.",
+        "Um boneco meu passou 15 meses na Estação Espacial Internacional.",
+        "Tiro o posto de brinquedo favorito de um cowboy.",
+        "Tenho um botão no pulso com uma luzinha vermelha que faz de conta que é laser.",
+        "Tenho asas que saltam para fora.",
+        "Billy Crystal recusou me dar voz e depois disse que foi o maior arrependimento da carreira.",
+        "Meu nome homenageia o segundo homem a pisar na Lua.",
+        "Não sabia que era um brinquedo e achava que era um patrulheiro espacial de verdade."
+      ],
+      "etiquetas": [
+        "cinema",
+        "desenho"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Buzz_Lightyear",
+          "dicas": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            14,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Toy_Story",
+          "dicas": [
+            2,
+            13,
+            15,
+            20
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guilherme_Briggs",
+          "dicas": [
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personagens-capitao-america",
+      "categoria": "pessoa",
+      "resposta": "Capitão América",
+      "dicas": [
+        "Fui criado pela dupla Joe Simon e Jack Kirby.",
+        "Nos anos 1970, ganhei como parceiro o Falcão, o primeiro super-herói negro dos EUA nos grandes quadrinhos.",
+        "Minha arma principal é feita sobretudo de vibranium.",
+        "Nos Estados Unidos, um filme meu de 1990 nem passou pelos cinemas: saiu direto em vídeo.",
+        "Quando estreei nos anos 1940, meus leitores podiam entrar num fã-clube chamado “Sentinelas da Liberdade”.",
+        "Meu grande inimigo dos tempos da guerra é um vilão de rosto vermelho em forma de crânio.",
+        "Fui líder de uma equipe de super-heróis chamada Vingadores.",
+        "Em 1987, larguei meu nome de herói para não trabalhar sob as ordens diretas do governo.",
+        "Eu era um jovem franzino até receber um soro experimental.",
+        "Numa trama inspirada no caso Watergate, sou incriminado por um assassinato por um império secreto.",
+        "Nasci como propaganda contra o nazismo, antes de os Estados Unidos entrarem na guerra.",
+        "Passei décadas congelado e acordei num mundo que já não era o meu.",
+        "Na capa da minha estreia, acerto um soco no queixo de Hitler.",
+        "Nos anos 1950, a editora tentou me trazer de volta lutando contra os comunistas.",
+        "Stan Lee estreou como escritor num conto sobre mim, o primeiro em que arremesso minha arma como um disco.",
+        "Fui o primeiro personagem da Marvel a sair dos gibis, num seriado de cinema de 1944.",
+        "Meu sobrenome civil vem de um termo da telegrafia que quer dizer “mensagem recebida”.",
+        "A edição em que eu morro foi o gibi mais vendido de 2007.",
+        "No cinema, depois de devolver as Joias do Infinito, fico no passado para viver ao lado de Peggy Carter.",
+        "Meu primeiro gibi foi feito às pressas: o editor temia que o vilão da capa morresse antes de a revista chegar às bancas."
+      ],
+      "etiquetas": [
+        "quadrinhos",
+        "cinema"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Captain_America",
+          "dicas": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            13,
+            15,
+            16,
+            17,
+            18,
+            20
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Capit%C3%A3o_Am%C3%A9rica",
+          "dicas": [
+            3,
+            9,
+            12,
+            14,
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Captain_America_(1990_film)",
+          "dicas": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personagens-capitao-nascimento",
+      "categoria": "pessoa",
+      "resposta": "Capitão Nascimento",
+      "dicas": [
+        "Meu primeiro filme vazou e foi vendido por camelôs meses antes da estreia.",
+        "No meu segundo filme, meu intérprete teve aulas de jiu-jítsu com Rickson Gracie.",
+        "Um cenário da minha primeira história é um baile funk no Morro da Babilônia, em 1997.",
+        "Na primeira história, estou prestes a ser pai pela primeira vez.",
+        "Meu intérprete ouviu do preparador “Você vai desistir!” e partiu para cima dele.",
+        "Costumo dizer que missão dada é missão cumprida.",
+        "Na continuação, viro subsecretário na área de segurança pública.",
+        "Entrei para a Polícia Militar como aluno-oficial em 2 de fevereiro de 1987.",
+        "Sou um oficial do BOPE.",
+        "Combato traficantes nas favelas.",
+        "Minha ex-mulher acaba casada com um deputado que combate as milícias.",
+        "Quem me interpretou foi Wagner Moura.",
+        "Chego à patente de tenente-coronel.",
+        "Muitos dos meus bordões são creditados a um ex-policial que preparou o elenco, Paulo Storani.",
+        "Um dos meus bordões acusa um aluno, o “Xerife”, de ser um fanfarrão.",
+        "No roteiro original eu não era o protagonista: a montagem é que me pôs no centro.",
+        "Meu primeiro filme ganhou o Urso de Ouro no Festival de Berlim.",
+        "Minhas histórias se passam no Rio e foram dirigidas por José Padilha.",
+        "Meu diretor tinha feito antes o documentário “Ônibus 174”.",
+        "Estou cansado e procuro um substituto para poder ficar com a família."
+      ],
+      "etiquetas": [
+        "cinema",
+        "brasil"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tropa_de_Elite_(filme)",
+          "dicas": [
+            1,
+            3,
+            5,
+            17,
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Elite_Squad:_The_Enemy_Within",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Capitão_Nascimento",
+          "dicas": [
+            4,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            16,
+            18,
+            20
+          ]
+        },
+        {
+          "url": "https://pt.wikiquote.org/wiki/Tropa_de_Elite",
+          "dicas": [
+            6,
+            15
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tropa_de_Elite_2:_O_Inimigo_Agora_É_Outro",
+          "dicas": [
+            7,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personagens-chapolin-colorado",
+      "categoria": "pessoa",
+      "resposta": "Chapolin Colorado",
+      "dicas": [
+        "Minha principal arma é uma marreta.",
+        "Uso um short amarelo sobre a roupa.",
+        "Sou mexicano, e meu nome original é o de um tipo de gafanhoto.",
+        "Tenho duas anteninhas na cabeça que avisam quando o inimigo está perto.",
+        "Meu seriado tinha o mesmo elenco de “Chaves”.",
+        "Tenho um rival americano parecido com o Tio Sam, que bate nos outros com um saco de dinheiro.",
+        "Vivo dizendo: “Não contavam com minha astúcia!”",
+        "No Brasil, minha voz clássica é a do dublador Marcelo Gastaldi.",
+        "Muitas vezes prendo os inocentes e deixo os bandidos irem embora.",
+        "Meu criador e intérprete é Roberto Gómez Bolaños.",
+        "Quando alguém em apuros pede socorro, surjo do nada respondendo “Eu!”.",
+        "Posso entender qualquer língua do universo, menos a dos críticos de cinema.",
+        "Minha abertura dizia que sou “mais nobre que uma alface”.",
+        "Fui criado para ser o contrário dos heróis americanos: sou medroso, atrapalhado e fraco.",
+        "Estreei em 1970 como um quadro dentro de outro programa.",
+        "Meu criador disse que as duas letras no meu peito foram uma coincidência que ele resolveu manter.",
+        "Tomo umas pastilhas que me deixam com cerca de 20 centímetros.",
+        "Meu uniforme é vermelho da cabeça aos pés.",
+        "Trago um coração no peito.",
+        "Já me paralisei sozinho, sem querer, com a minha própria buzina."
+      ],
+      "etiquetas": [
+        "tv"
+      ],
+      "fontes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/El_Chapul%C3%ADn_Colorado_(personaje)",
+          "dicas": [
+            1,
+            2,
+            4,
+            9,
+            12,
+            14,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://es.wikipedia.org/wiki/Chapul%C3%ADn_Colorado",
+          "dicas": [
+            3,
+            6,
+            7,
+            11,
+            15,
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/El_Chapul%C3%ADn_Colorado",
+          "dicas": [
+            5,
+            10,
+            13
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Marcelo_Gastaldi",
+          "dicas": [
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personagens-cinderela",
+      "categoria": "pessoa",
+      "resposta": "Cinderela",
+      "dicas": [
+        "O sucesso do meu desenho de 1950 veio quando o estúdio da Disney estava à beira da falência.",
+        "Os irmãos Grimm também contaram a minha história, em alemão, com outro nome.",
+        "Na China, uma história parecida com a minha, do século IX, tem um sapato de ouro.",
+        "Foi um escritor francês quem me deu a abóbora e a fada madrinha.",
+        "Na versão francesa, no fim eu perdoo quem me maltratava.",
+        "Meu sapatinho é de cristal.",
+        "Preciso sair do baile antes que o relógio marque meia-noite.",
+        "Meu desenho de 1950 concorreu ao Oscar com a canção da fada, cheia de palavras sem sentido.",
+        "Uma das histórias mais antigas parecidas com a minha é grega: uma escrava que se casa com o rei do Egito.",
+        "Meu príncipe procura a dona de um calçado perdido.",
+        "Numa das primeiras versões literárias, escrita em napolitano, meu nome era ligado a uma gata.",
+        "Meu nome vem de uma palavra ligada a borralho, porque os criados viviam sujos perto da lareira.",
+        "Fui ao baile do príncipe sem que minha família me reconhecesse.",
+        "Minha madrasta e as filhas dela me tratam como empregada.",
+        "Meu desenho ganhou continuações lançadas direto em vídeo.",
+        "No meu desenho, o gato de minha madrasta se chama Lúcifer.",
+        "A cantora que me deu voz começou gravando músicas de demonstração como favor aos compositores.",
+        "Em 2015, ganhei uma versão da Disney com atores.",
+        "Num roteiro antigo do desenho, meus bichos de estimação eram um ratinho e uma tartaruga.",
+        "No desenho, tenho amigos roedores chamados Jaq e Gus."
+      ],
+      "etiquetas": [
+        "literatura",
+        "desenho"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cinderella_(1950_film)",
+          "dicas": [
+            1,
+            7,
+            8,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cinderella",
+          "dicas": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            9,
+            10,
+            11,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personagens-coringa",
+      "categoria": "pessoa",
+      "resposta": "Coringa",
+      "dicas": [
+        "Meu veneno deixa as vítimas com um sorriso grotesco.",
+        "Uso cartas de baralho afiadas como arma.",
+        "Em “A Piada Mortal”, deixo a Batgirl paralítica.",
+        "Leonardo DiCaprio chegou a receber convite para me interpretar, mas não respondeu.",
+        "Para me criar, um ator se isolou seis semanas num hotel de Londres e montou um diário do personagem.",
+        "Uma versão da minha origem me apresenta como um comediante fracassado.",
+        "Tenho a pele branca, o cabelo verde e a boca bem vermelha.",
+        "Era para eu morrer já na minha segunda história, mas um editor resolveu me poupar.",
+        "Minha ex-psiquiatra virou minha namorada e ajudante.",
+        "Um quadro do pintor Francis Bacon guiou o visual de uma das minhas versões no cinema.",
+        "Não tenho superpoderes: meu forte é a química, para preparar venenos.",
+        "Minhas cores no cinema incluem o roxo e o verde.",
+        "Meu visual foi inspirado num ator do cinema mudo em “O Homem que Ri”, baseado em Victor Hugo.",
+        "Nos desenhos e games, uma das minhas vozes mais famosas é a de Mark Hamill, o Luke Skywalker.",
+        "Dois atores já ganharam o Oscar me interpretando.",
+        "Costumo ir parar num hospício, e não na cadeia, por ser considerado louco.",
+        "Um ator que me viveu na TV não quis raspar o bigode, e a maquiagem branca foi passada por cima.",
+        "A flor que levo na lapela espirra ácido.",
+        "No filme de 1989, ganhei nome e sobrenome: Jack Napier.",
+        "Numa história de 1988, os leitores votaram, e eu matei um parceiro do herói com um pé de cabra."
+      ],
+      "etiquetas": [
+        "quadrinhos",
+        "cinema"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Joker_(character)",
+          "dicas": [
+            1,
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            11,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Joker_(The_Dark_Knight)",
+          "dicas": [
+            4,
+            5,
+            10,
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cesar_Romero",
+          "dicas": [
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personagens-darth-vader",
+      "categoria": "pessoa",
+      "resposta": "Darth Vader",
+      "dicas": [
+        "Meu barulho de respiração foi feito com gravações de um equipamento de mergulho.",
+        "Em inglês, quem me dá voz é James Earl Jones, e não o ator que veste a armadura.",
+        "Sou o grande vilão da trilogia original de uma saga espacial.",
+        "A Catedral Nacional de Washington tem uma carranca com o meu rosto no alto de uma torre.",
+        "Quem vestia minha armadura tinha recebido primeiro o convite para ser o Chewbacca.",
+        "Antes de mudar de lado, fui um cavaleiro Jedi.",
+        "O diretor cogitou Orson Welles para fazer minha voz, mas achou que ela seria reconhecida demais.",
+        "Para me viver jovem, cerca de 1.500 candidatos foram avaliados até escolherem Hayden Christensen.",
+        "Passei para o lado sombrio principalmente para salvar minha esposa, Padmé.",
+        "Meu figurino juntou roupas de padre, macacão de motociclista e máscara de gás militar.",
+        "Quando tiram minha máscara, no fim da trilogia, o rosto é de um terceiro ator, Sebastian Shaw.",
+        "Meu capacete nasceu da mistura de uma máscara de respiração com um capacete de samurai.",
+        "Numa entrevista, meu criador disse que meu nome é uma variação de “pai sombrio”.",
+        "O homem dentro da minha armadura recebeu uma fala falsa na cena mais famosa, para não vazar o segredo.",
+        "Fui seduzido para o mal pelo imperador Palpatine.",
+        "Uso armadura preta, capa e capacete.",
+        "Quando criança, fui interpretado por Jake Lloyd.",
+        "O Instituto Americano de Cinema me elegeu, em 2003, o terceiro maior vilão das telas.",
+        "Tenho dois filhos gêmeos, separados.",
+        "Há uma profecia de que eu seria o Escolhido, destinado a trazer equilíbrio à Força."
+      ],
+      "etiquetas": [
+        "cinema"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Darth_Vader",
+          "dicas": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Washington_National_Cathedral",
+          "dicas": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personagens-dracula",
+      "categoria": "pessoa",
+      "resposta": "Drácula",
+      "dicas": [
+        "Um filme mudo me copiou sem autorização, e a viúva do autor conseguiu que a justiça mandasse destruir as cópias.",
+        "Meu nome foi escolhido porque o autor achava que queria dizer “diabo” em romeno.",
+        "Muitos me ligam a um príncipe do século XV famoso por empalar inimigos.",
+        "Meu criador era secretário de um ator famoso, que muitos acham ter me inspirado.",
+        "Não apareço no reflexo dos espelhos.",
+        "Levo caixas cheias da terra da minha pátria para poder descansar no exterior.",
+        "Meu grande inimigo é o professor Van Helsing.",
+        "Christopher Lee me interpretou em vários filmes de terror da produtora Hammer.",
+        "Moro num castelo decadente na Transilvânia.",
+        "Antes de estrelar o filme de 1931, Bela Lugosi me viveu na Broadway.",
+        "Nasci num romance de terror gótico publicado em 1897.",
+        "No livro, só consigo cruzar água corrente por conta própria na maré alta ou na maré baixa.",
+        "Sou um morto-vivo com séculos de idade.",
+        "O Guinness já me apontou como o personagem literário mais retratado.",
+        "No livro original, a luz do sol não me mata: só tira a maioria dos meus poderes.",
+        "Tenho horror a alho e a crucifixos.",
+        "O título do livro que me apresentou mudou na última hora: o datilografado dizia “O Morto-Vivo”.",
+        "Na chegada à Inglaterra, o navio em que viajo encalha numa cidade litorânea chamada Whitby.",
+        "Um boneco contador da Vila Sésamo foi inspirado em mim.",
+        "Posso virar morcego, lobo ou névoa."
+      ],
+      "etiquetas": [
+        "literatura",
+        "cinema"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nosferatu",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Dracula",
+          "dicas": [
+            2,
+            14,
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Count_Dracula",
+          "dicas": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            15,
+            16,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bela_Lugosi",
+          "dicas": [
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personagens-elsa",
+      "categoria": "pessoa",
+      "resposta": "Elsa",
+      "dicas": [
+        "Outra atriz, Megan Mullally, foi escalada primeiro para a minha voz adulta.",
+        "Posso criar e controlar gelo e neve.",
+        "Meu reino fictício se chama Arendelle.",
+        "Tentando me proteger, criei um gigante de neve para ficar de guarda.",
+        "Nas primeiras versões do meu filme, eu era a vilã da história.",
+        "Sou uma criação da Disney num filme de animação de 2013.",
+        "Um cabeleireiro de Nova York chamado Danilo ajudou a criar meu penteado.",
+        "Sou inspirada num conto de Hans Christian Andersen.",
+        "Tenho uma irmã caçula chamada Anna.",
+        "Descubro, numa sequência, que minha mãe pertencia a um povo chamado Northuldra.",
+        "A canção que me tornou famosa ganhou o Oscar.",
+        "Walt Disney tentou adaptar a história que me inspirou já em 1937, sem conseguir.",
+        "Sou a herdeira de um trono.",
+        "Uso luvas para tentar conter meus poderes.",
+        "Os animadores copiaram a respiração da cantora que me dá voz para animar a minha.",
+        "Sem querer, jogo meu reino num inverno sem fim.",
+        "Numa sequência, descubro que sou o quinto espírito da natureza.",
+        "A canção que canto ganhou um álbum especial com 42 versões em outras línguas.",
+        "Na versão brasileira, quem me dá voz é Taryn Szpilman.",
+        "Construo um castelo enquanto canto."
+      ],
+      "etiquetas": [
+        "cinema",
+        "desenho"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Elsa_(Frozen)",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            20
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Taryn_Szpilman",
+          "dicas": [
+            11,
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Frozen_II",
+          "dicas": [
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personagens-emilia",
+      "categoria": "pessoa",
+      "resposta": "Emília",
+      "dicas": [
+        "Ditei as minhas memórias para um sabugo sabido escrever.",
+        "Quando comecei a falar, reclamei de um horrível gosto de sapo na boca.",
+        "Sou uma boneca de pano.",
+        "O primeiro ilustrador a me desenhar me deixou sem dedos nas mãos.",
+        "Na TV Globo, Isabelle Drummond me viveu nos anos 2000.",
+        "Vivo abrindo a minha “torneirinha de asneiras”.",
+        "Já quis ir para Hollywood procurar emprego num estúdio de cinema.",
+        "Meus olhos são de retrós e podem arrebentar se eu os arregalar demais.",
+        "Viajei montada num rinoceronte a um país onde as palavras moram.",
+        "Quem me costurou foi a Tia Nastácia.",
+        "Quando me perguntaram o que eu era, respondi: “Sou a Independência ou Morte”.",
+        "Dirce Migliaccio me interpretou na TV em 1977.",
+        "Sou recheada de macela.",
+        "Casei por interesse, de olho num título de nobreza.",
+        "Meu criador disse que comecei como uma boneca feia, dessas de 200 réis nas quitandas do interior.",
+        "Na extinta TV Tupi, quem me viveu entre 1952 e 1962 foi Lúcia Lambertini.",
+        "Quem me criou foi Monteiro Lobato.",
+        "Moro no Sítio do Picapau Amarelo.",
+        "Nasci muda e só falei depois de tomar uma pílula receitada pelo Doutor Caramujo.",
+        "Além de marquesa, também sou condessa, “de Três Estrelinhas”."
+      ],
+      "etiquetas": [
+        "literatura",
+        "brasil"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Memórias_da_Emília",
+          "dicas": [
+            1,
+            7
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Emília_(personagem)",
+          "dicas": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Emília_no_País_da_Gramática",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Rabicó",
+          "dicas": [
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personagens-gandalf",
+      "categoria": "pessoa",
+      "resposta": "Gandalf",
+      "dicas": [
+        "Sou um feiticeiro que vive viajando sem parar.",
+        "Enfrentando um Balrog nas minas de Moria, caio e morro.",
+        "Os elfos me chamam de Mithrandir, o peregrino cinzento.",
+        "Num rascunho do primeiro livro, eu me chamava Bladorthin.",
+        "Saí dos livros de J. R. R. Tolkien.",
+        "Meu autor guardava um cartão-postal com um espírito da montanha, em que anotou que ali estava a minha origem.",
+        "Minha grande missão é ajudar a derrotar Sauron, o Senhor do Escuro.",
+        "Num tesouro escondido por trolls, consigo uma espada chamada Glamdring.",
+        "Lidero a Sociedade do Anel.",
+        "Já me compararam ao deus nórdico Odin, em sua forma de andarilho.",
+        "Meu papel no primeiro filme da trilogia rendeu uma indicação ao Oscar de coadjuvante.",
+        "Meu nome foi tirado de uma lista de anões de um antigo poema nórdico.",
+        "Gosto de soltar fogos de artifício para alegrar os pequenos do Condado.",
+        "O ator que me viveu se inspirou no próprio autor dos livros.",
+        "Sean Connery foi um dos atores convidados para me viver, e recusou.",
+        "Volto dos mortos vestido de branco.",
+        "Carrego um anel de fogo que ganhei ao chegar, e que deixou um colega com inveja.",
+        "Meu intérprete no cinema também é o Magneto dos X-Men.",
+        "Antes de partir para a minha missão, pedi para ser dispensado, dizendo que era fraco demais.",
+        "Um ator que acabou sendo meu rival mandou ao diretor uma foto vestido de feiticeiro, querendo o meu papel."
+      ],
+      "etiquetas": [
+        "literatura",
+        "cinema"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gandalf",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            16,
+            17,
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Der_Berggeist",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ian_McKellen",
+          "dicas": [
+            11,
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings_(film_series)",
+          "dicas": [
+            15,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personagens-homem-aranha",
+      "categoria": "pessoa",
+      "resposta": "Homem-Aranha",
+      "dicas": [
+        "Meu uniforme cobre o corpo todo, e o criador dizia que por isso leitores de qualquer etnia se imaginavam nele.",
+        "Meu criador já contou tanto que teve a ideia vendo um bicho escalar a parede que disse não saber mais se é verdade.",
+        "Um traje preto que arrumei em outro planeta era um ser vivo, que depois virou um dos meus piores inimigos.",
+        "Um dos meus maiores inimigos, de cara verde, é o pai do meu melhor amigo, Harry.",
+        "Tenho um sexto sentido que me avisa quando há perigo.",
+        "Ganhei meus poderes graças a uma mordida radioativa.",
+        "Na faculdade, estudei na Universidade Empire State, que só existe na ficção.",
+        "Em 1973, não consegui salvar minha namorada, Gwen Stacy.",
+        "Faço o possível para ajudar minha tia viúva a pagar o aluguel.",
+        "Uma história minha contra as drogas, pedida pelo governo americano, saiu sem o selo do código de censura.",
+        "Vendo fotos de mim mesmo para um jornal cujo dono me detesta.",
+        "Sou um estudante do bairro do Queens, em Nova York.",
+        "Três atores que já me viveram se encontraram num mesmo filme, em 2021.",
+        "Quando a Marvel entrou na Bolsa de Nova York, em 1991, um ator vestido de mim acompanhou Stan Lee.",
+        "Não ganhei um “Boy” no nome porque meu criador queria que eu crescesse ao longo das histórias.",
+        "Em 1990, o número 1 de uma nova revista minha vendeu mais de 3 milhões, com várias capas diferentes.",
+        "Outro desenhista fez as primeiras páginas minhas, mas o roteirista detestou e passou o serviço adiante.",
+        "Eu mesmo construí os aparelhos de pulso que disparam meus fios.",
+        "Numa série japonesa dos anos 1970, eu pilotava um robô gigante para enfrentar monstros.",
+        "Estreei na última edição de uma revista de ficção científica que ia acabar."
+      ],
+      "etiquetas": [
+        "quadrinhos",
+        "cinema"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spider-Man",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            13,
+            15,
+            17,
+            18,
+            20
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Homem-Aranha",
+          "dicas": [
+            5,
+            12,
+            14,
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Spider-Man_(Japanese_TV_series)",
+          "dicas": [
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personagens-homem-de-ferro",
+      "categoria": "pessoa",
+      "resposta": "Homem de Ferro",
+      "dicas": [
+        "Os desenhistas copiaram traços do ator Errol Flynn, astro de filmes de capa e espada, para o meu rosto.",
+        "No fim da saga no cinema, tenho uma filha com Pepper Potts.",
+        "Criei um modelo especial de traje só para encarar o Hulk.",
+        "Numa guerra entre heróis sobre registrar identidades, liderei o lado a favor da lei.",
+        "A ideia inicial do meu criador era fazer uma versão moderna de um cavaleiro do Rei Artur.",
+        "Antes de virar herói, eu ganhava a vida fabricando armas.",
+        "Em 2016, uma adolescente que fez engenharia reversa da minha tecnologia assumiu meu lugar nos gibis.",
+        "Carrego no peito um reator que brilha.",
+        "Meu criador me moldou no milionário Howard Hughes, aviador e produtor de cinema.",
+        "Na estreia, minha armadura era cinza; virei dourado porque a cor dava problema na impressão.",
+        "Construí a primeira versão do meu traje preso numa caverna.",
+        "Fui criado na época da Guerra do Vietnã, como tentativa de fazer um herói simpático que apoiasse a guerra.",
+        "Tom Cruise quis produzir e estrelar um filme meu, mas acabou recusando o papel.",
+        "Estilhaços que feriram meu coração mudaram a minha vida.",
+        "O filme de 2008 sobre mim abriu o Universo Cinematográfico Marvel.",
+        "Preparando meu primeiro filme, o ator e o diretor visitaram a SpaceX guiados por Elon Musk.",
+        "Meu amigo James Rhodes também veste armadura, com o nome de Máquina de Combate.",
+        "Os executivos do estúdio não queriam o ator que hoje todos ligam a mim, e o diretor vazou o nome dele à imprensa.",
+        "Fui um dos fundadores dos Vingadores nos quadrinhos.",
+        "Meu arqui-inimigo nos quadrinhos atende por Mandarim."
+      ],
+      "etiquetas": [
+        "quadrinhos",
+        "cinema"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Iron_Man",
+          "dicas": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            9,
+            10,
+            14,
+            15,
+            17,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Homem_de_Ferro",
+          "dicas": [
+            2,
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)",
+          "dicas": [
+            8,
+            11,
+            13,
+            16,
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personagens-hulk",
+      "categoria": "pessoa",
+      "resposta": "Hulk",
+      "dicas": [
+        "Ganhei um nome civil com duas palavras de mesma inicial porque meu criador lembrava melhor assim, e mesmo assim errou.",
+        "Num filme de 2003, o próprio diretor, Ang Lee, fez a captura de movimentos para me animar.",
+        "Na série de TV, minha peruca era feita de pelo de iaque tingido.",
+        "Tenho uma prima que ganhou uma versão feminina do meu nome de herói.",
+        "Meu maior inimigo nos gibis é um vilão chamado Líder.",
+        "Já tive uma versão que trabalhava como gângster, chamada Joe Fixit.",
+        "Meus poderes vieram de uma enorme dose de radiação gama.",
+        "Fui um dos fundadores dos Vingadores, mas logo deixei o grupo porque não confiavam em mim.",
+        "Meu criador disse que nasci de uma mistura de Frankenstein com O Médico e o Monstro.",
+        "Minha pele estreou cinza, mas o colorista não conseguia manter o tom, e o criador resolveu mudar a cor.",
+        "Lou Ferrigno, um fisiculturista, era quem me interpretava na televisão.",
+        "Na série de TV dos anos 1970, meu lado humano mudou de nome: passou a se chamar David.",
+        "Fui atingido pela explosão de uma bomba ao salvar um adolescente.",
+        "Um dos meus criadores disse ter se inspirado ao ver uma mãe levantar um carro para salvar o filho.",
+        "O produtor da minha série de TV queria me pintar de vermelho, a cor da raiva.",
+        "Minha força praticamente não tem limite.",
+        "Antes de Mark Ruffalo, quem fez meu papel nos filmes da Marvel foi Edward Norton.",
+        "Sou, no dia a dia, um físico franzino e reservado.",
+        "Arnold Schwarzenegger fez teste para me viver na TV e foi recusado pela altura.",
+        "Eu me transformo quando fico sob forte estresse, mesmo sem querer."
+      ],
+      "etiquetas": [
+        "quadrinhos",
+        "tv"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hulk",
+          "dicas": [
+            1,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            13,
+            14,
+            16,
+            17,
+            18,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Hulk_(film)",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(1978_TV_series)",
+          "dicas": [
+            3,
+            11,
+            12,
+            15,
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personagens-indiana-jones",
+      "categoria": "pessoa",
+      "resposta": "Indiana Jones",
+      "dicas": [
+        "Tom Selleck foi escalado para me viver, mas a série de TV “Magnum” o obrigou a desistir.",
+        "Numa série de TV dos anos 1990, contaram as aventuras da minha juventude.",
+        "Meu nome do meio, Walton, é o nome do meio do meu próprio criador, George Lucas.",
+        "Sou professor de arqueologia.",
+        "Meu apelido dentro da história veio do cachorro da família.",
+        "Tenho uma frase sobre peças antigas: o lugar delas é num museu.",
+        "A cicatriz que tenho no queixo ganhou uma história de origem num dos meus filmes.",
+        "Tenho pavor de cobras.",
+        "Fui criado como homenagem aos heróis dos seriados de cinema dos anos 1930.",
+        "A universidade onde dou aula não existe: foi batizada em homenagem ao produtor Frank Marshall.",
+        "Meu primeiro filme teve cenas gravadas na França, na Tunísia e no Havaí.",
+        "Descubro, no meio de uma aventura, que o rapaz que me acompanha é meu filho.",
+        "Na Segunda Guerra, trabalhei para o serviço secreto americano e cheguei a coronel.",
+        "Numa filmagem no deserto, mais de 150 pessoas da equipe tiveram disenteria.",
+        "Sean Connery fez o papel do meu pai.",
+        "No terceiro filme, quem me interpreta adolescente é River Phoenix.",
+        "Um chicote é minha ferramenta de trabalho preferida.",
+        "Steven Spielberg queria dirigir um filme de 007, e meu criador ofereceu a minha história no lugar.",
+        "Meu sobrenome original era Smith, mas o diretor detestou porque lembrava um personagem de Steve McQueen.",
+        "Nos cinemas, é Harrison Ford quem me dá o rosto."
+      ],
+      "etiquetas": [
+        "cinema"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Raiders_of_the_Lost_Ark",
+          "dicas": [
+            1,
+            11,
+            14,
+            18,
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Indiana_Jones_(character)",
+          "dicas": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            13,
+            15,
+            16,
+            17,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Kingdom_of_the_Crystal_Skull",
+          "dicas": [
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personagens-jack-sparrow",
+      "categoria": "pessoa",
+      "resposta": "Jack Sparrow",
+      "dicas": [
+        "Sou o grande personagem de uma franquia de piratas da Disney.",
+        "Vendo as primeiras cenas, o chefão da Disney disse que o ator estava arruinando o filme.",
+        "Jim Carrey foi cogitado para me viver, mas estava preso às filmagens de “Todo Poderoso”.",
+        "Sou um dos nove lordes que formam uma espécie de conselho.",
+        "Um roteirista me criou pensando num ator ainda pouco conhecido fora da Austrália.",
+        "O próprio músico que me inspirou apareceu nos filmes como meu pai.",
+        "Já fiquei preso sozinho numa prisão sobrenatural do mundo de Davy Jones e saí de lá meio doido.",
+        "A última fala do meu primeiro filme, sobre buscar o horizonte, foi improvisada.",
+        "No começo, eu seria só um coadjuvante, mas acabei virando o centro da série.",
+        "Já fui atrás da Fonte da Juventude.",
+        "Em 2006, entrei na atração de parque que havia dado origem aos meus filmes.",
+        "O ator que me vive ensaiou o papel dentro de uma sauna.",
+        "Para me criar, o ator se inspirou no guitarrista Keith Richards, dos Rolling Stones.",
+        "Na minha origem estão o humorista Groucho Marx e o gambá apaixonado Pepé, dos Looney Tunes.",
+        "Numa das aventuras, troquei minha bússola por uma garrafa de rum.",
+        "Meu imediato amotinado, Barbossa, roubou meu navio.",
+        "Em uma das aventuras, vou atrás do Tridente de Poseidon.",
+        "Minha primeira aventura no cinema rendeu ao meu intérprete uma indicação ao Oscar.",
+        "Quem me interpreta é Johnny Depp.",
+        "Contam que fugi de uma ilha deserta amarrando duas tartarugas marinhas."
+      ],
+      "etiquetas": [
+        "cinema"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jack_Sparrow",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_Pirates_of_the_Caribbean_characters",
+          "dicas": [
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personagens-james-bond",
+      "categoria": "pessoa",
+      "resposta": "James Bond",
+      "dicas": [
+        "Músicas-tema dos meus filmes já levaram o Oscar.",
+        "Só me casei uma vez, e minha esposa foi morta no dia do casamento.",
+        "Meu criador queria o nome mais simples e sem graça que conseguisse encontrar.",
+        "Numa abertura de Olimpíada, em 2012, contracenei com a rainha da Inglaterra.",
+        "Gosto de golfe e de jogo, como meu criador.",
+        "Ganhei ascendência escocesa nos livros por causa do ator que me viveu no cinema.",
+        "Meu criador trabalhou na inteligência naval durante a Segunda Guerra e me montou com gente que conheceu lá.",
+        "Meu criador me imaginava parecido com o cantor americano Hoagy Carmichael e com ele mesmo.",
+        "Meu criador escreveu o primeiro livro sobre mim em sua casa na Jamaica.",
+        "Meu arqui-inimigo é um chefão do crime chamado Blofeld.",
+        "Além de agente, tenho patente de comandante na reserva da Marinha.",
+        "George Lazenby, Timothy Dalton e Pierce Brosnan já estiveram na minha pele.",
+        "Um especialista em armas escreveu reclamando da minha pistola, e o autor trocou por uma Walther.",
+        "Meu carro Aston Martin DB5 estreou no filme “Goldfinger”.",
+        "Num dos livros, batizei um drinque com o nome de uma mulher, Vesper.",
+        "Nasci nos livros, em 1953.",
+        "Meu nome foi tirado de um especialista americano em aves do Caribe.",
+        "Sou um agente secreto britânico.",
+        "Meu criador foi o escritor Ian Fleming.",
+        "Depois da morte do meu criador, vários outros escritores continuaram publicando aventuras minhas."
+      ],
+      "etiquetas": [
+        "literatura",
+        "cinema"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/James_Bond",
+          "dicas": [
+            1,
+            3,
+            5,
+            7,
+            8,
+            11,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/James_Bond_(literary_character)",
+          "dicas": [
+            2,
+            6,
+            9,
+            10,
+            13,
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Happy_and_Glorious",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/James_Bond_in_film",
+          "dicas": [
+            12,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personagens-mickey-mouse",
+      "categoria": "pessoa",
+      "resposta": "Mickey Mouse",
+      "dicas": [
+        "Comecei a usar luvas brancas em 1929.",
+        "Meu grande inimigo é o João Bafo-de-Onça.",
+        "Um chapéu com as minhas orelhas redondas virou marca de um clube infantil da TV.",
+        "Meu corpo foi montado com círculos, para ficar fácil de animar.",
+        "Sou a estrela de “Fantasia”, longa de 1940.",
+        "Meu nome quase foi Mortimer, mas a esposa do criador sugeriu outro.",
+        "Fui o primeiro personagem de desenho a ganhar uma estrela na Calçada da Fama.",
+        "Nos Estados Unidos, meu nome é usado em votos de protesto nas eleições.",
+        "Em 2005, fui o grande mestre de cerimônias do Desfile das Rosas.",
+        "Quem fazia minha vozinha nos primeiros anos era o próprio criador.",
+        "Sou o mascote da Disney.",
+        "Nos parques da Disney, visitantes posam para fotos ao meu lado.",
+        "A versão original minha caiu em domínio público nos EUA em 2024.",
+        "Em 1932, meu criador ganhou um Oscar honorário por ter me inventado.",
+        "Meu cachorro de estimação se chama Pluto.",
+        "Na época do cinema em cores, meu calção passou a ser sempre vermelho.",
+        "Na minha estreia para o público, um curta de 1928, eu pilotava um barco a vapor.",
+        "Fui inspirado em astros do cinema mudo, como Charlie Chaplin e Douglas Fairbanks.",
+        "Nasci para substituir um coelho que meu criador perdeu para outra empresa.",
+        "Minha namorada se chama Minnie."
+      ],
+      "etiquetas": [
+        "desenho"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mickey_Mouse",
+          "dicas": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Mickey_Mouse_Club",
+          "dicas": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personagens-mulher-maravilha",
+      "categoria": "pessoa",
+      "resposta": "Mulher-Maravilha",
+      "dicas": [
+        "Piloto um avião que ninguém consegue ver.",
+        "Quando entrei para a primeira equipe de super-heróis, me deram o cargo de secretária.",
+        "Quem sugeriu que o novo herói fosse do sexo feminino foi a esposa do meu criador, também psicóloga.",
+        "Meu criador também ajudou a inventar o detector de mentiras.",
+        "Com meus braceletes, desvio balas.",
+        "Faço parte da Liga da Justiça.",
+        "Em 2016, a ONU me fez embaixadora honorária, mas o cargo durou menos de dois meses.",
+        "Meus braceletes foram inspirados nos que usava uma companheira do meu criador, Olive Byrne.",
+        "Minha tiara também serve de arma de arremesso.",
+        "Estampei a capa do primeiro número da revista feminista americana Ms., em 1972.",
+        "Na TV dos anos 1970, quem me viveu foi uma ex-miss, Lynda Carter.",
+        "No torneio em que ganhei o direito de sair de casa, competi mascarada, como a participante número 7.",
+        "Meu criador dizia que eu era propaganda de um novo tipo feminino que, para ele, deveria mandar no mundo.",
+        "Na versão original da minha origem, minha mãe me esculpiu em barro.",
+        "Estreei nos quadrinhos em 1941, em plena época da Segunda Guerra.",
+        "Sou uma princesa guerreira vinda de uma ilha.",
+        "Em histórias antigas, se um homem acorrentasse meus braceletes, eu perdia a superforça.",
+        "Nas refilmagens do meu filme de 2017, a atriz principal estava grávida de cinco meses.",
+        "Tenho um laço que obriga a dizer a verdade.",
+        "Numa fase dos gibis iniciada em 2011, sou filha de Zeus."
+      ],
+      "etiquetas": [
+        "quadrinhos",
+        "tv"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wonder_Woman",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://www.mprnews.org/story/2016/12/13/wonder-woman-dumped-as-a-special-un-ambassador-after-uproar",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cultural_impact_of_Wonder_Woman",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Lynda_Carter",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Wonder_Woman_(2017_film)",
+          "dicas": [
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personagens-naruto",
+      "categoria": "pessoa",
+      "resposta": "Naruto",
+      "dicas": [
+        "Fui muito influenciado pelo Goku, de Dragon Ball.",
+        "Na continuação, viro o Sétimo Hokage e tenho um filho chamado Boruto.",
+        "Comecei de botas, mas troquei por sandálias porque meu autor gosta de desenhar dedos dos pés.",
+        "Adoro lámen.",
+        "Tenho uma raposa de nove caudas presa dentro do corpo.",
+        "Um parque temático coberto com o meu mundo abriu em Xangai em 2020.",
+        "Sou um jovem ninja.",
+        "Meu autor é Masashi Kishimoto.",
+        "Meu autor diz que, entre alunos e mestres que criou, prefere a minha dupla com Jiraiya.",
+        "Quero me tornar o líder da minha aldeia, o Hokage.",
+        "Visto um macacão laranja.",
+        "Sou apaixonado, sem ser correspondido no começo, pela Sakura.",
+        "Num primeiro rascunho do meu autor, eu apareceria como um cozinheiro.",
+        "Minhas roupas foram inspiradas nas que meu próprio autor usava quando era mais novo.",
+        "Meu grande rival e amigo é o Sasuke.",
+        "Meu autor queria, no começo, que eu fosse um menino capaz de virar raposa.",
+        "Na versão japonesa, quem me dá voz é uma mulher, Junko Takeuchi.",
+        "Os óculos de proteção que eu usava foram trocados pela faixa ninja porque davam trabalho de desenhar.",
+        "Tenho um bordão infantil, “dattebayo”, que marca meu jeito de falar.",
+        "Meu nome é o mesmo de uma fatia de massa de peixe com um redemoinho cor-de-rosa."
+      ],
+      "etiquetas": [
+        "quadrinhos",
+        "desenho"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Naruto_Uzumaki",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Naruto",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Narutomaki",
+          "dicas": [
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personagens-odete-roitman",
+      "categoria": "pessoa",
+      "resposta": "Odete Roitman",
+      "dicas": [
+        "Na versão mais nova, meu visual se inspirou numa atriz britânica, Tilda Swinton.",
+        "Vivia falando mal do Brasil e dos brasileiros.",
+        "Me uni à ambiciosa Maria de Fátima para levar meu filho para o exterior.",
+        "Sou uma vilã de novela.",
+        "Tenho uma companhia aérea, conhecida pela sigla TCA.",
+        "Minha história original foi exibida pela Globo em 1988.",
+        "Sou uma empresária arrogante que manipula a vida da família.",
+        "Estudei e me formei na França, junto com a minha irmã.",
+        "Já mandei contaminar a maionese de uma rede de restaurantes para derrubar uma rival.",
+        "Na primeira versão, levei três tiros por engano, disparados por Leila.",
+        "Em 2025, na nova versão, forjei o meu fim e reapareci viva no último capítulo.",
+        "O mistério sobre o meu fim movimentou até apostas no jogo do bicho.",
+        "Nasci e cresci em Petrópolis, filha do dono de uma livraria e papelaria.",
+        "Em 2025, quem me interpretou foi Débora Bloch.",
+        "Gostava de namorar rapazes mais novos.",
+        "O mistério sobre quem me matou parou o país.",
+        "Na minha primeira versão, um concurso de uma marca de alimentos sobre o meu fim recebeu milhões de cartas.",
+        "Mandei gravar um suborno para chantagear meu genro e impedir que ele deixasse minha filha.",
+        "Na versão original, fui vivida por Beatriz Segall.",
+        "Tenho uma filha chamada Heleninha."
+      ],
+      "etiquetas": [
+        "tv",
+        "brasil"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Vale_Tudo_(2025)",
+          "dicas": [
+            1,
+            11
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Odete_Roitman",
+          "dicas": [
+            2,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Beatriz_Segall",
+          "dicas": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personagens-pato-donald",
+      "categoria": "pessoa",
+      "resposta": "Pato Donald",
+      "dicas": [
+        "Nos quadrinhos italianos, tenho uma identidade secreta de super-herói.",
+        "Minha estreia no cinema foi em 1934, num curta estrelado por uma galinha.",
+        "Quase ninguém entende direito o que eu falo.",
+        "A Disney comemora meu aniversário em 9 de junho.",
+        "Uso camisa de marinheiro, mas não uso calça.",
+        "Minha voz nasceu como imitação de um cabritinho nervoso, que o chefe achou parecida com outro bicho.",
+        "Minha namorada se chama Margarida.",
+        "O desenhista Carl Barks ampliou o meu mundo e criou muitos personagens ao meu redor.",
+        "Ganhei uma estrela na Calçada da Fama de Hollywood.",
+        "Viajei pela América Latina num filme ao lado do Zé Carioca.",
+        "Tenho um tio riquíssimo.",
+        "Meu primeiro dublador, Clarence Nash, conseguiu o emprego imitando animais.",
+        "Um curta em que sonho que trabalho numa fábrica nazista ganhou o Oscar.",
+        "Nos quadrinhos, sofro com os Irmãos Metralha.",
+        "Sou amigo e também rival do Mickey.",
+        "Meu nome do meio é Fauntleroy.",
+        "Ganhei o pavio curto e a roupa de marinheiro por ideia do próprio Walt Disney.",
+        "Tenho três sobrinhos.",
+        "Durante a Segunda Guerra, virei mascote de vários esquadrões da força aérea.",
+        "Dois esquilos vivem me atormentando."
+      ],
+      "etiquetas": [
+        "desenho"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donald_Duck",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Three_Caballeros",
+          "dicas": [
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personagens-pernalonga",
+      "categoria": "pessoa",
+      "resposta": "Pernalonga",
+      "dicas": [
+        "Sou o mascote oficial da Warner Bros.",
+        "Só ganhei um Oscar, por um desenho em que sou um cavaleiro medieval.",
+        "Vivo mastigando uma cenoura.",
+        "Contracenei com Michael Jordan num filme de 1996.",
+        "Quando saio do meu túnel no lugar errado, ponho a culpa numa curva perto de Albuquerque.",
+        "Sou um coelho cinza e branco.",
+        "Um nome que o meu dublador dizia terem cogitado para mim era “Coelho Feliz”.",
+        "Meu nome saiu de uma anotação num esboço, que me chamava de o coelho de um diretor apelidado “Bugs”.",
+        "Meu caçador é o Hortelino.",
+        "Em inglês, falo com o sotaque do Brooklyn.",
+        "Faço parte da turma dos Looney Tunes.",
+        "Quem me dava voz mastigava o lanche e cuspia os pedaços numa escarradeira para continuar a fala.",
+        "Em 1997, fui o primeiro personagem de desenho a sair num selo dos EUA, passando à frente do Mickey.",
+        "Considera-se que estreei oficialmente num desenho de Tex Avery, em 1940.",
+        "Depois que apareci num desenho de farda, os Fuzileiros Navais me fizeram sargento honorário.",
+        "Entre os personagens de desenho, sou o que mais apareceu em filmes.",
+        "Meu jeito de comer foi copiado de uma cena de Clark Gable em “Aconteceu Naquela Noite”.",
+        "Minha primeira voz foi de Mel Blanc.",
+        "Num protótipo, antes de ser quem sou, eu era um bicho todo branco e sem nome.",
+        "Tenho uma estrela na Calçada da Fama de Hollywood."
+      ],
+      "etiquetas": [
+        "desenho"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bugs_Bunny",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personagens-peter-pan",
+      "categoria": "pessoa",
+      "resposta": "Peter Pan",
+      "dicas": [
+        "Meu nome junta o de um menino amigo do autor com o de um deus grego.",
+        "Cortei a mão de um inimigo num duelo.",
+        "Minha estátua foi erguida durante a noite num parque de Londres, como surpresa para as crianças.",
+        "Levo Wendy e os irmãos dela para a minha ilha.",
+        "Minha sombra se soltou de mim, e uma menina a costurou de volta.",
+        "Meu autor deu os direitos da minha história a um hospital infantil de Londres.",
+        "Tenho uma infância que não acaba.",
+        "No romance, ainda tenho todos os meus dentes de leite.",
+        "Lidero um bando de crianças que caíram dos carrinhos de bebê.",
+        "Estreei num romance para adultos, em que eu era um bebê de sete dias.",
+        "O pó de fada só entrou na peça porque crianças se machucaram tentando voar da cama.",
+        "Na Broadway, quem me viveu primeiro foi uma atriz, Maude Adams.",
+        "Minha amiga fada é muito ciumenta.",
+        "Em 2002, apareci em selos do correio britânico.",
+        "Estreei no teatro em Londres, em 1904.",
+        "Moro numa ilha cheia de sereias, fadas e piratas.",
+        "Robin Williams me viveu já adulto num filme de 1991.",
+        "Meu maior inimigo usa um gancho no lugar da mão.",
+        "O próprio autor escolheu a atriz Betty Bronson para me viver num filme mudo de 1924.",
+        "Imito o tique-taque que um crocodilo faz."
+      ],
+      "etiquetas": [
+        "literatura",
+        "desenho"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Peter_and_Wendy",
+          "dicas": [
+            1,
+            4,
+            5,
+            6,
+            9,
+            12,
+            13,
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Peter_Pan_(character)",
+          "dicas": [
+            2,
+            3,
+            7,
+            8,
+            10,
+            11,
+            14,
+            15,
+            16,
+            17,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Peter_Pan_(1924_film)",
+          "dicas": [
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personagens-pikachu",
+      "categoria": "pessoa",
+      "resposta": "Pikachu",
+      "dicas": [
+        "Em 2019, Ryan Reynolds me deu voz num filme.",
+        "Quando uso uma Pedra do Trovão, evoluo.",
+        "Ganhei listras nas costas porque era o lado que o jogador via durante o jogo.",
+        "Minha cauda tem o formato de um raio.",
+        "Os criadores quase me deram uma terceira forma evoluída, cortada por falta de espaço no cartucho.",
+        "Sou o mascote de uma famosa franquia japonesa de monstrinhos.",
+        "Meu nome junta o som japonês de um brilho com o de um ratinho.",
+        "Um balão gigante meu desfila na parada de Ação de Graças da loja Macy's desde 2001.",
+        "No desenho, só sei falar o meu próprio nome.",
+        "Uma cidade do Kansas já trocou de nome por um dia em minha homenagem.",
+        "Nos primeiros jogos, eu era mais gordinho do que sou hoje.",
+        "Minha voz é de Ikue Ōtani, e não só na versão japonesa do desenho.",
+        "Tenho orelhas compridas com pontas pretas.",
+        "Uma etapa anterior à minha só foi inventada nas continuações, Gold e Silver.",
+        "A designer que me criou andava obcecada por esquilos, e por isso guardo energia nas bochechas.",
+        "Meu parceiro no desenho é o Ash.",
+        "Uma proteína ligada à visão, descoberta no Japão, foi batizada em minha homenagem.",
+        "Disputei com a Clefairy o posto de principal garoto-propaganda.",
+        "Num dos jogos, me recuso a ficar dentro da bola e sigo o jogador pela tela.",
+        "Sou amarelo e solto choques elétricos."
+      ],
+      "etiquetas": [
+        "games",
+        "desenho"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pikachu",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personagens-pinoquio",
+      "categoria": "pessoa",
+      "resposta": "Pinóquio",
+      "dicas": [
+        "Sou feito de madeira.",
+        "Um filme em stop-motion sobre mim, de Guillermo del Toro, ganhou o Oscar.",
+        "No livro, matei com um martelo o primeiro que tentou me dar conselhos.",
+        "Quem me talhou foi um velho pobre chamado Gepeto.",
+        "Roberto Benigni me interpretou num filme italiano de 2002.",
+        "Meu nariz cresce quando minto.",
+        "Quero virar um menino de verdade.",
+        "Antes de virar boneco, o tronco de onde saí seria uma perna de mesa.",
+        "Uma Raposa e um Gato me enganam para roubar meu dinheiro.",
+        "Nasci aos pedaços numa revista infantil, em capítulos, a partir de 1881.",
+        "Na versão da Disney, uso roupa tirolesa e chapéu com uma pena.",
+        "Meu nome talvez venha de uma palavra toscana que quer dizer “pinhão”.",
+        "Fui engolido por um monstro marinho, onde reencontrei meu pai.",
+        "Meu autor pensava em encerrar minha história como uma tragédia.",
+        "Já tive uma roupa de papel florido, sapatos de casca de árvore e um chapéu de massa de pão.",
+        "No filme da Disney de 1940, o próprio Walt achou que eu estava antipático e mandou mudar.",
+        "Um grilo falante tenta ser minha consciência.",
+        "Uma fada de cabelos azuis-turquesa cuida de mim.",
+        "Já virei burro e fui parar num circo.",
+        "Dizem que meu livro é o italiano mais traduzido de todos."
+      ],
+      "etiquetas": [
+        "literatura",
+        "desenho"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Adventures_of_Pinocchio",
+          "dicas": [
+            1,
+            3,
+            8,
+            9,
+            10,
+            13,
+            15,
+            17,
+            18,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pinocchio",
+          "dicas": [
+            2,
+            4,
+            5,
+            6,
+            7,
+            11,
+            12,
+            14,
+            16,
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personagens-rocky-balboa",
+      "categoria": "pessoa",
+      "resposta": "Rocky Balboa",
+      "dicas": [
+        "Num filme da série, vou treinar na Sibéria para enfrentar um lutador soviético.",
+        "Meus primeiros passos no cinema foram seguidos pelo Steadicam, câmera então novíssima.",
+        "Meu apelido no ringue é Garanhão Italiano.",
+        "Na minha grande primeira luta, o combate foi até o 15º assalto e eu perdi por decisão dividida.",
+        "Uma cena famosa quase teve meu cachorro no colo, mas ele era pesado demais.",
+        "O lutador Chuck Wepner, que quase durou 15 assaltos contra Muhammad Ali, inspirou a minha história.",
+        "Antes da fama, eu fazia cobranças para um agiota.",
+        "No roteiro original, eu entregava a luta de propósito no final.",
+        "Uma escadaria de museu ficou famosa porque eu subia por ela correndo.",
+        "Quando o estúdio comprou a ideia, pensava em astros como Robert Redford para o meu papel.",
+        "Luto com a mão esquerda na frente, como canhoto.",
+        "No meu treino, soco carcaças de carne penduradas.",
+        "Quem me criou e me interpreta é Sylvester Stallone.",
+        "O dono da minha história arrematou de volta uma estátua minha que foi a leilão.",
+        "Vim dos bairros pobres da Filadélfia.",
+        "Meu nome e meu estilo de luta vieram de um campeão de boxe que também era meu ídolo.",
+        "Por pouco minha estreia não virou um telefilme feito por uma emissora de TV, com outro roteirista.",
+        "Quando voltei ao cinema como treinador, em “Creed”, o ator que me vive ganhou um Globo de Ouro.",
+        "Minha esposa se chama Adrian.",
+        "O roteiro do meu primeiro filme foi escrito em três dias e meio."
+      ],
+      "etiquetas": [
+        "cinema"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rocky_Balboa",
+          "dicas": [
+            1,
+            3,
+            4,
+            6,
+            7,
+            11,
+            13,
+            15,
+            16,
+            18,
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Rocky",
+          "dicas": [
+            2,
+            8,
+            10,
+            12,
+            17,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Rocky_Steps",
+          "dicas": [
+            5,
+            9,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personagens-scooby-doo",
+      "categoria": "pessoa",
+      "resposta": "Scooby-Doo",
+      "dicas": [
+        "Topo encarar o perigo em troca de biscoitos.",
+        "Em 2002, ganhei uma versão em computação num filme com atores.",
+        "Meu grupo viaja numa van colorida chamada Máquina do Mistério.",
+        "Sou um cachorro que fala.",
+        "Liderei um time de personagens numa paródia de Olimpíadas da Hanna-Barbera.",
+        "Por mais de duas décadas, minha voz original foi de Don Messick.",
+        "Já tive uma série em que eu e meus amigos aparecíamos ainda crianças.",
+        "Entre 2004 e 2005, segundo o Guinness, nenhum desenho de TV tinha mais episódios que o meu.",
+        "No primeiro projeto, eu me chamava “Too Much” e tocava bongô numa banda.",
+        "Meu melhor amigo é o Salsicha.",
+        "Meu desenhista consultou uma criadora da minha raça e depois fez tudo ao contrário do padrão.",
+        "Resolvo mistérios com quatro jovens.",
+        "Sou uma criação do estúdio Hanna-Barbera.",
+        "Costumo pôr a letra R no começo das palavras que falo.",
+        "Antes de a série ir ao ar, quase virei um cão pastor peludo.",
+        "Estreei na TV em 1969, num programa de sábado de manhã.",
+        "No Brasil, quem me dublou por décadas foi o mesmo ator que fazia o Seu Peru na Escolinha.",
+        "Sou medroso e vivo com fome.",
+        "Meu nome saiu do final de uma música de Frank Sinatra, em que ele cantarola sílabas.",
+        "No fim dos episódios, o monstro é sempre alguém fantasiado."
+      ],
+      "etiquetas": [
+        "desenho"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Scooby-Doo_(character)",
+          "dicas": [
+            1,
+            2,
+            6,
+            10,
+            13,
+            14,
+            16,
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Scooby-Doo",
+          "dicas": [
+            3,
+            4,
+            5,
+            7,
+            8,
+            9,
+            11,
+            12,
+            15,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Orlando_Drummond",
+          "dicas": [
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personagens-sherlock-holmes",
+      "categoria": "pessoa",
+      "resposta": "Sherlock Holmes",
+      "dicas": [
+        "Recusei um título de cavaleiro.",
+        "Tiro grandes conclusões de pequenos detalhes que ninguém nota.",
+        "Meu criador foi Arthur Conan Doyle.",
+        "Finjo a própria morte para enganar meus inimigos.",
+        "Admiradores até hoje me mandam cartas, que vão parar no meu museu.",
+        "Em 2002, ganhei um título da Real Sociedade de Química; até 2024, nenhum outro personagem tinha um.",
+        "Quando meu autor me matou, uns 20 mil assinantes cancelaram a revista que publicava minhas histórias.",
+        "Nas histórias, quase sempre quem narra minhas aventuras é meu companheiro médico.",
+        "A frase mais repetida com o meu jeito de falar nunca aparece assim em nenhuma das sessenta histórias originais.",
+        "Há uma estátua minha em Meiringen, na Suíça, perto de uma cachoeira famosa.",
+        "O presidente da França me deu a Legião de Honra por capturar um assassino.",
+        "Fumo cachimbo.",
+        "O livro de recordes Guinness me aponta como o personagem literário humano mais interpretado no cinema e na TV.",
+        "Guardo meus charutos no balde de carvão e o fumo no bico de um chinelo persa.",
+        "Meu criador se inspirou num cirurgião de Edimburgo para quem trabalhou.",
+        "Meu maior inimigo é um professor que é um gênio do crime.",
+        "Toco violino para relaxar.",
+        "Em Edimburgo, há uma estátua minha de capa e boné de caçador.",
+        "O professor real que me inspirou escreveu ao meu autor: o senhor é que é ele, e sabe muito bem.",
+        "Moro no número 221B da Baker Street, em Londres."
+      ],
+      "etiquetas": [
+        "literatura"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sherlock_Holmes",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personagens-shrek",
+      "categoria": "pessoa",
+      "resposta": "Shrek",
+      "dicas": [
+        "Um dia meu sossego acabou quando criaturas de contos de fadas foram despejadas na minha casa.",
+        "Quando ouviu a proposta, o futuro dono da minha voz achou meu nome o pior título que já tinha escutado.",
+        "Meu primeiro filme foi o primeiro vencedor do Oscar de melhor animação.",
+        "Nasci num livro ilustrado infantil, escrito por um cartunista americano.",
+        "Fiz um trato com um lorde para ter meu lar de volta.",
+        "Em inglês, minha voz é de Mike Myers, o Austin Powers.",
+        "Depois de gravar tudo, meu ator quis regravar as falas com sotaque escocês, como o das histórias da mãe.",
+        "Nicolas Cage foi convidado para me dar voz e recusou.",
+        "Minha pele é verde.",
+        "Meu maior amigo de estrada é um burro.",
+        "Já fui parar num musical de teatro.",
+        "Resgatei uma princesa vigiada por um dragão.",
+        "Ganhei uma estrela na Calçada da Fama de Hollywood.",
+        "Um comediante já tinha gravado quase todas as minhas falas quando morreu, e o papel foi para outro.",
+        "Nos dois primeiros filmes, minha voz no Brasil foi a de um humorista do Casseta & Planeta.",
+        "Sou o astro de uma série de filmes de animação da DreamWorks.",
+        "Meu nome vem de uma palavra em iídiche que significa “medo”.",
+        "Moro num pântano.",
+        "Em 2020, meu primeiro filme foi para o acervo preservado pela Biblioteca do Congresso dos EUA.",
+        "Meu primeiro filme disputou a Palma de Ouro no Festival de Cannes."
+      ],
+      "etiquetas": [
+        "cinema",
+        "desenho"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shrek",
+          "dicas": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            10,
+            14,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Shrek_(character)",
+          "dicas": [
+            4,
+            8,
+            9,
+            11,
+            12,
+            13,
+            16,
+            17
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bussunda",
+          "dicas": [
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personagens-simba",
+      "categoria": "pessoa",
+      "resposta": "Simba",
+      "dicas": [
+        "Na versão realista de 2019, minha voz adulta é do rapper e ator Donald Glover.",
+        "Casei com minha amiga de infância, Nala.",
+        "Meu nome quer dizer “leão” em suaíli.",
+        "Fugi de casa ainda filhote, achando que era culpado pela morte do meu pai.",
+        "Antes do título definitivo, o roteiro do meu filme se chamava “Rei da Selva”.",
+        "Meu tio malvado queria o trono.",
+        "Numa continuação, tenho uma filha chamada Kiara, que eu protejo demais.",
+        "A equipe viajou ao Parque Nacional Hell's Gate, no Quênia, para criar meu mundo.",
+        "Quem cantava por mim na infância, no desenho, era Jason Weaver, e não o ator das falas.",
+        "Um espírito me aparece e me lembra das minhas responsabilidades.",
+        "Elton John escreveu as canções do meu filme com Tim Rice.",
+        "Minha história ganhou um musical na Broadway em 1997.",
+        "Numa versão antiga do roteiro, eu perdia a luta final e era jogado de uma pedra.",
+        "Na equipe, houve quem apelidasse meu filme de “Bambi na África”.",
+        "Fui criado na selva por um suricato e um javali.",
+        "Meu pai se chamava Mufasa.",
+        "A Disney negou que eu tenha sido copiado de um personagem de um anime japonês chamado Kimba.",
+        "Fui inspirado também em duas figuras da Bíblia, Moisés e José.",
+        "O filme em que estreei, lançado em 1994, ganhou dois Oscars.",
+        "Minha história se parece muito com a de Hamlet, de Shakespeare."
+      ],
+      "etiquetas": [
+        "cinema",
+        "desenho"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Simba",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            10,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Lion_King",
+          "dicas": [
+            5,
+            8,
+            9,
+            11,
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personagens-sonic",
+      "categoria": "pessoa",
+      "resposta": "Sonic",
+      "dicas": [
+        "Meus criadores foram Yuji Naka e Naoto Ohshima.",
+        "Em inglês, meu primeiro intérprete no desenho foi Jaleel White.",
+        "Antes de estrelar meu jogo, apareci como enfeite pendurado no retrovisor num fliperama de corrida.",
+        "Vou recolhendo anéis pelas fases.",
+        "Num jogo de 2007, fui parar no mundo das Mil e Uma Noites.",
+        "Um dos meus criadores levou desenhos ao Central Park e perguntou a desconhecidos de qual gostavam mais.",
+        "Quando junto as Esmeraldas do Caos e 50 anéis, fico quase invencível.",
+        "Nas ideias originais, eu tinha presas e uma namorada humana chamada Madonna.",
+        "Sou um ouriço azul.",
+        "Nasci para ser o mascote da Sega e competir com o Mario.",
+        "Num jogo, ganhei uma forma de lobisomem.",
+        "Nos filmes, minha voz em inglês é de Ben Schwartz.",
+        "Meu grande inimigo é um cientista, o Dr. Eggman.",
+        "Minha cor foi escolhida para combinar com o logotipo da empresa.",
+        "Corro mais rápido que o som.",
+        "Não sei nadar porque meu programador achava que nenhum animal da minha espécie sabia.",
+        "Meu amigo é uma raposa de duas caudas.",
+        "Meu visual teve influência do Gato Félix, do Mickey, de Michael Jackson e do Papai Noel.",
+        "No jogo de 1993, ganhei uma admiradora que se declarou minha namorada: Amy.",
+        "O compositor da trilha do meu primeiro jogo era de uma banda chamada Dreams Come True."
+      ],
+      "etiquetas": [
+        "games"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(character)",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personagens-superman",
+      "categoria": "pessoa",
+      "resposta": "Superman",
+      "dicas": [
+        "A cidade onde moro pegou o nome de um filme mudo alemão de 1927.",
+        "Antes de ser herói, meu nome apareceu num conto do mesmo autor em que o personagem era um vilão.",
+        "Fui criado por um casal de fazendeiros no Kansas.",
+        "Trabalho como jornalista num grande jornal.",
+        "Meu visual de atleta lembrava os homens fortes de circo que meu desenhista admirava na infância.",
+        "É o sol amarelo da Terra que me dá poderes.",
+        "Nicolas Cage gostava tanto de mim que deu ao filho o meu nome de nascimento.",
+        "Vim para a Terra ainda bebê, numa pequena nave, antes de meu planeta ser destruído.",
+        "Minha fraqueza mais famosa estreou num seriado de rádio, em 1943.",
+        "Nas primeiras aventuras eu não voava: dava saltos enormes.",
+        "Meus dois criadores, colegas de escola, receberam 130 dólares pela minha estreia.",
+        "Meu lado repórter foi inspirado no comediante Harold Lloyd, com seus óculos.",
+        "Cansado das recusas, meu desenhista chegou a queimar um gibi meu, e só sobrou a capa.",
+        "Um exemplar do gibi em que estreei foi vendido em 2014 por mais de 3 milhões de dólares.",
+        "Nas primeiras histórias, o jornal onde eu trabalhava tinha outro nome: Estrela Diária.",
+        "Para me interpretar, o ator ganhou músculos treinando com o homem que vestiu a armadura de Darth Vader.",
+        "Sou apaixonado por uma colega de redação.",
+        "Consigo voar mais rápido que o som.",
+        "Nos anos 1940, o mesmo ator, Bud Collyer, fez minha voz no rádio e nos desenhos.",
+        "No filme de 1978, Marlon Brando fez o papel do meu pai biológico."
+      ],
+      "etiquetas": [
+        "quadrinhos",
+        "cinema"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Superman",
+          "dicas": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            10,
+            11,
+            12,
+            13,
+            15,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Nicolas_Cage",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Kryptonite",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Action_Comics_1",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Christopher_Reeve",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Superman_(1978_film)",
+          "dicas": [
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personagens-tarzan",
+      "categoria": "pessoa",
+      "resposta": "Tarzan",
+      "dicas": [
+        "Uma comunidade de Los Angeles tem nome tirado do meu: o autor era dono da fazenda que havia ali.",
+        "Meu filho se chama Jack, e entre os macacos ganha o nome de Korak.",
+        "Sou dono de um grito famosíssimo.",
+        "Fui criado na selva africana por grandes macacos.",
+        "Rudyard Kipling dizia que meu autor me escreveu para ver até onde um livro ruim podia chegar.",
+        "No desenho da Disney, meus movimentos nas árvores se inspiraram no skatista Tony Hawk.",
+        "Aprendo línguas em poucos dias: entre elas francês, árabe e latim.",
+        "No meu dia a dia na selva, costumo vestir só uma tanga.",
+        "A canção do meu desenho da Disney rendeu um Oscar a Phil Collins.",
+        "Antes do nome que me consagrou, meu autor pensou em me chamar de “Zantar”.",
+        "Meu companheiro nos filmes antigos é um chimpanzé.",
+        "Balanço em cipós para me deslocar com velocidade.",
+        "Tenho título de nobreza: sou Visconde de Greystoke.",
+        "Estreei em 1912 nas páginas de uma revista, antes de virar livro.",
+        "Meu primeiro ator adulto no cinema foi Elmo Lincoln, em 1918.",
+        "Nos filmes antigos, eu falava um inglês quebrado, bem diferente do aristocrata dos livros.",
+        "O som do meu grito, que é marca registrada, soa igual se tocado de trás para frente, em alguns filmes.",
+        "Quem me viveu em doze filmes foi um campeão olímpico de natação.",
+        "Na língua dos grandes primatas que me criaram, meu nome quer dizer “pele branca”.",
+        "Meu grande amor é uma americana chamada Jane."
+      ],
+      "etiquetas": [
+        "literatura",
+        "cinema"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tarzan",
+          "dicas": [
+            1,
+            2,
+            4,
+            5,
+            7,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Tarzan_yell",
+          "dicas": [
+            3,
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Tarzan_(1999_film)",
+          "dicas": [
+            6,
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personagens-thor",
+      "categoria": "pessoa",
+      "resposta": "Thor",
+      "dicas": [
+        "Nos gibis, minha namorada Jane Foster chegou a pegar a minha arma e assumir o meu posto.",
+        "Nos gibis, meu jeito de falar foi inspirado na Bíblia do rei Jaime e em Shakespeare.",
+        "Numa viagem à Escandinávia, achei uma bengala que se transformava na minha arma.",
+        "Daniel Craig recebeu o convite para me viver no cinema e recusou por causa de 007.",
+        "Para viver entre os mortais, já usei o nome Sigurd Jarlson e trabalhei na construção civil.",
+        "Em inglês, a quinta-feira deve o nome ao deus que me inspirou.",
+        "Estreei em 1962 numa revista que antes só publicava histórias de monstros.",
+        "Os Vingadores se juntaram pela primeira vez para enfrentar uma armação do meu irmão.",
+        "Minha primeira vez em carne e osso, que se saiba, foi num telefilme do Hulk, em 1988.",
+        "Um alienígena chamado Bill Raio Beta provou ser tão digno quanto eu.",
+        "Uma arma encantada me dá o poder de voar.",
+        "Meu desenhista quis me aposentar e criar outros deuses no lugar; a ideia acabou indo parar na DC.",
+        "O ator que faz meu irmão no cinema tinha feito teste para o meu papel.",
+        "Meu pai me exilou na Terra, sem memória, por me achar arrogante demais.",
+        "Fui criado porque o roteirista queria um herói ainda mais forte que o Hulk e o Quarteto Fantástico.",
+        "Já ergui uma nova versão do meu reino, flutuando sobre o estado de Oklahoma.",
+        "Para meu primeiro filme solo, o ator ganhou 9 quilos comendo sem parar.",
+        "No cinema, sou vivido pelo australiano Chris Hemsworth.",
+        "No filme de 2022, termino adotando uma menina chamada Love.",
+        "Na minha estreia nos gibis, eu era o outro lado de um cirurgião chamado Donald Blake."
+      ],
+      "etiquetas": [
+        "quadrinhos",
+        "cinema"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Thor_(Marvel_Comics)",
+          "dicas": [
+            1,
+            2,
+            3,
+            5,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            14,
+            15,
+            16,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Thor_(film)",
+          "dicas": [
+            4,
+            13,
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Thor",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Chris_Hemsworth",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Thor:_Love_and_Thunder",
+          "dicas": [
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personagens-wolverine",
+      "categoria": "pessoa",
+      "resposta": "Wolverine",
+      "dicas": [
+        "Não me lembro direito do meu próprio passado.",
+        "Numa minissérie dos anos 1980, fui ligado à cultura japonesa como um samurai sem mestre.",
+        "Meu primeiro grande momento fora dos gibis foi num desenho animado dos anos 1990.",
+        "Meu nome civil foi inspirado na montanha mais alta do Canadá, logo para o sujeito mais baixo do grupo.",
+        "No começo, o ator escalado para me viver teve que sair por causa de Missão: Impossível 2.",
+        "Meu bordão diz que sou o melhor no que faço, mas que o que faço não é nada bonito.",
+        "Um dos meus visuais e modos foi influenciado pelos papéis durões de Clint Eastwood.",
+        "Gostei de Jean Grey, mas me afastei em respeito ao casamento dela.",
+        "Russell Crowe recusou me viver no cinema e indicou um amigo para o papel.",
+        "Na primeira ideia do meu criador, minhas garras faziam parte das luvas.",
+        "Meu esqueleto é revestido de um metal fictício que não quebra.",
+        "Estreei de relance no último quadrinho de uma revista do Hulk, em 1974.",
+        "Meu arqui-inimigo é o Dentes-de-Sabre, outro mutante que passou pelo mesmo programa que eu.",
+        "O ator que me eternizou só entrou no primeiro filme três semanas depois de começadas as filmagens.",
+        "Me recupero de ferimentos muito mais rápido que qualquer pessoa.",
+        "Garras de metal saem do meio dos meus dedos.",
+        "No Brasil, quem me dublou por anos foi Isaac Bardavid, o mesmo do Esqueleto do He-Man.",
+        "Faço parte de uma equipe de mutantes, os X-Men.",
+        "Nasci porque um chefe da Marvel queria um super-herói canadense.",
+        "Nos gibis, meu nome de batismo é James Howlett."
+      ],
+      "etiquetas": [
+        "quadrinhos",
+        "cinema"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/X-Men_(film)",
+          "dicas": [
+            1,
+            5,
+            9,
+            14,
+            15,
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Wolverine_(character)",
+          "dicas": [
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Isaac_Bardavid",
+          "dicas": [
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personagens-yoda",
+      "categoria": "pessoa",
+      "resposta": "Yoda",
+      "dicas": [
+        "O criador dos Muppets foi chamado para me manipular, mas estava ocupado e indicou um colega.",
+        "Quem fez meu rosto se inspirou em si mesmo e em Albert Einstein.",
+        "Fui mestre de Luke Skywalker.",
+        "Nunca deram um nome à minha espécie, porque meu criador quis manter o mistério.",
+        "Apareci pela primeira vez no filme de 1980, o segundo de uma famosa saga espacial.",
+        "Um dos meus feitos mais lembrados é levantar uma nave do pântano só com a mente.",
+        "Vivi até os 900 anos.",
+        "Nas cenas em que vou montado nas costas do meu aprendiz, sou um boneco controlado por rádio.",
+        "Meu visual foi descrito como uma mistura de duende irlandês, troll e gnomo.",
+        "Vivo sozinho num planeta pantanoso chamado Dagobah.",
+        "Ganhei o meu jeito de falar porque o criador achou que isso seria mais marcante do que um sotaque.",
+        "Falo com as frases de trás para frente.",
+        "Meu nome foi escolhido porque o criador me imaginava como um pequeno Dalai Lama.",
+        "Quem me dá voz e movimentos também manipulava a Miss Piggy.",
+        "Sou pequeno, verde e muito velho.",
+        "Nos primeiros filmes eu era um boneco; depois, em alguns, virei computação gráfica.",
+        "Antes de ensinar meu aluno mais famoso, fui o mentor de Obi-Wan Kenobi.",
+        "Antes de optar pelo boneco, a equipe pensou em vestir um macaco com a minha fantasia.",
+        "Numa ideia inicial, eu era uma criaturinha parecida com um sapo.",
+        "Em 2019, uma série apresentou um bebê da minha espécie que virou febre na internet."
+      ],
+      "etiquetas": [
+        "cinema"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yoda",
+          "dicas": [
+            1,
+            2,
+            3,
+            5,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Grogu",
+          "dicas": [
+            4,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_V_%E2%80%93_The_Empire_Strikes_Back",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Frank_Oz",
+          "dicas": [
+            14
+          ]
+        }
+      ]
+    }
+  ]
+}
