@@ -18,10 +18,12 @@ export const ACOES: Acao[] = [
 export function sortearAcoes(quantidade: number): Record<number, number> {
   const posicoes = Array.from({ length: 20 }, (_, i) => i)
   embaralhar(posicoes)
+  // Cada ação aparece no máximo uma vez por carta.
+  const acoes = embaralhar(ACOES.map((_, i) => i))
   const resultado: Record<number, number> = {}
-  for (const posicao of posicoes.slice(0, quantidade)) {
-    resultado[posicao] = Math.floor(Math.random() * ACOES.length)
-  }
+  posicoes.slice(0, Math.min(quantidade, acoes.length)).forEach((posicao, i) => {
+    resultado[posicao] = acoes[i]
+  })
   return resultado
 }
 
