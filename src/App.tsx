@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useState, type ReactNode } from 'react'
-import { CircleHelp, Moon, RotateCcw, Shuffle, SlidersHorizontal, Sun } from 'lucide-react'
+import { CircleHelp, LayoutList, Moon, RotateCcw, Shuffle, SlidersHorizontal, Sun } from 'lucide-react'
 import { CartaView } from '@/components/carta-view'
+import { ListaCartas, type Desativadas } from '@/components/lista-cartas'
 import { Button } from '@/components/ui/button'
 import { Label } from '@/components/ui/label'
 import {
@@ -23,9 +24,13 @@ import { cn } from '@/lib/utils'
 interface Config {
   acoesAtivas: boolean
   quantidadeAcoes: number
+  /** Quem lê costuma querer ver a resposta: a escolha vale para as próximas cartas. */
+  mostrarResposta?: boolean
 }
 
-const CONFIG_PADRAO: Config = { acoesAtivas: true, quantidadeAcoes: 3 }
+const CONFIG_PADRAO: Config = { acoesAtivas: true, quantidadeAcoes: 3, mostrarResposta: false }
+
+type Modo = 'sortear' | 'cartas'
 
 export default function App() {
   const [indice, setIndice] = useState<Indice | null>(null)
@@ -38,6 +43,8 @@ export default function App() {
   const [config, setConfig] = useGuardado<Config>('vd:config', CONFIG_PADRAO)
   const [sorteadas, setSorteadas] = useGuardado<string[]>('vd:sorteadas', [])
   const [rodada, setRodada] = useGuardado<Rodada | null>('vd:rodada', null)
+  const [desativadas, setDesativadas] = useGuardado<Desativadas>('vd:desativadas', {})
+  const [modo, setModo] = useGuardado<Modo>('vd:modo', 'sortear')
   const [escuro, setEscuro] = useGuardado<boolean>(
     'vd:escuro',
     window.matchMedia('(prefers-color-scheme: dark)').matches,
@@ -69,14 +76,15 @@ export default function App() {
     [indice, temasDesligados],
   )
 
-  const totalNoFiltro = useMemo(
-    () =>
-      temasAtivos.reduce(
-        (soma, tema) => soma + categorias.reduce((s, c) => s + (tema.porCategoria[c] ?? 0), 0),
-        0,
-      ),
-    [temasAtivos, categorias],
-  )
+  const totalNoFiltro = useMemo(() => {
+    const total = temasAtivos.reduce(
+      (soma, tema) => soma + categorias.reduce((s, c) => s + (tema.porCategoria[c] ?? 0), 0),
+      0,
+    )
+    const ids = new Set(temasAtivos.map((t) => t.id))
+    const fora = Object.values(desativadas).filter((d) => ids.has(d.t) && categorias.includes(d.c)).length
+    return total - fora
+  }, [temasAtivos, categorias, desativadas])
 
   const sortear = useCallback(async () => {
     if (!indice) return
@@ -91,7 +99,10 @@ export default function App() {
       const jaSaiu = new Set(sorteadas)
       const monte = listas
         .flat()
-        .filter(({ carta }) => categorias.includes(carta.categoria) && !jaSaiu.has(carta.id))
+        .filter(
+          ({ carta }) =>
+            categorias.includes(carta.categoria) && !jaSaiu.has(carta.id) && !(carta.id in desativadas),
+        )
       if (monte.length === 0) {
         setAcabou(true)
         return
@@ -105,21 +116,32 @@ export default function App() {
         temaId,
         acoes: config.acoesAtivas ? sortearAcoes(config.quantidadeAcoes) : {},
         lidas: [],
-        respostaVisivel: false,
+        respostaVisivel: config.mostrarResposta ?? false,
       })
-      window.scrollTo({ top: 0, behavior: 'smooth' })
+      const reduzir = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+      window.scrollTo({ top: 0, behavior: reduzir ? 'auto' : 'smooth' })
     } catch (e) {
       setErro((e as Error).message)
     } finally {
       setCarregando(false)
     }
-  }, [indice, temasAtivos, sorteadas, categorias, config, setSorteadas, setRodada])
+  }, [indice, temasAtivos, sorteadas, categorias, desativadas, config, setSorteadas, setRodada])
 
   const zerar = () => {
     if (!window.confirm('Zerar as cartas já sorteadas? Todas voltam para o monte.')) return
     setSorteadas([])
     setAcabou(false)
   }
+
+  const mudarDesativadas = (itens: { carta: Carta; temaId: string }[], ativa: boolean) =>
+    setDesativadas((atual) => {
+      const novo = { ...atual }
+      for (const { carta, temaId } of itens) {
+        if (ativa) delete novo[carta.id]
+        else novo[carta.id] = { t: temaId, c: carta.categoria }
+      }
+      return novo
+    })
 
   const alternarCategoria = (categoria: Categoria, ligada: boolean) =>
     setCategorias((atual) =>
@@ -137,22 +159,22 @@ export default function App() {
   const lidas = rodada?.lidas.length ?? 0
 
   return (
-    <div className="mx-auto flex min-h-dvh max-w-3xl flex-col px-4 pb-28 sm:px-6">
+    <div className={cn('mx-auto flex min-h-dvh max-w-3xl flex-col px-4 sm:px-6', modo === 'sortear' ? 'pb-28' : 'pb-10')}>
       <header className="flex items-center justify-between gap-2 py-4">
-        <div className="flex items-center gap-2.5">
-          <span className="flex size-10 items-center justify-center rounded-xl bg-primary font-display text-lg font-bold text-primary-foreground shadow-sm">
+        <div className="flex min-w-0 items-center gap-2.5">
+          <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-primary font-display text-lg font-bold text-primary-foreground shadow-sm">
             20
           </span>
-          <div className="leading-tight">
+          <div className="min-w-0 leading-tight">
             <h1 className="font-display text-xl font-semibold">Vinte Dicas</h1>
             {indice && (
-              <p className="text-xs text-muted-foreground">
+              <p className="truncate text-xs text-muted-foreground">
                 {sorteadas.length} de {indice.total} cartas já saíram
               </p>
             )}
           </div>
         </div>
-        <div className="flex items-center gap-1">
+        <div className="flex shrink-0 items-center gap-1">
           <ComoJogar />
           <Button
             variant="ghost"
@@ -266,14 +288,41 @@ export default function App() {
         </div>
       </header>
 
+      <nav className="mb-4 grid grid-cols-2 rounded-xl border bg-card p-1" aria-label="Modo">
+        {(
+          [
+            ['sortear', 'Sortear', Shuffle],
+            ['cartas', 'Cartas', LayoutList],
+          ] as const
+        ).map(([valor, nome, Icone]) => (
+          <button
+            key={valor}
+            type="button"
+            aria-current={modo === valor ? 'page' : undefined}
+            onClick={() => setModo(valor)}
+            className={cn(
+              'flex cursor-pointer items-center justify-center gap-2 rounded-lg py-2 text-sm font-medium transition-colors focus-visible:ring-[3px] focus-visible:ring-ring/50 focus-visible:outline-none',
+              modo === valor
+                ? 'bg-primary text-primary-foreground shadow-sm'
+                : 'text-muted-foreground hover:text-foreground',
+            )}
+          >
+            <Icone className="size-4" aria-hidden />
+            {nome}
+          </button>
+        ))}
+      </nav>
+
       <main className="flex flex-1 flex-col gap-4">
         {erro && (
           <p className="rounded-lg border border-destructive/40 bg-destructive/10 px-4 py-3 text-sm">{erro}</p>
         )}
 
-        {acabou ? (
+        {modo === 'cartas' ? (
+          indice && <ListaCartas indice={indice} desativadas={desativadas} onMudar={mudarDesativadas} />
+        ) : acabou ? (
           <Aviso titulo="O monte acabou">
-            Todas as cartas desses filtros já saíram. Zere as sorteadas ou ligue mais temas nos filtros.
+            Todas as cartas desses filtros já saíram ou estão desativadas. Zere as sorteadas, ligue mais temas nos filtros ou reative cartas no modo Cartas.
             <Button variant="outline" className="mt-4" onClick={zerar}>
               <RotateCcw />
               Zerar sorteadas
@@ -284,7 +333,11 @@ export default function App() {
             carta={cartaAtual}
             rodada={rodada}
             nomeTema={nomeTema}
-            onAlternarResposta={() => setRodada({ ...rodada, respostaVisivel: !rodada.respostaVisivel })}
+            onAlternarResposta={() => {
+              const respostaVisivel = !rodada.respostaVisivel
+              setRodada({ ...rodada, respostaVisivel })
+              setConfig({ ...config, mostrarResposta: respostaVisivel })
+            }}
             onAlternarLida={(posicao) =>
               setRodada({
                 ...rodada,
@@ -302,8 +355,9 @@ export default function App() {
         )}
       </main>
 
+      {modo === 'sortear' && (
       <footer className="fixed inset-x-0 bottom-0 border-t bg-background/90 backdrop-blur">
-        <div className="mx-auto flex max-w-3xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
+        <div className="mx-auto flex max-w-3xl items-center justify-between gap-3 px-4 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:px-6">
           <p className="text-sm text-muted-foreground tabular-nums">
             {rodada && cartaAtual ? `${lidas} de 20 dicas lidas` : `${totalNoFiltro} cartas no monte`}
           </p>
@@ -313,6 +367,7 @@ export default function App() {
           </Button>
         </div>
       </footer>
+      )}
     </div>
   )
 }
@@ -345,6 +400,8 @@ function ComoJogar() {
           <li>As casas amarelas são ações para o tabuleiro, como perder a vez ou andar casas.</li>
           <li>Quem acertar a resposta anda no tabuleiro pelas regras do seu jogo.</li>
           <li>Cartas que já saíram não se repetem neste aparelho até você zerar nos filtros.</li>
+          <li>No modo Cartas você pesquisa todas as cartas e desativa as que não quer no sorteio.</li>
+          <li>Se você deixar a resposta à mostra, as próximas cartas já vêm com ela aparecendo.</li>
         </ol>
       </SheetContent>
     </Sheet>

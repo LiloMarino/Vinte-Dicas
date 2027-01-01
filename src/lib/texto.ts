@@ -1,0 +1,4 @@
+/** Minúsculas e sem acento, para a busca achar "historia" em "História". */
+export function normalizar(texto: string): string {
+  return texto.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+}
