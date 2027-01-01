@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "total": 123,
+  "total": 163,
   "temas": [
     {
       "id": "brasil",
@@ -48,6 +48,18 @@
         "coisa": 6,
         "lugar": 3,
         "ano": 3
+      }
+    },
+    {
+      "id": "filmes-e-series",
+      "nome": "Filmes e séries",
+      "arquivo": "temas/filmes-e-series.json",
+      "total": 40,
+      "porCategoria": {
+        "pessoa": 0,
+        "coisa": 40,
+        "lugar": 0,
+        "ano": 0
       }
     },
     {
