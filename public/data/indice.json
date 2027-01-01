@@ -1,7 +1,19 @@
 {
   "versao": 1,
-  "total": 260,
+  "total": 318,
   "temas": [
+    {
+      "id": "anos",
+      "nome": "Anos",
+      "arquivo": "temas/anos.json",
+      "total": 58,
+      "porCategoria": {
+        "pessoa": 0,
+        "coisa": 0,
+        "lugar": 0,
+        "ano": 58
+      }
+    },
     {
       "id": "brasil",
       "nome": "Brasil",
