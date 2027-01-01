@@ -1,0 +1,78 @@
+{
+  "versao": 1,
+  "total": 120,
+  "temas": [
+    {
+      "id": "brasil",
+      "nome": "Brasil",
+      "arquivo": "temas/brasil.json",
+      "total": 20,
+      "porCategoria": {
+        "pessoa": 6,
+        "coisa": 7,
+        "lugar": 6,
+        "ano": 1
+      }
+    },
+    {
+      "id": "ciencia",
+      "nome": "Ciência e tecnologia",
+      "arquivo": "temas/ciencia.json",
+      "total": 20,
+      "porCategoria": {
+        "pessoa": 6,
+        "coisa": 9,
+        "lugar": 2,
+        "ano": 3
+      }
+    },
+    {
+      "id": "cultura-pop",
+      "nome": "Cultura pop",
+      "arquivo": "temas/cultura-pop.json",
+      "total": 20,
+      "porCategoria": {
+        "pessoa": 7,
+        "coisa": 7,
+        "lugar": 3,
+        "ano": 3
+      }
+    },
+    {
+      "id": "esporte",
+      "nome": "Esporte",
+      "arquivo": "temas/esporte.json",
+      "total": 20,
+      "porCategoria": {
+        "pessoa": 8,
+        "coisa": 6,
+        "lugar": 3,
+        "ano": 3
+      }
+    },
+    {
+      "id": "geografia",
+      "nome": "Geografia",
+      "arquivo": "temas/geografia.json",
+      "total": 20,
+      "porCategoria": {
+        "pessoa": 3,
+        "coisa": 5,
+        "lugar": 12,
+        "ano": 0
+      }
+    },
+    {
+      "id": "historia",
+      "nome": "História",
+      "arquivo": "temas/historia.json",
+      "total": 20,
+      "porCategoria": {
+        "pessoa": 7,
+        "coisa": 4,
+        "lugar": 4,
+        "ano": 5
+      }
+    }
+  ]
+}
