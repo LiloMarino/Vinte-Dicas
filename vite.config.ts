@@ -5,7 +5,8 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/vinte-dicas/',
+  // Relativo: funciona com qualquer nome do repo (o Pages diferencia maiúsculas).
+  base: './',
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: { '@': path.resolve(__dirname, './src') },
