@@ -3,6 +3,453 @@
   "nome": "Anos",
   "cartas": [
     {
+      "id": "anos-1492",
+      "categoria": "ano",
+      "resposta": "1492",
+      "dicas": [
+        "Neste ano, morreu Elizabeth Woodville, a plebeia que se casou em segredo e virou rainha da Inglaterra.",
+        "Neste ano, Antonio de Nebrija publicou a primeira gramática da língua castelhana.",
+        "Neste ano, em Cuba, marinheiros espanhóis viram pela primeira vez os nativos fumando.",
+        "Neste ano, um 12 de outubro virou data lembrada em toda a América.",
+        "Neste ano, operários acharam em Roma, atrás de um tijolo, uma suposta relíquia da placa da cruz de Jesus.",
+        "Neste ano, Colombo chegou a Cuba e, no começo, achou que podia ser o Japão.",
+        "Neste ano, um meteorito caiu num trigal da Alsácia e o futuro imperador mandou pendurá-lo numa igreja.",
+        "Neste ano, um sultão otomano mandou sua marinha buscar judeus expulsos da Espanha.",
+        "Neste ano, o cardeal Rodrigo Bórgia virou o papa Alexandre VI.",
+        "Neste ano, em alto-mar, Colombo notou que a agulha da bússola não apontava mais para a Estrela Polar.",
+        "Neste ano, o rei da Inglaterra e o da França assinaram a paz na cidade de Étaples.",
+        "Neste ano, um contrato prometeu a Colombo o título de almirante e um décimo das riquezas que obtivesse.",
+        "Neste ano, segundo parte dos historiadores, terminou a Idade Média.",
+        "Neste ano, ficou pronto em Nuremberg o globo terrestre mais antigo que sobreviveu, ainda sem a América.",
+        "Neste ano, morreu em Florença o governante chamado de Lourenço, o Magnífico.",
+        "Neste ano, muitos russos esperavam o fim do mundo, e os calendários deles nem iam além dali.",
+        "Neste ano, morreu Piero della Francesca, pintor italiano que também era matemático.",
+        "Neste ano, os reis católicos da Espanha tomaram Granada, o último reino muçulmano da região.",
+        "Neste ano, a Espanha assinou o decreto que expulsava os judeus que não se convertessem.",
+        "Neste ano, a nau Santa Maria encalhou no dia de Natal e foi abandonada."
+      ],
+      "etiquetas": [
+        "espanha",
+        "grandes navegações",
+        "américa"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Elizabeth_Woodville",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1492",
+          "dicas": [
+            2,
+            4,
+            5,
+            9,
+            11,
+            15,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Rodrigo_de_Jerez",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cristóvão_Colombo",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ensisheim_meteorite",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bayezid_II",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Voyages_of_Christopher_Columbus",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Capitulations_of_Santa_Fe",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Idade_Média",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Erdapfel",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Byzantine_calendar",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Piero_della_Francesca",
+          "dicas": [
+            17
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          1,
+          8,
+          11,
+          12,
+          15
+        ],
+        "guerra": [
+          18
+        ],
+        "ciencia": [
+          10,
+          14
+        ],
+        "letras": [
+          2,
+          17
+        ],
+        "sociedade": [
+          3,
+          5,
+          9,
+          13,
+          16,
+          19
+        ],
+        "natureza": [
+          4,
+          6,
+          7,
+          20
+        ]
+      },
+      "brasil": []
+    },
+    {
+      "id": "anos-1789",
+      "categoria": "ano",
+      "resposta": "1789",
+      "dicas": [
+        "Neste ano, George Washington tomou posse como o primeiro presidente dos Estados Unidos.",
+        "Neste ano, um químico alemão descobriu o urânio e o batizou em homenagem ao planeta Urano.",
+        "Neste ano, Joaquim Silvério dos Reis denunciou uma conspiração em Minas Gerais.",
+        "Neste ano, milhares de mulheres marcharam de Paris a Versalhes por causa do preço do pão.",
+        "Neste ano, o imperador Quang Trung esmagou as tropas chinesas no Vietnã.",
+        "Neste ano, foi impresso em Boston o livro considerado o primeiro romance americano.",
+        "Neste ano, o médico Guillotin propôs aos deputados franceses um jeito de executar que chamou de mais humano.",
+        "Neste ano, em 14 de julho, o povo de Paris invadiu a fortaleza da Bastilha.",
+        "Neste ano, George Washington criou o primeiro Dia de Ação de Graças do governo americano.",
+        "Neste ano, o explorador Alexander Mackenzie chegou ao delta do rio do Canadá que hoje tem o sobrenome dele.",
+        "Neste ano, um africano que comprou a própria liberdade publicou em Londres a história de sua vida.",
+        "Neste ano, foi proclamada a Declaração dos Direitos do Homem e do Cidadão.",
+        "Neste ano, o poeta inglês William Blake imprimiu suas Canções da Inocência.",
+        "Neste ano, Lavoisier publicou um livro que se tornou um marco da química moderna.",
+        "Neste ano, William Herschel descobriu Encélado, uma lua de Saturno, com seu telescópio gigante.",
+        "Neste ano, marinheiros liderados por Fletcher Christian se amotinaram no navio britânico Bounty.",
+        "Neste ano, a Constituição dos Estados Unidos passou a valer.",
+        "Neste ano, um alferes que seria o herói da Inconfidência Mineira foi preso no Rio de Janeiro.",
+        "Neste ano, o filósofo Jeremy Bentham publicou o livro que lançou o utilitarismo.",
+        "Neste ano, condenados ingleses encenaram uma comédia na primeira peça de teatro montada na Austrália."
+      ],
+      "etiquetas": [
+        "frança",
+        "idade moderna",
+        "revolução"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1789",
+          "dicas": [
+            1,
+            4,
+            5,
+            6,
+            7,
+            10,
+            12,
+            14,
+            16,
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Uranium",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tiradentes",
+          "dicas": [
+            3,
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/French_Revolution",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Thanksgiving_(United_States)",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Interesting_Narrative_of_the_Life_of_Olaudah_Equiano",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Songs_of_Innocence_and_of_Experience",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Enceladus",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Jeremy_Bentham",
+          "dicas": [
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Recruiting_Officer",
+          "dicas": [
+            20
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          1,
+          3,
+          8,
+          12,
+          17,
+          18
+        ],
+        "guerra": [
+          5
+        ],
+        "ciencia": [
+          2,
+          14,
+          15
+        ],
+        "letras": [
+          6,
+          11,
+          13,
+          19,
+          20
+        ],
+        "sociedade": [
+          4,
+          7,
+          9
+        ],
+        "natureza": [
+          10,
+          16
+        ]
+      },
+      "brasil": [
+        3,
+        18
+      ]
+    },
+    {
+      "id": "anos-1822",
+      "categoria": "ano",
+      "resposta": "1822",
+      "dicas": [
+        "Neste ano, a Grécia, em plena guerra contra os otomanos, adotou uma constituição em Epidauro.",
+        "Neste ano, Schubert começou a compor a famosa sinfonia que deixou inacabada.",
+        "Neste ano, um médico inglês apresentou os dentes fósseis do iguanodonte, um dos primeiros dinossauros.",
+        "Neste ano, nasceu o francês Louis Pasteur, que deu nome à pasteurização.",
+        "Neste ano, um 9 de janeiro entrou para a história do Brasil como o Dia do Fico.",
+        "Neste ano, Charles Babbage propôs uma máquina de calcular considerada precursora do computador.",
+        "Neste ano, o jornalista Evaristo da Veiga escreveu a letra do que viraria o Hino da Independência.",
+        "Neste ano, a Igreja Católica enfim permitiu imprimir livros defendendo que a Terra gira em torno do Sol.",
+        "Neste ano, negros libertos vindos dos Estados Unidos chegaram à África Ocidental, onde fundaram Monróvia.",
+        "Neste ano, o vulcão Vesúvio entrou em erupção perto de Nápoles.",
+        "Neste ano, Simón Bolívar e San Martín se encontraram em Guayaquil.",
+        "Neste ano, Portugal aprovou a sua primeira Constituição.",
+        "Neste ano, a freira Joana Angélica foi morta em Salvador na luta pela independência.",
+        "Neste ano, Champollion anunciou que tinha decifrado os hieróglifos egípcios.",
+        "Neste ano, a batalha de Pichincha garantiu a independência de Quito.",
+        "Neste ano, um príncipe português foi coroado imperador, em dezembro.",
+        "Neste ano, dona Leopoldina presidiu a reunião que aconselhou o marido a romper com Portugal.",
+        "Neste ano, nasceu Gregor Mendel, o monge considerado pai da genética.",
+        "Neste ano, um decreto criou uma bandeira verde com um losango amarelo e um escudo no meio.",
+        "Neste ano, milhares de gregos foram massacrados por tropas otomanas na ilha de Quios."
+      ],
+      "etiquetas": [
+        "brasil",
+        "brasil império",
+        "independência"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1822",
+          "dicas": [
+            1,
+            6,
+            9,
+            10,
+            11,
+            12,
+            14,
+            15,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Symphony_No._8_(Schubert)",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Iguanodon",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Louis_Pasteur",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Dia_do_Fico",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Hino_da_Independência_do_Brasil",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Dialogue_Concerning_the_Two_Chief_World_Systems",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Joana_Angélica",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Independência_do_Brasil",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Maria_Leopoldina_de_Áustria",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Gregor_Mendel",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bandeira_do_Império_do_Brasil",
+          "dicas": [
+            19
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          1,
+          5,
+          11,
+          12,
+          16,
+          17
+        ],
+        "guerra": [
+          13,
+          15,
+          20
+        ],
+        "ciencia": [
+          3,
+          4,
+          6,
+          14,
+          18
+        ],
+        "musica": [
+          2,
+          7
+        ],
+        "sociedade": [
+          8,
+          9,
+          19
+        ],
+        "natureza": [
+          10
+        ]
+      },
+      "brasil": [
+        5,
+        7,
+        13,
+        16,
+        17,
+        19
+      ]
+    },
+    {
       "id": "anos-1900",
       "categoria": "ano",
       "resposta": "1900",
@@ -2808,6 +3255,191 @@
         10,
         14,
         16
+      ]
+    },
+    {
+      "id": "anos-1914",
+      "categoria": "ano",
+      "resposta": "1914",
+      "dicas": [
+        "Neste ano, James Joyce publicou o livro de contos Dublinenses.",
+        "Neste ano, a primeira-dama Nair de Teffé tocou o maxixe Corta-Jaca no Palácio do Catete e causou escândalo.",
+        "Neste ano, imigrantes italianos fundaram em São Paulo o Palestra Itália, o futuro Palmeiras.",
+        "Neste ano, nasceu o cantor e compositor baiano Dorival Caymmi.",
+        "Neste ano, nasceu Carolina Maria de Jesus, que escreveria Quarto de Despejo.",
+        "Neste ano, foi fundada a entidade que deu origem à CBF, a confederação do futebol brasileiro.",
+        "Neste ano, o cinema conheceu Carlitos, o vagabundo de Charlie Chaplin.",
+        "Neste ano, Venceslau Brás venceu Rui Barbosa e assumiu a presidência do Brasil.",
+        "Neste ano, o presidente Wilson assinou a proclamação do Dia das Mães nos Estados Unidos.",
+        "Neste ano, nasceu em Salvador a freira que se tornaria Santa Dulce dos Pobres.",
+        "Neste ano, soldados britânicos e alemães fizeram uma trégua de Natal por conta própria.",
+        "Neste ano, um arquiduque austríaco e sua esposa foram assassinados em Sarajevo.",
+        "Neste ano, a batalha do rio Marne barrou o avanço do exército alemão sobre a França.",
+        "Neste ano, o Canal do Panamá foi inaugurado.",
+        "Neste ano, a cidade de Cleveland, nos Estados Unidos, ganhou um semáforo elétrico na esquina de uma avenida.",
+        "Neste ano, um ex-presidente americano terminou uma expedição com Rondon por um rio da Amazônia.",
+        "Neste ano, a pomba-passageira foi extinta: a última delas, chamada Martha, vivia num zoológico.",
+        "Neste ano, a seleção brasileira de futebol fez seu primeiro jogo, contra um time inglês.",
+        "Neste ano, começou a expedição de Shackleton à Antártida, que ficaria famosa pelo navio Endurance.",
+        "Neste ano, Tarzan, que já tinha saído numa revista, virou livro."
+      ],
+      "etiquetas": [
+        "século 20",
+        "primeira guerra",
+        "europa"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dubliners",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Nair_de_Teffé",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Sociedade_Esportiva_Palmeiras",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Dorival_Caymmi",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Carolina_Maria_de_Jesus",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1914",
+          "dicas": [
+            6,
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Tramp",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Venceslau_Brás",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mother's_Day_(United_States)",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Irmã_Dulce",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Traffic_light",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Expedição_Científica_Rondon-Roosevelt",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Martha_(passenger_pigeon)",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Seleção_Brasileira_de_Futebol",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition",
+          "dicas": [
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Tarzan_of_the_Apes",
+          "dicas": [
+            20
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          8,
+          12
+        ],
+        "guerra": [
+          11,
+          13
+        ],
+        "ciencia": [
+          15
+        ],
+        "musica": [
+          2,
+          4
+        ],
+        "telas": [
+          7
+        ],
+        "letras": [
+          1,
+          5,
+          20
+        ],
+        "esporte": [
+          3,
+          6,
+          18
+        ],
+        "sociedade": [
+          9,
+          10,
+          14
+        ],
+        "natureza": [
+          16,
+          17,
+          19
+        ]
+      },
+      "brasil": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        10,
+        16,
+        18
       ]
     },
     {
@@ -8817,6 +9449,181 @@
       ]
     },
     {
+      "id": "anos-1945",
+      "categoria": "ano",
+      "resposta": "1945",
+      "dicas": [
+        "Neste ano, a escritora Astrid Lindgren publicou o primeiro livro de Píppi Meialonga.",
+        "Neste ano, começou em Nuremberg o julgamento de líderes nazistas.",
+        "Neste ano, nasceu em Porto Alegre a cantora Elis Regina.",
+        "Neste ano, o maestro Villa-Lobos fundou a Academia Brasileira de Música.",
+        "Neste ano, o general Eurico Dutra venceu o brigadeiro Eduardo Gomes e foi eleito presidente do Brasil.",
+        "Neste ano, a Carta das Nações Unidas foi assinada em São Francisco.",
+        "Neste ano, George Orwell publicou A Revolução dos Bichos.",
+        "Neste ano, depois de várias tentativas frustradas, os pracinhas brasileiros tomaram Monte Castelo.",
+        "Neste ano, a mola maluca foi posta para descer uma rampa numa loja da Filadélfia e virou sucesso.",
+        "Neste ano, um cruzador da Marinha do Brasil afundou após uma explosão, com mais de 300 mortos.",
+        "Neste ano, nasceu na Jamaica o cantor de reggae Bob Marley.",
+        "Neste ano, Alexander Fleming ganhou o Nobel de Medicina.",
+        "Neste ano, os Estados Unidos lançaram uma bomba atômica sobre a cidade de Hiroshima.",
+        "Neste ano, caiu o Estado Novo: Getúlio Vargas deixou o poder sob ameaça de golpe militar.",
+        "Neste ano, a chilena Gabriela Mistral se tornou a primeira latino-americana a ganhar o Nobel de Literatura.",
+        "Neste ano, Carmen Miranda chegou a ser a mulher mais bem paga dos Estados Unidos.",
+        "Neste ano, um engenheiro americano descobriu por acaso que micro-ondas de alta potência esquentavam comida.",
+        "Neste ano, Ho Chi Minh leu a declaração de independência do Vietnã.",
+        "Neste ano, a Coreia ficou dividida: os soviéticos controlando o norte e os americanos, o sul.",
+        "Neste ano, morreu em São Paulo Mário de Andrade, o autor de Macunaíma."
+      ],
+      "etiquetas": [
+        "século 20",
+        "segunda guerra",
+        "brasil"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pippi_Longstocking",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1945",
+          "dicas": [
+            2,
+            6,
+            10,
+            13,
+            18,
+            19
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Elis_Regina",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Academia_Brasileira_de_Música",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Eurico_Gaspar_Dutra",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Animal_Farm",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Batalha_de_Monte_Castello",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Slinky",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bob_Marley",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Alexander_Fleming",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Getúlio_Vargas",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Gabriela_Mistral",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Carmen_Miranda",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Microwave_oven",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Mário_de_Andrade",
+          "dicas": [
+            20
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          5,
+          6,
+          14,
+          18,
+          19
+        ],
+        "guerra": [
+          2,
+          8,
+          10,
+          13
+        ],
+        "ciencia": [
+          12,
+          17
+        ],
+        "musica": [
+          3,
+          4,
+          11
+        ],
+        "telas": [
+          16
+        ],
+        "letras": [
+          1,
+          7,
+          15,
+          20
+        ],
+        "sociedade": [
+          9
+        ]
+      },
+      "brasil": [
+        3,
+        4,
+        5,
+        8,
+        10,
+        14,
+        16,
+        20
+      ]
+    },
+    {
       "id": "anos-1946",
       "categoria": "ano",
       "resposta": "1946",
@@ -11607,6 +12414,1758 @@
         16,
         18,
         19
+      ]
+    },
+    {
+      "id": "anos-1960",
+      "categoria": "ano",
+      "resposta": "1960",
+      "dicas": [
+        "Neste ano, o maior terremoto já registrado atingiu o Chile.",
+        "Neste ano, uma nova capital do Brasil foi inaugurada no dia de Tiradentes.",
+        "Neste ano, o etíope Abebe Bikila venceu a maratona olímpica correndo descalço.",
+        "Neste ano, a TV Cultura entrou no ar em São Paulo.",
+        "Neste ano, os Beatles começaram a tocar em clubes de Hamburgo, na Alemanha.",
+        "Neste ano, estreou na TV o desenho \"Os Flintstones\".",
+        "Neste ano, o primeiro laser funcionou.",
+        "Neste ano, a brasileira Maria Esther Bueno foi bicampeã de simples no tênis de Wimbledon.",
+        "Neste ano, dezessete países africanos ficaram independentes.",
+        "Neste ano, Carolina Maria de Jesus publicou Quarto de Despejo, o diário de uma favelada.",
+        "Neste ano, nasceu Diego Maradona.",
+        "Neste ano, Jânio Quadros venceu a eleição para presidente.",
+        "Neste ano, as cadelas Belka e Strelka viajaram ao espaço num satélite soviético.",
+        "Neste ano, o Rio de Janeiro virou o estado da Guanabara.",
+        "Neste ano, John Kennedy derrotou Richard Nixon por pequena margem nas eleições americanas.",
+        "Neste ano, Hitchcock lançou \"Psicose\".",
+        "Neste ano, os Estados Unidos anunciaram a aprovação da primeira pílula anticoncepcional.",
+        "Neste ano, dois homens desceram pela primeira vez ao ponto mais fundo dos oceanos.",
+        "Neste ano, agentes israelenses capturaram o nazista Adolf Eichmann na Argentina.",
+        "Neste ano, nasceu Ayrton Senna."
+      ],
+      "etiquetas": [
+        "brasília",
+        "história"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/1960",
+          "dicas": [
+            1,
+            2,
+            11,
+            12,
+            15,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1960",
+          "dicas": [
+            3,
+            6,
+            7,
+            9,
+            13,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/1960_no_Brasil",
+          "dicas": [
+            4,
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Beatles",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Maria_Esther_Bueno",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Quarto_de_Despejo",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Psycho_(1960_film)",
+          "dicas": [
+            16
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          9,
+          12,
+          14,
+          15
+        ],
+        "guerra": [
+          19
+        ],
+        "ciencia": [
+          7,
+          13,
+          17
+        ],
+        "musica": [
+          5
+        ],
+        "telas": [
+          4,
+          6,
+          16
+        ],
+        "letras": [
+          10
+        ],
+        "esporte": [
+          3,
+          8,
+          11,
+          20
+        ],
+        "sociedade": [
+          2
+        ],
+        "natureza": [
+          1,
+          18
+        ]
+      },
+      "brasil": [
+        2,
+        4,
+        8,
+        10,
+        12,
+        14,
+        20
+      ]
+    },
+    {
+      "id": "anos-1969",
+      "categoria": "ano",
+      "resposta": "1969",
+      "dicas": [
+        "Neste ano, um grupo de humoristas ingleses estreou na BBC o programa \"Monty Python\".",
+        "Neste ano, uma batida policial num bar de Nova York deu início à revolta de Stonewall.",
+        "Neste ano, um ser humano pisou na Lua pela primeira vez.",
+        "Neste ano, estreou \"Perdidos na Noite\", que levou o Oscar de melhor filme mesmo proibido para menores nos EUA.",
+        "Neste ano, saiu o disco \"Abbey Road\".",
+        "Neste ano, Charles de Gaulle renunciou depois de perder um referendo.",
+        "Neste ano, depois de presos pela ditadura, Caetano Veloso e Gilberto Gil tiveram de deixar o país.",
+        "Neste ano, aconteceu o festival de Woodstock, nos Estados Unidos.",
+        "Neste ano, começou a circular \"O Pasquim\", semanário que virou símbolo de humor contra a ditadura.",
+        "Neste ano, o Boeing 747 voou pela primeira vez.",
+        "Neste ano, Richard Nixon tomou posse como presidente dos Estados Unidos.",
+        "Neste ano, Pelé marcou seu milésimo gol, no Maracanã.",
+        "Neste ano, o avião supersônico Concorde fez seu primeiro voo.",
+        "Neste ano, Médici tomou posse como presidente do Brasil.",
+        "Neste ano, foi criada a Embraer, tendo Ozires Silva como primeiro presidente.",
+        "Neste ano, os Beatles fizeram a última apresentação ao vivo, num telhado em Londres.",
+        "Neste ano, o jornalista João Saldanha assumiu a seleção, que ganhou o apelido de “feras do Saldanha”.",
+        "Neste ano, estreou o Jornal Nacional.",
+        "Neste ano, guerrilheiros sequestraram o embaixador dos Estados Unidos no Brasil.",
+        "Neste ano, um cachorro medroso chamado Scooby-Doo estreou na TV americana."
+      ],
+      "etiquetas": [
+        "espaço",
+        "anos 1960"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Monty_Python%27s_Flying_Circus",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Stonewall_riots",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Apollo_11",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Midnight_Cowboy",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Abbey_Road",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Charles_de_Gaulle",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Caetano_Veloso",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Woodstock",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/O_Pasquim",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Boeing_747",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Richard_Nixon",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pel%C3%A9",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Concorde",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Em%C3%ADlio_Garrastazu_M%C3%A9dici",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Embraer",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Beatles%27_rooftop_concert",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/João_Saldanha",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Jornal_Nacional",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Charles_Burke_Elbrick",
+          "dicas": [
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Scooby-Doo",
+          "dicas": [
+            20
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          6,
+          11,
+          14,
+          19
+        ],
+        "ciencia": [
+          3,
+          10,
+          13,
+          15
+        ],
+        "musica": [
+          5,
+          7,
+          8,
+          16
+        ],
+        "telas": [
+          1,
+          4,
+          18,
+          20
+        ],
+        "letras": [
+          9
+        ],
+        "esporte": [
+          12,
+          17
+        ],
+        "sociedade": [
+          2
+        ]
+      },
+      "brasil": [
+        7,
+        9,
+        12,
+        14,
+        15,
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "id": "anos-1970",
+      "categoria": "ano",
+      "resposta": "1970",
+      "dicas": [
+        "Neste ano, Paul McCartney anunciou que estava fora dos Beatles.",
+        "Neste ano, estreou na Globo a novela \"Irmãos Coragem\".",
+        "Neste ano, um tanque explodiu na nave Apollo 13, que teve de voltar sem pousar na Lua.",
+        "Neste ano, guerrilheiros sequestraram no Rio de Janeiro o embaixador da Suíça.",
+        "Neste ano, a cantora Janis Joplin morreu aos 27 anos.",
+        "Neste ano, Salvador Allende se tornou presidente do Chile.",
+        "Neste ano, uma sonda pousou em Vênus e transmitiu dados de lá.",
+        "Neste ano, o Egito terminou de construir a grande represa de Assuã.",
+        "Neste ano, o goleiro inglês Gordon Banks fez uma defesa lendária numa cabeçada de Pelé.",
+        "Neste ano, Roberto Carlos lançou a música “Jesus Cristo”.",
+        "Neste ano, o governo criou o PIS, programa que até hoje paga abono a trabalhadores.",
+        "Neste ano, começou a construção da rodovia Transamazônica.",
+        "Neste ano, morreu o general francês Charles de Gaulle.",
+        "Neste ano, o jumbo Boeing 747 começou a levar passageiros.",
+        "Neste ano, o Brasil conquistou o tricampeonato mundial de futebol, no México.",
+        "Neste ano, o filme \"Love Story\" fez muita gente chorar nos cinemas.",
+        "Neste ano, Emerson Fittipaldi venceu sua primeira corrida de Fórmula 1.",
+        "Neste ano, um robô soviético sobre rodas começou a andar na Lua.",
+        "Neste ano, morreu o guitarrista Jimi Hendrix.",
+        "Neste ano, foi comemorado o primeiro Dia da Terra."
+      ],
+      "etiquetas": [
+        "anos 70",
+        "copa do mundo",
+        "futebol"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1970",
+          "dicas": [
+            1,
+            3,
+            5,
+            6,
+            7,
+            8,
+            13,
+            18,
+            19
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Irm%C3%A3os_Coragem",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Giovanni_Bucher",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pelé",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Roberto_Carlos_(álbum_de_1970)",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Programa_de_Integração_Social",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Rodovia_Transamaz%C3%B4nica",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Boeing_747",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/1970",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Love_Story_(1970_film)",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1970_United_States_Grand_Prix",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Earth_Day",
+          "dicas": [
+            20
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          4,
+          6,
+          13
+        ],
+        "ciencia": [
+          3,
+          7,
+          18
+        ],
+        "musica": [
+          1,
+          5,
+          10,
+          19
+        ],
+        "telas": [
+          2,
+          16
+        ],
+        "esporte": [
+          9,
+          15,
+          17
+        ],
+        "sociedade": [
+          8,
+          11,
+          12,
+          14
+        ],
+        "natureza": [
+          20
+        ]
+      },
+      "brasil": [
+        2,
+        4,
+        9,
+        10,
+        11,
+        12,
+        15,
+        17
+      ]
+    },
+    {
+      "id": "anos-1985",
+      "categoria": "ano",
+      "resposta": "1985",
+      "dicas": [
+        "Neste ano, cientistas anunciaram a descoberta do buraco na camada de ozônio sobre a Antártida.",
+        "Neste ano, estreou um filme em que um carro esportivo vira máquina do tempo.",
+        "Neste ano, dois shows gigantes, em Londres e na Filadélfia, arrecadaram dinheiro contra a fome na Etiópia.",
+        "Neste ano, os destroços do Titanic foram finalmente encontrados no fundo do mar.",
+        "Neste ano, São Paulo inaugurou a primeira Delegacia da Mulher.",
+        "Neste ano, um alemão de 17 anos se tornou o campeão mais jovem do torneio masculino de Wimbledon.",
+        "Neste ano, Mikhail Gorbachev assumiu o comando da União Soviética.",
+        "Neste ano, o primeiro Rock in Rio reuniu mais de um milhão de pessoas.",
+        "Neste ano, um vulcão na Colômbia matou mais de vinte mil pessoas, soterrando a cidade de Armero.",
+        "Neste ano, a Coca-Cola mudou a receita e, em menos de três meses, teve de trazer a antiga de volta.",
+        "Neste ano, a Legião Urbana lançou seu primeiro álbum.",
+        "Neste ano, a Microsoft lançou a primeira versão do Windows.",
+        "Neste ano, estreou na Globo a série “Armação Ilimitada”, de aventuras com Kadu Moliterno e André de Biase.",
+        "Neste ano, dezenas de astros gravaram juntos “We Are the World”.",
+        "Neste ano, um terremoto devastou a Cidade do México.",
+        "Neste ano, as tirinhas do garoto Calvin e do tigre Haroldo saíram pela primeira vez.",
+        "Neste ano, estreou uma novela da Globo que a censura tinha barrado dez anos antes.",
+        "Neste ano, Jânio Quadros voltou às urnas e foi eleito prefeito de São Paulo.",
+        "Neste ano, chegou às lojas o primeiro “Super Mario Bros.”.",
+        "Neste ano, o presidente eleito do Brasil adoeceu na véspera da posse e nunca assumiu."
+      ],
+      "etiquetas": [
+        "anos 80",
+        "música",
+        "filme"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1985",
+          "dicas": [
+            1,
+            3,
+            4,
+            7,
+            9,
+            15,
+            19,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Back_to_the_Future",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Delegacia_da_Mulher",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Boris_Becker",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Rock_in_Rio_(1985)",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/New_Coke",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Legião_Urbana_(álbum)",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Windows_1.0",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Armação_Ilimitada",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/We_Are_the_World",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Calvin_and_Hobbes",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Roque_Santeiro",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Eleições_municipais_no_Brasil_em_1985",
+          "dicas": [
+            18
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          7,
+          18,
+          20
+        ],
+        "ciencia": [
+          1,
+          12
+        ],
+        "musica": [
+          3,
+          8,
+          11,
+          14
+        ],
+        "telas": [
+          2,
+          13,
+          17,
+          19
+        ],
+        "letras": [
+          16
+        ],
+        "esporte": [
+          6
+        ],
+        "sociedade": [
+          5,
+          10
+        ],
+        "natureza": [
+          4,
+          9,
+          15
+        ]
+      },
+      "brasil": [
+        5,
+        8,
+        11,
+        13,
+        17,
+        18,
+        20
+      ]
+    },
+    {
+      "id": "anos-1994",
+      "categoria": "ano",
+      "resposta": "1994",
+      "dicas": [
+        "Neste ano, o Green Day lançou o álbum \"Dookie\".",
+        "Neste ano, o Brasil conquistou o tetracampeonato mundial de futebol.",
+        "Neste ano, Tom Jobim morreu em Nova York.",
+        "Neste ano, os pedaços de um cometa se chocaram contra Júpiter.",
+        "Neste ano, o Brasil foi campeão mundial de basquete feminino pela primeira vez.",
+        "Neste ano, o Brasil parou para se despedir de Ayrton Senna.",
+        "Neste ano, a TV Cultura estreou o \"Castelo Rá-Tim-Bum\".",
+        "Neste ano, o real virou a moeda dos brasileiros.",
+        "Neste ano, Fernando Henrique Cardoso venceu a eleição presidencial no primeiro turno.",
+        "Neste ano, morreu Kurt Cobain, o vocalista do Nirvana.",
+        "Neste ano, Jeff Bezos fundou a Amazon.",
+        "Neste ano, Michael Jackson se casou com a filha de Elvis Presley.",
+        "Neste ano, a Sony lançou no Japão o primeiro PlayStation.",
+        "Neste ano, um matemático consertou a prova do último teorema de Fermat, um enigma de séculos.",
+        "Neste ano, Tom Hanks viveu o contador de histórias de \"Forrest Gump\".",
+        "Neste ano, o leãozinho Simba chegou aos cinemas em \"O Rei Leão\".",
+        "Neste ano, Chico Science & Nação Zumbi lançaram seu primeiro álbum, “Da Lama ao Caos”.",
+        "Neste ano, foi lançado o Netscape Navigator, um dos primeiros navegadores famosos da internet.",
+        "Neste ano, foi inaugurado o túnel sob o mar que liga a Inglaterra à França.",
+        "Neste ano, Nelson Mandela tomou posse como presidente da África do Sul."
+      ],
+      "etiquetas": [
+        "anos 90",
+        "filme",
+        "música"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dookie",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_final",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tom_Jobim",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Comet_Shoemaker%E2%80%93Levy_9",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Campeonato_Mundial_de_Basquetebol_Feminino_de_1994",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ayrton_Senna",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Castelo_R%C3%A1-Tim-Bum",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Plano_Real",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/1994",
+          "dicas": [
+            9,
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Kurt_Cobain",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Amazon_(company)",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Lisa_Marie_Presley",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Wiles%27s_proof_of_Fermat%27s_Last_Theorem",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Forrest_Gump",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Lion_King",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Da_Lama_ao_Caos",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Netscape_Navigator",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Channel_Tunnel",
+          "dicas": [
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Nelson_Mandela",
+          "dicas": [
+            20
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          9,
+          20
+        ],
+        "ciencia": [
+          4,
+          14,
+          18
+        ],
+        "musica": [
+          1,
+          3,
+          10,
+          17
+        ],
+        "telas": [
+          7,
+          13,
+          15,
+          16
+        ],
+        "esporte": [
+          2,
+          5,
+          6
+        ],
+        "sociedade": [
+          8,
+          11,
+          12,
+          19
+        ]
+      },
+      "brasil": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        17
+      ]
+    },
+    {
+      "id": "anos-1998",
+      "categoria": "ano",
+      "resposta": "1998",
+      "dicas": [
+        "Neste ano, foi lançado o jogo \"The Legend of Zelda: Ocarina of Time\".",
+        "Neste ano, foi assinado o Acordo da Sexta-Feira Santa, na Irlanda do Norte.",
+        "Neste ano, estreou o filme \"Central do Brasil\".",
+        "Neste ano, Michael Jordan ganhou seu sexto título da NBA.",
+        "Neste ano, o Japão sediou os Jogos Olímpicos de Inverno, em Nagano.",
+        "Neste ano, o Sistema Telebrás foi privatizado.",
+        "Neste ano, Frank Sinatra morreu.",
+        "Neste ano, a França venceu o Brasil por 3 a 0 na final da Copa do Mundo.",
+        "Neste ano, entrou em vigor o Código de Trânsito Brasileiro.",
+        "Neste ano, a Apple lançou o primeiro iMac, de plástico translúcido.",
+        "Neste ano, Fernando Henrique Cardoso foi reeleito presidente.",
+        "Neste ano, os jogos Pokémon Red e Blue chegaram aos Estados Unidos.",
+        "Neste ano, começou a ser montada no espaço a Estação Espacial Internacional.",
+        "Neste ano, o escândalo de Bill Clinton com Monica Lewinsky veio a público.",
+        "Neste ano, o Corinthians foi campeão brasileiro.",
+        "Neste ano, Larry Page e Sergey Brin fundaram o Google.",
+        "Neste ano, José Saramago levou o Nobel de Literatura.",
+        "Neste ano, o Viagra foi aprovado nos Estados Unidos.",
+        "Neste ano, \"Titanic\" ganhou 11 Oscars.",
+        "Neste ano, Tim Maia morreu."
+      ],
+      "etiquetas": [
+        "tecnologia",
+        "anos 1990"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Good_Friday_Agreement",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Central_do_Brasil_(filme)",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1998_NBA_Finals",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1998_Winter_Olympics",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Privatiza%C3%A7%C3%A3o_da_Telebr%C3%A1s",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Frank_Sinatra",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/C%C3%B3digo_de_Tr%C3%A2nsito_Brasileiro",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/IMac_G3",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Elei%C3%A7%C3%A3o_presidencial_no_Brasil_em_1998",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red_and_Blue",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/International_Space_Station",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Clinton%E2%80%93Lewinsky_scandal",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_1998",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Google",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Jos%C3%A9_Saramago",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Sildenafil",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Titanic_(1997_film)",
+          "dicas": [
+            19
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tim_Maia",
+          "dicas": [
+            20
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          2,
+          11,
+          14
+        ],
+        "ciencia": [
+          10,
+          13,
+          16
+        ],
+        "musica": [
+          7,
+          20
+        ],
+        "telas": [
+          1,
+          3,
+          12,
+          19
+        ],
+        "letras": [
+          17
+        ],
+        "esporte": [
+          4,
+          5,
+          8,
+          15
+        ],
+        "sociedade": [
+          6,
+          9,
+          18
+        ]
+      },
+      "brasil": [
+        3,
+        6,
+        8,
+        9,
+        11,
+        15,
+        20
+      ]
+    },
+    {
+      "id": "anos-2001",
+      "categoria": "ano",
+      "resposta": "2001",
+      "dicas": [
+        "Neste ano, um ogro verde fez sua estreia e disputou a Palma de Ouro em Cannes.",
+        "Neste ano, Guga desenhou um coração no saibro ao ser tricampeão de Roland Garros.",
+        "Neste ano, a Apple lançou o primeiro iPod.",
+        "Neste ano, estreou na Globo uma novela com clonagem e romance no Marrocos.",
+        "Neste ano, um empresário americano pagou a própria viagem e virou o primeiro turista espacial.",
+        "Neste ano, a P-36, plataforma gigante da Petrobras, afundou após um acidente.",
+        "Neste ano, o Brasil precisou racionar energia elétrica, na crise que ficou conhecida como apagão.",
+        "Neste ano, entrou no ar uma enciclopédia escrita por voluntários do mundo todo.",
+        "Neste ano, começou o Bolsa Escola federal, que pagava famílias para manter as crianças estudando.",
+        "Neste ano, a Microsoft lançou o Windows XP.",
+        "Neste ano, começaram no cinema as adaptações de “O Senhor dos Anéis”.",
+        "Neste ano, os Estados Unidos sofreram os atentados de 11 de setembro.",
+        "Neste ano, o Rock in Rio voltou ao Rio de Janeiro para sua terceira edição.",
+        "Neste ano, um surto de febre aftosa no Reino Unido levou ao abate de milhões de animais.",
+        "Neste ano, o Talibã explodiu dois Budas gigantes esculpidos num paredão do Afeganistão.",
+        "Neste ano, a gigante de energia americana Enron pediu falência depois de um escândalo de fraude.",
+        "Neste ano, morreu o escritor baiano Jorge Amado, autor de Capitães da Areia.",
+        "Neste ano, morreu George Harrison, guitarrista dos Beatles.",
+        "Neste ano, começaram oficialmente o século 21 e o terceiro milênio.",
+        "Neste ano, Silvio Santos confinou famosos numa casa ao lado da sua."
+      ],
+      "etiquetas": [
+        "anos 2000",
+        "filme",
+        "game"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shrek",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Gustavo_Kuerten",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2001",
+          "dicas": [
+            3,
+            11,
+            12,
+            14
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/O_Clone",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Dennis_Tito",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Plataforma_P-36",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Crise_do_apagão",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Wikipedia",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bolsa_Escola",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Windows_XP",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Rock_in_Rio_III",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Buddhas_of_Bamyan",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Enron_scandal",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Jorge_Amado",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/George_Harrison",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/3rd_millennium",
+          "dicas": [
+            19
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Casa_dos_Artistas",
+          "dicas": [
+            20
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          9
+        ],
+        "guerra": [
+          12,
+          15
+        ],
+        "ciencia": [
+          3,
+          5,
+          8,
+          10
+        ],
+        "musica": [
+          13,
+          18
+        ],
+        "telas": [
+          1,
+          4,
+          11,
+          20
+        ],
+        "letras": [
+          17
+        ],
+        "esporte": [
+          2
+        ],
+        "sociedade": [
+          7,
+          16,
+          19
+        ],
+        "natureza": [
+          6,
+          14
+        ]
+      },
+      "brasil": [
+        2,
+        4,
+        6,
+        7,
+        9,
+        13,
+        17,
+        20
+      ]
+    },
+    {
+      "id": "anos-2007",
+      "categoria": "ano",
+      "resposta": "2007",
+      "dicas": [
+        "Neste ano, começou a TV digital aberta no Brasil, em São Paulo.",
+        "Neste ano, o papa Bento XVI visitou o Brasil e canonizou Frei Galvão.",
+        "Neste ano, saiu o último dos sete livros principais de Harry Potter.",
+        "Neste ano, o sistema Android foi anunciado por um grupo de empresas liderado pelo Google.",
+        "Neste ano, Rihanna lançou o sucesso \"Umbrella\".",
+        "Neste ano, Romênia e Bulgária entraram na União Europeia.",
+        "Neste ano, a Amazon lançou o primeiro Kindle.",
+        "Neste ano, Kimi Räikkönen foi campeão de Fórmula 1 por um ponto.",
+        "Neste ano, Al Gore dividiu o Nobel da Paz com um painel da ONU sobre o clima.",
+        "Neste ano, o Brasil venceu a Argentina por 3 a 0 na final da Copa América.",
+        "Neste ano, Kaká foi eleito o melhor jogador do mundo.",
+        "Neste ano, estourou nos Estados Unidos a crise das hipotecas \"subprime\".",
+        "Neste ano, estreou o filme \"Tropa de Elite\".",
+        "Neste ano, a Apple tirou a palavra \"Computer\" do nome.",
+        "Neste ano, o Brasil foi confirmado como sede da Copa do Mundo de 2014.",
+        "Neste ano, o Cristo Redentor entrou para as Sete Novas Maravilhas do Mundo.",
+        "Neste ano, a Apple lançou o primeiro iPhone.",
+        "Neste ano, um avião da TAM não conseguiu frear na pista de Congonhas.",
+        "Neste ano, Os Simpsons ganharam seu primeiro filme no cinema.",
+        "Neste ano, Nicolas Sarkozy foi eleito presidente da França."
+      ],
+      "etiquetas": [
+        "tecnologia",
+        "anos 2000"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Televis%C3%A3o_digital_no_Brasil",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Frei_Galv%C3%A3o",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Deathly_Hallows",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Android_(operating_system)",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Umbrella_(song)",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2007_enlargement_of_the_European_Union",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Amazon_Kindle",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2007_Formula_One_World_Championship",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Al_Gore",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Kak%C3%A1",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Subprime_mortgage_crisis",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tropa_de_Elite_(filme)",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Apple_Inc.",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/New7Wonders_of_the_World",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Voo_TAM_3054",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Simpsons_Movie",
+          "dicas": [
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2007_French_presidential_election",
+          "dicas": [
+            20
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          6,
+          9,
+          20
+        ],
+        "ciencia": [
+          4,
+          7,
+          17
+        ],
+        "musica": [
+          5
+        ],
+        "telas": [
+          1,
+          13,
+          19
+        ],
+        "letras": [
+          3
+        ],
+        "esporte": [
+          8,
+          10,
+          11,
+          15
+        ],
+        "sociedade": [
+          2,
+          12,
+          14,
+          16
+        ],
+        "natureza": [
+          18
+        ]
+      },
+      "brasil": [
+        1,
+        2,
+        10,
+        11,
+        13,
+        15,
+        16,
+        18
+      ]
+    },
+    {
+      "id": "anos-2014",
+      "categoria": "ano",
+      "resposta": "2014",
+      "dicas": [
+        "Neste ano, o Brasil perdeu por 7 a 1 uma semifinal de Copa do Mundo para a Alemanha.",
+        "Neste ano, o candidato à Presidência Eduardo Campos morreu num acidente de avião.",
+        "Neste ano, um atacante uruguaio mordeu um zagueiro italiano durante a Copa.",
+        "Neste ano, o voo 370 da Malaysia Airlines desapareceu dos radares.",
+        "Neste ano, a África Ocidental viveu o maior surto de Ebola da história.",
+        "Neste ano, a Índia se tornou o primeiro país asiático a colocar uma sonda em Marte.",
+        "Neste ano, Dilma Rousseff foi reeleita presidente em segundo turno.",
+        "Neste ano, a seca em São Paulo levou a Sabesp a buscar o “volume morto” do Sistema Cantareira.",
+        "Neste ano, o carioca Artur Avila foi o primeiro latino-americano a ganhar a Medalha Fields.",
+        "Neste ano, o desafio do balde de gelo tomou conta das redes sociais.",
+        "Neste ano, uma sonda chamada Philae fez o primeiro pouso da história num cometa.",
+        "Neste ano, o mascote de uma Copa tinha um nome que juntava “futebol” e “ecologia”.",
+        "Neste ano, o Brasil sancionou o Marco Civil da Internet.",
+        "Neste ano, os Jogos Olímpicos de Inverno foram em Sochi, na Rússia.",
+        "Neste ano, a Igreja Universal inaugurou em São Paulo o Templo de Salomão.",
+        "Neste ano, a Rússia anexou a Crimeia.",
+        "Neste ano, a Escócia votou em plebiscito e decidiu continuar no Reino Unido.",
+        "Neste ano, uma selfie da apresentadora do Oscar com vários astros virou o tuíte mais retuitado até então.",
+        "Neste ano, morreu o mexicano que criou e viveu o Chaves.",
+        "Neste ano, a jovem paquistanesa Malala Yousafzai ganhou o Nobel da Paz."
+      ],
+      "etiquetas": [
+        "esporte",
+        "mundo"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/2014",
+          "dicas": [
+            2,
+            15,
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Luis_Suárez_(footballer,_born_1987)",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2014",
+          "dicas": [
+            4,
+            5,
+            6,
+            11,
+            14,
+            16,
+            17,
+            20
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Eleição_presidencial_no_Brasil_em_2014",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Sistema_Cantareira",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Artur_Avila",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ice_Bucket_Challenge",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Fuleco",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Marco_Civil_da_Internet",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/86th_Academy_Awards",
+          "dicas": [
+            18
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          2,
+          7,
+          16,
+          17,
+          20
+        ],
+        "ciencia": [
+          5,
+          6,
+          9,
+          11
+        ],
+        "telas": [
+          18,
+          19
+        ],
+        "esporte": [
+          1,
+          3,
+          12,
+          14
+        ],
+        "sociedade": [
+          10,
+          13,
+          15
+        ],
+        "natureza": [
+          4,
+          8
+        ]
+      },
+      "brasil": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        12,
+        13,
+        15
+      ]
+    },
+    {
+      "id": "anos-2016",
+      "categoria": "ano",
+      "resposta": "2016",
+      "dicas": [
+        "Neste ano, a América do Sul recebeu os Jogos Olímpicos pela primeira vez.",
+        "Neste ano, o vazamento dos “Panama Papers” fez o primeiro-ministro da Islândia cair.",
+        "Neste ano, Leonardo DiCaprio finalmente ganhou seu primeiro Oscar.",
+        "Neste ano, um brasileiro saltou 6,03 m com vara, ficou com o ouro olímpico e bateu o recorde dos Jogos.",
+        "Neste ano, o elenco de “Aquarius”, com Sônia Braga, protestou no tapete vermelho de Cannes.",
+        "Neste ano, o jogo Pokémon Go virou febre no mundo todo.",
+        "Neste ano, Madre Teresa de Calcutá foi declarada santa.",
+        "Neste ano, o Senado brasileiro aprovou o impeachment de Dilma Rousseff.",
+        "Neste ano, os britânicos votaram para sair da União Europeia.",
+        "Neste ano, o ator Domingos Montagner morreu afogado no rio São Francisco, durante a novela “Velho Chico”.",
+        "Neste ano, a Organização Mundial da Saúde alertou para o surto do vírus Zika.",
+        "Neste ano, o cantor David Bowie morreu em Nova York, dois dias depois de fazer aniversário.",
+        "Neste ano, o ex-presidente cubano Fidel Castro morreu aos 90 anos.",
+        "Neste ano, o avião que levava a Chapecoense caiu perto de Medellín.",
+        "Neste ano, Donald Trump venceu sua primeira eleição para presidente dos Estados Unidos.",
+        "Neste ano, um cantor e compositor americano, Bob Dylan, ganhou o Nobel de Literatura.",
+        "Neste ano, o Leicester foi campeão inglês quando as apostas pagavam 5.000 para 1.",
+        "Neste ano, Marília Mendonça estourou no país inteiro com a música “Infiel”.",
+        "Neste ano, cientistas anunciaram a primeira detecção das ondas gravitacionais previstas por Einstein.",
+        "Neste ano, o futebol masculino do Brasil ganhou seu primeiro ouro olímpico, nos pênaltis, contra a Alemanha."
+      ],
+      "etiquetas": [
+        "esporte",
+        "mundo",
+        "rio de janeiro"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/2016",
+          "dicas": [
+            1,
+            6,
+            8,
+            9,
+            11,
+            14,
+            15,
+            17
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/2016",
+          "dicas": [
+            2,
+            13,
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/88th_Academy_Awards",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Thiago_Braz",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Aquarius_(filme)",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mother_Teresa",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Domingos_Montagner",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/David_Bowie",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2016_Nobel_Prize_in_Literature",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Marília_Mendonça",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_–_Men's_tournament",
+          "dicas": [
+            20
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          2,
+          8,
+          9,
+          13,
+          15
+        ],
+        "ciencia": [
+          11,
+          19
+        ],
+        "musica": [
+          12,
+          18
+        ],
+        "telas": [
+          3,
+          5,
+          6,
+          10
+        ],
+        "letras": [
+          16
+        ],
+        "esporte": [
+          1,
+          4,
+          17,
+          20
+        ],
+        "sociedade": [
+          7
+        ],
+        "natureza": [
+          14
+        ]
+      },
+      "brasil": [
+        1,
+        4,
+        5,
+        8,
+        10,
+        14,
+        18,
+        20
       ]
     }
   ]

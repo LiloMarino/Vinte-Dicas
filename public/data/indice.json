@@ -6,60 +6,60 @@
       "id": "anos",
       "nome": "Anos",
       "arquivo": "temas/anos.json",
-      "total": 58,
+      "total": 73,
       "porCategoria": {
         "pessoa": 0,
         "coisa": 0,
         "lugar": 0,
-        "ano": 58
+        "ano": 73
       }
     },
     {
       "id": "brasil",
       "nome": "Brasil",
       "arquivo": "temas/brasil.json",
-      "total": 22,
+      "total": 21,
       "porCategoria": {
         "pessoa": 8,
         "coisa": 7,
         "lugar": 6,
-        "ano": 1
+        "ano": 0
       }
     },
     {
       "id": "ciencia",
       "nome": "Ciência e tecnologia",
       "arquivo": "temas/ciencia.json",
-      "total": 22,
+      "total": 19,
       "porCategoria": {
         "pessoa": 6,
         "coisa": 9,
         "lugar": 4,
-        "ano": 3
+        "ano": 0
       }
     },
     {
       "id": "cultura-pop",
       "nome": "Cultura pop",
       "arquivo": "temas/cultura-pop.json",
-      "total": 23,
+      "total": 20,
       "porCategoria": {
         "pessoa": 7,
         "coisa": 10,
         "lugar": 3,
-        "ano": 3
+        "ano": 0
       }
     },
     {
       "id": "esporte",
       "nome": "Esporte",
       "arquivo": "temas/esporte.json",
-      "total": 20,
+      "total": 17,
       "porCategoria": {
         "pessoa": 8,
         "coisa": 6,
         "lugar": 3,
-        "ano": 3
+        "ano": 0
       }
     },
     {
@@ -90,12 +90,12 @@
       "id": "historia",
       "nome": "História",
       "arquivo": "temas/historia.json",
-      "total": 20,
+      "total": 15,
       "porCategoria": {
         "pessoa": 8,
         "coisa": 3,
         "lugar": 4,
-        "ano": 5
+        "ano": 0
       }
     },
     {
