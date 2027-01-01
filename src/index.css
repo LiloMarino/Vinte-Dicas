@@ -14,7 +14,7 @@
   --card-foreground: oklch(0.24 0.035 260);
   --popover: oklch(0.99 0.012 85);
   --popover-foreground: oklch(0.24 0.035 260);
-  --primary: oklch(0.6 0.19 33);
+  --primary: oklch(0.57 0.19 33);
   --primary-foreground: oklch(0.99 0.01 85);
   --secondary: oklch(0.91 0.025 80);
   --secondary-foreground: oklch(0.28 0.035 260);
@@ -25,13 +25,19 @@
   --destructive: oklch(0.55 0.2 27);
   --border: oklch(0.86 0.025 80);
   --input: oklch(0.84 0.025 80);
-  --ring: oklch(0.6 0.19 33);
+  --ring: oklch(0.57 0.19 33);
   --acao: oklch(0.8 0.15 85);
   --acao-foreground: oklch(0.3 0.06 70);
-  --cat-pessoa: oklch(0.6 0.19 33);
-  --cat-coisa: oklch(0.55 0.11 200);
-  --cat-lugar: oklch(0.55 0.13 150);
+  /* fundo das categorias (texto branco por cima) */
+  --cat-pessoa: oklch(0.57 0.19 33);
+  --cat-coisa: oklch(0.52 0.11 200);
+  --cat-lugar: oklch(0.52 0.13 150);
   --cat-ano: oklch(0.5 0.15 285);
+  /* texto colorido das categorias sobre o papel */
+  --cat-pessoa-texto: var(--cat-pessoa);
+  --cat-coisa-texto: var(--cat-coisa);
+  --cat-lugar-texto: var(--cat-lugar);
+  --cat-ano-texto: var(--cat-ano);
 }
 
 .dark {
@@ -55,10 +61,14 @@
   --ring: oklch(0.68 0.18 35);
   --acao: oklch(0.78 0.14 85);
   --acao-foreground: oklch(0.25 0.05 70);
-  --cat-pessoa: oklch(0.7 0.17 35);
-  --cat-coisa: oklch(0.72 0.1 200);
-  --cat-lugar: oklch(0.72 0.13 150);
-  --cat-ano: oklch(0.72 0.12 285);
+  --cat-pessoa: oklch(0.57 0.17 35);
+  --cat-coisa: oklch(0.52 0.1 200);
+  --cat-lugar: oklch(0.52 0.12 150);
+  --cat-ano: oklch(0.52 0.13 285);
+  --cat-pessoa-texto: oklch(0.72 0.16 35);
+  --cat-coisa-texto: oklch(0.74 0.1 200);
+  --cat-lugar-texto: oklch(0.74 0.13 150);
+  --cat-ano-texto: oklch(0.74 0.12 285);
 }
 
 @theme inline {
@@ -92,13 +102,41 @@
   --color-cat-coisa: var(--cat-coisa);
   --color-cat-lugar: var(--cat-lugar);
   --color-cat-ano: var(--cat-ano);
+  --color-cat-pessoa-texto: var(--cat-pessoa-texto);
+  --color-cat-coisa-texto: var(--cat-coisa-texto);
+  --color-cat-lugar-texto: var(--cat-lugar-texto);
+  --color-cat-ano-texto: var(--cat-ano-texto);
 }
 
 @layer base {
   * {
     @apply border-border outline-ring/50;
   }
+  html {
+    accent-color: var(--primary);
+    caret-color: var(--primary);
+    scrollbar-color: var(--border) transparent;
+    -webkit-tap-highlight-color: transparent;
+  }
   body {
     @apply bg-background text-foreground font-sans antialiased;
+  }
+  ::selection {
+    background: color-mix(in oklch, var(--primary) 28%, transparent);
+    color: var(--foreground);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-slot='sheet-content'],
+  [data-slot='sheet-overlay'] {
+    animation-duration: 120ms !important;
+    --tw-enter-translate-x: 0;
+    --tw-exit-translate-x: 0;
+    --tw-enter-translate-y: 0;
+    --tw-exit-translate-y: 0;
+  }
+  * {
+    scroll-behavior: auto !important;
   }
 }
