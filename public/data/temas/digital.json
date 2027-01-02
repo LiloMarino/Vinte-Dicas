@@ -154,26 +154,26 @@
       "categoria": "digital",
       "resposta": "Banco de dados",
       "dicas": [
-        "As primeiras fichas de biblioteca talvez tenham sido cartas de baralho, que eram brancas de um lado.",
-        "Permito que vários programas consultem as mesmas informações ao mesmo tempo.",
-        "Quem tem o sobrenome 'Null', que quer dizer nulo, sofre com formulários que me alimentam.",
-        "Apps que descobrem o nome de uma música tocando comparam o som com milhões guardadas em mim.",
-        "Dois advogados criaram um arquivo com mais de 12 milhões de fichas e documentos.",
-        "Quando informações minhas escapam sem autorização, fala-se em 'vazamento'.",
-        "Cartões que me guardavam, mandados junto com contas e cheques, podiam avisar: 'não dobre nem perfure'.",
-        "Guardo registros sobre pessoas, lugares e coisas, quase sempre de forma eletrônica.",
-        "Em 2021, mais de 200 milhões de CPFs guardados em mim foram parar de graça num fórum da internet.",
-        "Boa parte de mim mora em grandes galpões, os data centers, que gastam muita energia elétrica.",
-        "Costumo ser organizado em tabelas, com colunas.",
-        "O número de onze dígitos que identifica cada brasileiro na Receita ajuda a achar cada um em mim.",
-        "O IMDb, site com fichas de filmes, séries e atores, é um exemplo famoso de mim.",
+        "Meus antepassados são as fichas de biblioteca, e as primeiras podem ter sido cartas de baralho.",
         "Antes do computador, fichas, pastas e arquivos de aço faziam o meu papel.",
-        "No censo americano de 1890, cartões furados e máquinas de Herman Hollerith encurtaram a contagem.",
-        "Num escândalo famoso, foram coletadas informações de dezenas de milhões de perfis do Facebook.",
-        "No Brasil, quem se cadastra para doar medula óssea vai parar num de mim.",
-        "No Brasil, a Serasa me alimenta para ajudar a decidir quem consegue crédito.",
         "O gênio do jogo Akinator, que adivinha em quem você pensou, usa um de mim que cresce quando ele erra.",
-        "Os sistemas de reserva de passagem de avião dependem de mim."
+        "Aplicativos que descobrem o nome da música que está tocando procuram o som em mim.",
+        "A Oracle, marca famosa por me vender, teve a CIA como primeira cliente.",
+        "No Brasil, muita loja consulta o meu exemplar da Serasa antes de vender a prazo.",
+        "Um americano pôs no carro a placa \"NULL\", \"vazio\", e por minha causa recebeu milhares de dólares em multas dos outros.",
+        "A polícia me usa para descobrir de quem são as impressões digitais deixadas num crime.",
+        "Um dos primeiros programas para cuidar de mim nasceu para controlar as peças do foguete que foi à Lua.",
+        "Costumo morar em galpões enormes, cheios de computadores, que gastam muita energia elétrica.",
+        "Guardo fichas de pessoas, lugares e coisas, quase sempre num computador.",
+        "Numa tirinha famosa, uma mãe deu ao filho um nome que era um comando, e a escola perdeu a lista de alunos.",
+        "Em 2021, mais de 200 milhões de CPFs que estavam em mim apareceram de graça num fórum da internet.",
+        "Quando o que eu guardo escapa sem autorização, fala-se em \"vazamento\".",
+        "Um dos programas mais famosos para cuidar de mim leva o nome da filha do criador, My.",
+        "O IMDb, site com fichas de filmes, séries e atores, é um exemplo famoso de mim.",
+        "No Brasil, quem se cadastra para doar medula óssea vai parar num de mim.",
+        "Costumo ser organizado em tabelas, com linhas e colunas.",
+        "Nasci no meio militar: a ideia surgiu nos sistemas de defesa dos Estados Unidos, na Guerra Fria.",
+        "Quando você compra uma passagem de avião, é em mim que a companhia procura um lugar vago."
       ],
       "etiquetas": [
         "tecnologia"
@@ -189,13 +189,11 @@
           "url": "https://pt.wikipedia.org/wiki/Banco_de_dados",
           "dicas": [
             2,
-            8,
-            11,
-            14
+            11
           ]
         },
         {
-          "url": "https://www.bbc.com/future/article/20160325-the-names-that-break-computer-systems",
+          "url": "https://en.wikipedia.org/wiki/Akinator",
           "dicas": [
             3
           ]
@@ -207,25 +205,31 @@
           ]
         },
         {
-          "url": "https://en.wikipedia.org/wiki/Mundaneum",
+          "url": "https://en.wikipedia.org/wiki/Oracle_Database",
           "dicas": [
             5
           ]
         },
         {
-          "url": "https://en.wikipedia.org/wiki/Data_breach",
+          "url": "https://pt.wikipedia.org/wiki/Serasa_Experian",
           "dicas": [
             6
           ]
         },
         {
-          "url": "https://en.wikipedia.org/wiki/Punched_card",
+          "url": "https://www.wired.com/story/null-license-plate-landed-one-hacker-ticket-hell/",
           "dicas": [
             7
           ]
         },
         {
-          "url": "https://tecnoblog.net/especiais/megavazamento-de-223-milhoes-de-cpfs-um-ano-se-passou-e-ainda-ha-perguntas-sem-resposta/",
+          "url": "https://en.wikipedia.org/wiki/Integrated_Automated_Fingerprint_Identification_System",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/IBM_Information_Management_System",
           "dicas": [
             9
           ]
@@ -237,25 +241,31 @@
           ]
         },
         {
-          "url": "https://pt.wikipedia.org/wiki/Cadastro_de_Pessoas_F%C3%ADsicas",
+          "url": "https://xkcd.com/327/",
           "dicas": [
             12
           ]
         },
         {
-          "url": "https://en.wikipedia.org/wiki/IMDb",
+          "url": "https://tecnoblog.net/especiais/megavazamento-de-223-milhoes-de-cpfs-um-ano-se-passou-e-ainda-ha-perguntas-sem-resposta/",
           "dicas": [
             13
           ]
         },
         {
-          "url": "https://en.wikipedia.org/wiki/Herman_Hollerith",
+          "url": "https://en.wikipedia.org/wiki/Data_breach",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/MySQL",
           "dicas": [
             15
           ]
         },
         {
-          "url": "https://en.wikipedia.org/wiki/Facebook%E2%80%93Cambridge_Analytica_data_scandal",
+          "url": "https://en.wikipedia.org/wiki/IMDb",
           "dicas": [
             16
           ]
@@ -267,21 +277,16 @@
           ]
         },
         {
-          "url": "https://pt.wikipedia.org/wiki/Serasa_Experian",
-          "dicas": [
-            18
-          ]
-        },
-        {
-          "url": "https://en.wikipedia.org/wiki/Akinator",
-          "dicas": [
-            19
-          ]
-        },
-        {
           "url": "https://en.wikipedia.org/wiki/Database",
           "dicas": [
+            18,
             20
+          ]
+        },
+        {
+          "url": "https://www.tomandmaria.com/Tom/Writing/VeritableBucketOfFacts.pdf",
+          "dicas": [
+            19
           ]
         }
       ]
