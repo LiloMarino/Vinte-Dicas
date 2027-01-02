@@ -38,7 +38,9 @@ export default function App() {
   const [carregando, setCarregando] = useState(false)
   const [acabou, setAcabou] = useState(false)
 
-  const [categorias, setCategorias] = useGuardado<Categoria[]>('vd:categorias', [...CATEGORIAS])
+  // Guarda as desligadas, não as ligadas: assim uma categoria nova já aparece para quem tem filtro salvo.
+  const [categoriasDesligadas, setCategoriasDesligadas] = useGuardado<Categoria[]>('vd:categorias-desligadas', [])
+  const categorias = useMemo(() => CATEGORIAS.filter((c) => !categoriasDesligadas.includes(c)), [categoriasDesligadas])
   const [temasDesligados, setTemasDesligados] = useGuardado<string[]>('vd:temas-desligados', [])
   const [config, setConfig] = useGuardado<Config>('vd:config', CONFIG_PADRAO)
   const [sorteadas, setSorteadas] = useGuardado<string[]>('vd:sorteadas', [])
@@ -144,9 +146,10 @@ export default function App() {
     })
 
   const alternarCategoria = (categoria: Categoria, ligada: boolean) =>
-    setCategorias((atual) =>
-      ligada ? [...atual, categoria] : atual.length > 1 ? atual.filter((c) => c !== categoria) : atual,
-    )
+    setCategoriasDesligadas((atual) => {
+      if (ligada) return atual.filter((c) => c !== categoria)
+      return atual.length >= CATEGORIAS.length - 1 ? atual : [...atual, categoria]
+    })
 
   const alternarTema = (id: string, ligado: boolean) =>
     setTemasDesligados((atual) => {
@@ -397,7 +400,7 @@ function ComoJogar() {
           <SheetDescription>Feito para usar junto com um jogo de tabuleiro físico de adivinhar por dicas.</SheetDescription>
         </SheetHeader>
         <ol className="mx-auto flex max-w-xl list-decimal flex-col gap-2 px-8 pb-8 text-sm">
-          <li>Quem lê sorteia uma carta aqui e fala a categoria: pessoa, coisa, lugar ou ano.</li>
+          <li>Quem lê sorteia uma carta aqui e fala a categoria: pessoa, coisa, lugar, ano ou digital.</li>
           <li>Na sua vez, cada jogador pede um número de 1 a 20. Leia a dica e toque nela para marcar.</li>
           <li>As casas amarelas são ações para o tabuleiro, como perder a vez ou andar casas.</li>
           <li>Quem acertar a resposta anda no tabuleiro pelas regras do seu jogo.</li>

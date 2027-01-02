@@ -1,4 +1,4 @@
-export const CATEGORIAS = ['pessoa', 'coisa', 'lugar', 'ano'] as const
+export const CATEGORIAS = ['pessoa', 'coisa', 'lugar', 'ano', 'digital'] as const
 export type Categoria = (typeof CATEGORIAS)[number]
 
 export interface Carta {

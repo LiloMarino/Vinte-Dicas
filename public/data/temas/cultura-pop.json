@@ -757,7 +757,7 @@
     },
     {
       "id": "cultura-pop-minecraft",
-      "categoria": "coisa",
+      "categoria": "digital",
       "resposta": "Minecraft",
       "dicas": [
         "Um dos meus monstros se teletransporta e consegue pegar e colocar blocos.",
@@ -1244,7 +1244,7 @@
     },
     {
       "id": "cultura-pop-tetris",
-      "categoria": "coisa",
+      "categoria": "digital",
       "resposta": "Tetris",
       "dicas": [
         "Minhas peças são formadas por quatro quadradinhos.",
@@ -1322,7 +1322,7 @@
     },
     {
       "id": "cultura-pop-videogame",
-      "categoria": "coisa",
+      "categoria": "digital",
       "resposta": "Videogame",
       "dicas": [
         "Um encanador italiano de bigode é um dos meus personagens mais famosos.",

@@ -1,6 +1,6 @@
 # Vinte Dicas
 
-Site que sorteia cartas de 20 dicas para jogar junto com um jogo de tabuleiro físico de adivinhação. Quem lê sorteia a carta no celular, fala a categoria (pessoa, coisa, lugar ou ano), e cada jogador pede um número de 1 a 20 para ouvir a dica.
+Site que sorteia cartas de 20 dicas para jogar junto com um jogo de tabuleiro físico de adivinhação. Quem lê sorteia a carta no celular, fala a categoria (pessoa, coisa, lugar, ano ou digital), e cada jogador pede um número de 1 a 20 para ouvir a dica.
 
 - Cartas inéditas, separadas por tema e carregadas só quando o tema está ligado.
 - Filtros por categoria e tema.

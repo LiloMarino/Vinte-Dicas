@@ -151,7 +151,7 @@
     },
     {
       "id": "digital-banco-de-dados",
-      "categoria": "coisa",
+      "categoria": "digital",
       "resposta": "Banco de dados",
       "dicas": [
         "As primeiras fichas de biblioteca talvez tenham sido cartas de baralho, que eram brancas de um lado.",
@@ -346,7 +346,7 @@
     },
     {
       "id": "digital-bitcoin",
-      "categoria": "coisa",
+      "categoria": "digital",
       "resposta": "Bitcoin",
       "dicas": [
         "Quem recebeu de mim o primeiro envio da história foi um programador chamado Hal Finney.",
@@ -424,7 +424,7 @@
     },
     {
       "id": "digital-celular",
-      "categoria": "coisa",
+      "categoria": "digital",
       "resposta": "Celular",
       "dicas": [
         "Meu primeiro modelo à venda levava umas 10 horas para carregar e só aguentava meia hora de conversa.",
@@ -562,7 +562,7 @@
     },
     {
       "id": "digital-chatgpt",
-      "categoria": "coisa",
+      "categoria": "digital",
       "resposta": "ChatGPT",
       "dicas": [
         "A revista Time pôs na capa uma conversa comigo e falou em corrida armamentista.",
@@ -635,7 +635,7 @@
     },
     {
       "id": "digital-computador",
-      "categoria": "coisa",
+      "categoria": "digital",
       "resposta": "Computador",
       "dicas": [
         "Um pioneiro meu, o Z3, foi destruído num bombardeio a Berlim em 1943.",
@@ -767,7 +767,7 @@
     },
     {
       "id": "digital-e-mail",
-      "categoria": "coisa",
+      "categoria": "digital",
       "resposta": "E-mail",
       "dicas": [
         "Quem me envia em massa, sem ninguém querer, ganha o nome de spammer.",
@@ -958,7 +958,7 @@
     },
     {
       "id": "digital-emoji",
-      "categoria": "coisa",
+      "categoria": "digital",
       "resposta": "Emoji",
       "dicas": [
         "Ganhei um longa de animação em 2017, e a crítica detonou.",
@@ -1021,7 +1021,7 @@
     },
     {
       "id": "digital-facebook",
-      "categoria": "coisa",
+      "categoria": "digital",
       "resposta": "Facebook",
       "dicas": [
         "Em outubro de 2012, cheguei a 1 bilhão de usuários.",
@@ -1108,7 +1108,7 @@
     },
     {
       "id": "digital-google",
-      "categoria": "coisa",
+      "categoria": "digital",
       "resposta": "Google",
       "dicas": [
         "Em 2010, transformei meu logotipo num Pac-Man que dava para jogar.",
@@ -1201,7 +1201,7 @@
     },
     {
       "id": "digital-gps",
-      "categoria": "coisa",
+      "categoria": "digital",
       "resposta": "GPS",
       "dicas": [
         "Nasci, em parte, para submarinos com mísseis saberem onde estavam.",
@@ -1284,7 +1284,7 @@
     },
     {
       "id": "digital-hardware",
-      "categoria": "coisa",
+      "categoria": "digital",
       "resposta": "Hardware",
       "dicas": [
         "Minhas unidades de armazenamento mais novas, os SSDs, não têm partes que se mexem.",
@@ -1421,7 +1421,7 @@
     },
     {
       "id": "digital-instagram",
-      "categoria": "coisa",
+      "categoria": "digital",
       "resposta": "Instagram",
       "dicas": [
         "Lancei o Boomerang, que transforma fotos em sequência num vídeo curtinho que vai e volta.",
@@ -1489,7 +1489,7 @@
     },
     {
       "id": "digital-internet",
-      "categoria": "coisa",
+      "categoria": "digital",
       "resposta": "Internet",
       "dicas": [
         "Uma das primeiras câmeras ao vivo a ficar famosa em mim mostrava uma cafeteira de universidade.",
@@ -1637,7 +1637,7 @@
     },
     {
       "id": "digital-lan-house",
-      "categoria": "coisa",
+      "categoria": "digital",
       "resposta": "LAN house",
       "dicas": [
         "Muita gente ia até mim para entrar no MSN e no Orkut e imprimir trabalho.",
@@ -1946,7 +1946,7 @@
     },
     {
       "id": "digital-meme",
-      "categoria": "coisa",
+      "categoria": "digital",
       "resposta": "Meme",
       "dicas": [
         "A menina que sorri diante de uma casa em chamas vendeu a foto, anos depois, como NFT por quase meio milhão de dólares.",
@@ -2151,7 +2151,7 @@
     },
     {
       "id": "digital-monitor",
-      "categoria": "coisa",
+      "categoria": "digital",
       "resposta": "Monitor",
       "dicas": [
         "A história dos cristais líquidos, usados em muitas das minhas telas, começou em 1888 com uma substância tirada de cenouras.",
@@ -2283,7 +2283,7 @@
     },
     {
       "id": "digital-netflix",
-      "categoria": "coisa",
+      "categoria": "digital",
       "resposta": "Netflix",
       "dicas": [
         "O primeiro DVD que despachei foi \"Os Fantasmas se Divertem\", com Winona Ryder.",
@@ -2366,7 +2366,7 @@
     },
     {
       "id": "digital-orkut",
-      "categoria": "coisa",
+      "categoria": "digital",
       "resposta": "Orkut",
       "dicas": [
         "\"Eu odeio acordar cedo\" era uma das comunidades populares que as pessoas colecionavam em mim.",
@@ -2439,7 +2439,7 @@
     },
     {
       "id": "digital-pix",
-      "categoria": "coisa",
+      "categoria": "digital",
       "resposta": "Pix",
       "dicas": [
         "Em 2023, o povo fez mais de 35 milhões de mim no valor de um centavo só.",
@@ -2517,7 +2517,7 @@
     },
     {
       "id": "digital-processador",
-      "categoria": "coisa",
+      "categoria": "digital",
       "resposta": "Processador",
       "dicas": [
         "A 'Lei de Moore' previu que as minhas pecinhas dobrariam de número a cada dois anos, mais ou menos.",
@@ -2771,7 +2771,7 @@
     },
     {
       "id": "digital-qr-code",
-      "categoria": "coisa",
+      "categoria": "digital",
       "resposta": "QR Code",
       "dicas": [
         "A empresa que me criou tem a patente, mas decidiu não cobrar pelo meu uso.",
@@ -2838,7 +2838,7 @@
     },
     {
       "id": "digital-selfie",
-      "categoria": "coisa",
+      "categoria": "digital",
       "resposta": "Selfie",
       "dicas": [
         "Quando sai a turma inteira junta, ganho o sobrenome \"em grupo\".",
@@ -2911,7 +2911,7 @@
     },
     {
       "id": "digital-sistema-operacional",
-      "categoria": "coisa",
+      "categoria": "digital",
       "resposta": "Sistema operacional",
       "dicas": [
         "Uma versão brasileira minha foi batizada com a palavra tupi para 'menino': Kurumin.",
@@ -3058,7 +3058,7 @@
     },
     {
       "id": "digital-software",
-      "categoria": "coisa",
+      "categoria": "digital",
       "resposta": "Software",
       "dicas": [
         "Uma planilha minha de 1979 fazia gente comprar um computador só para poder usá-la.",
@@ -3195,7 +3195,7 @@
     },
     {
       "id": "digital-spotify",
-      "categoria": "coisa",
+      "categoria": "digital",
       "resposta": "Spotify",
       "dicas": [
         "Em 2013, \"Get Lucky\", do Daft Punk, era a música nova mais tocada da minha história até então.",
@@ -3351,7 +3351,7 @@
     },
     {
       "id": "digital-tiktok",
-      "categoria": "coisa",
+      "categoria": "digital",
       "resposta": "TikTok",
       "dicas": [
         "Engoli o Musical.ly, um aplicativo em que as pessoas faziam dublagens.",
@@ -3429,7 +3429,7 @@
     },
     {
       "id": "digital-twitter",
-      "categoria": "coisa",
+      "categoria": "digital",
       "resposta": "Twitter",
       "dicas": [
         "Em 2010, a Biblioteca do Congresso dos Estados Unidos resolveu arquivar todas as minhas mensagens públicas.",
@@ -3501,7 +3501,7 @@
     },
     {
       "id": "digital-uber",
-      "categoria": "coisa",
+      "categoria": "digital",
       "resposta": "Uber",
       "dicas": [
         "Fiz entregas de compras de mercado depois de comprar uma empresa forte na América Latina, a Cornershop.",
@@ -3637,7 +3637,7 @@
     },
     {
       "id": "digital-whatsapp",
-      "categoria": "coisa",
+      "categoria": "digital",
       "resposta": "WhatsApp",
       "dicas": [
         "Em 2024, aprendi a transformar áudio em texto, para quem não pode ouvir na hora.",
@@ -3784,7 +3784,7 @@
     },
     {
       "id": "digital-wi-fi",
-      "categoria": "coisa",
+      "categoria": "digital",
       "resposta": "Wi-Fi",
       "dicas": [
         "Parede e pilar me enfraquecem.",
@@ -3857,7 +3857,7 @@
     },
     {
       "id": "digital-wikipedia",
-      "categoria": "coisa",
+      "categoria": "digital",
       "resposta": "Wikipédia",
       "dicas": [
         "Sou publicada em centenas de línguas diferentes.",
@@ -3940,7 +3940,7 @@
     },
     {
       "id": "digital-youtube",
-      "categoria": "coisa",
+      "categoria": "digital",
       "resposta": "YouTube",
       "dicas": [
         "Minha primeira transmissão ao vivo no Brasil foi um show sertanejo, com Michel Teló e Luan Santana.",

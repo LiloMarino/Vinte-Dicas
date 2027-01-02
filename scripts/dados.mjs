@@ -5,7 +5,7 @@ import { readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 
 const PASTA = 'public/data'
-const CATEGORIAS = ['pessoa', 'coisa', 'lugar', 'ano']
+const CATEGORIAS = ['pessoa', 'coisa', 'lugar', 'ano', 'digital']
 const SO_CONFERIR = process.argv.includes('--conferir')
 
 const normalizar = (texto) =>

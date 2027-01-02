@@ -4,7 +4,7 @@ Cole o prompt abaixo numa conversa com um agente que tenha acesso à web e a est
 
 ---
 
-Escreva cartas de 20 dicas em português do Brasil para um jogo de adivinhação em grupo. Quem lê fala a categoria (pessoa, coisa, lugar ou ano); cada jogador pede um número de 1 a 20, ouve aquela dica e tenta adivinhar. Quanto menos dicas abertas, mais pontos.
+Escreva cartas de 20 dicas em português do Brasil para um jogo de adivinhação em grupo. Quem lê fala a categoria (pessoa, coisa, lugar, ano ou digital); cada jogador pede um número de 1 a 20, ouve aquela dica e tenta adivinhar. Quanto menos dicas abertas, mais pontos.
 
 **Tema:** `<tema>` · **Respostas pedidas:** `<lista, ou "proponha N">`
 
@@ -29,6 +29,7 @@ Antes de escrever, leia o `CARTAS.md` (formato e regras) e liste as respostas qu
 - **Não entrega sozinha.** Se quase todo mundo à mesa acertaria só com aquela dica, ela é óbvia demais: troque por um ângulo lateral. No lugar de "Criei a teoria da relatividade", use "Um eclipse visto em Sobral, no Ceará, ajudou a confirmar minha teoria".
 - **Um fato por dica, um fato por carta.** Dizer a mesma coisa com outras palavras é repetir. "Fui o primeiro homem a pisar lá" e "Ninguém tinha pisado lá antes de mim" são a mesma dica. Também é repetição a dica que só detalha ou está contida em outra ("Ganhei 11 Oscars" e "Ganhei o Oscar de melhor filme").
 - **Estável.** Vale daqui a dez anos. Nada de "atualmente", idade, número de seguidores ou recorde que pode cair; se precisar, ponha a data: "Em 2010, eu era…".
+- **Brasil só quando é marcante.** Fora das cartas de ano, não há cota de dica brasileira. Fato do Brasil entra se a mesa reconhece ou se surpreende (Santos Dumont contornando a Torre Eiffel); fato de nicho posto só para ter Brasil sai, e no lugar vai um fato melhor de qualquer país.
 - **Independente das outras.** Cada dica é ouvida sozinha e fora de ordem: nada de "além disso", "naquela final" ou "também".
 - **Gostosa de ouvir.** Frase curta, falada em voz alta, sem parênteses nem jargão. Primeira pessoa; em ano, "Neste ano, …".
 
@@ -36,7 +37,8 @@ Antes de escrever, leia o `CARTAS.md` (formato e regras) e liste as respostas qu
 
 - **Pessoa real:** obra, carreira, origem e curiosidades públicas. Nada de boato, doença, crime, briga de família ou vida íntima. Se a pessoa está viva, evite fatos que mudam, como "estou casado com".
 - **Personagem de ficção** é `pessoa`, mesmo que seja bicho, robô ou boneco. Misture a vida dentro da história com os bastidores (quem criou, quem interpretou, de onde veio a ideia). Não cite o nome da obra ou da franquia se ele entregar na hora.
-- **Filme, série, livro e jogo** são `coisa`. No máximo duas dicas de elenco e uma de direção. Nunca o nome do protagonista se ele entregar. Prefira cena, objeto, bastidor e curiosidade de produção.
+- **Filme, série, livro e jogo de mesa** são `coisa`. No máximo duas dicas de elenco e uma de direção. Nunca o nome do protagonista se ele entregar. Prefira cena, objeto, bastidor e curiosidade de produção.
+- **Digital:** rede social, site, aplicativo, empresa de tecnologia, aparelho, peça de computador e jogo eletrônico. A mesa não é da área: prefira origem do nome, erro famoso, mania e uso do dia a dia a sigla, versão, bolsa e compra de empresa. Recurso, regra e número de usuários mudam rápido: ponha a data.
 - **Lugar:** inclui astros (Lua, Marte, Saturno) e lugares fictícios. Não diga o país e a cidade em dicas que juntas ou sozinhas apontem direto; no máximo uma dica de localização clara.
 - **Ano:** um retrato do ano, com acontecimentos relevantes e impactantes de áreas diversas (política, guerra, ciência, música, cinema e TV, livros, esporte, costumes, natureza). Ninguém pode precisar entender de um assunto só para acertar.
   - Misture Brasil e mundo, mais ou menos metade cada, e respeite os limites por área da regra 10 do `CARTAS.md`.

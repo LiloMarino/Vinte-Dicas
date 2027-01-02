@@ -33,11 +33,13 @@
   --cat-coisa: oklch(0.52 0.11 200);
   --cat-lugar: oklch(0.52 0.13 150);
   --cat-ano: oklch(0.5 0.15 285);
+  --cat-digital: oklch(0.52 0.18 345);
   /* texto colorido das categorias sobre o papel */
   --cat-pessoa-texto: var(--cat-pessoa);
   --cat-coisa-texto: var(--cat-coisa);
   --cat-lugar-texto: var(--cat-lugar);
   --cat-ano-texto: var(--cat-ano);
+  --cat-digital-texto: var(--cat-digital);
 }
 
 .dark {
@@ -65,10 +67,12 @@
   --cat-coisa: oklch(0.52 0.1 200);
   --cat-lugar: oklch(0.52 0.12 150);
   --cat-ano: oklch(0.52 0.13 285);
+  --cat-digital: oklch(0.52 0.16 345);
   --cat-pessoa-texto: oklch(0.72 0.16 35);
   --cat-coisa-texto: oklch(0.74 0.1 200);
   --cat-lugar-texto: oklch(0.74 0.13 150);
   --cat-ano-texto: oklch(0.74 0.12 285);
+  --cat-digital-texto: oklch(0.75 0.14 345);
 }
 
 @theme inline {
@@ -102,10 +106,12 @@
   --color-cat-coisa: var(--cat-coisa);
   --color-cat-lugar: var(--cat-lugar);
   --color-cat-ano: var(--cat-ano);
+  --color-cat-digital: var(--cat-digital);
   --color-cat-pessoa-texto: var(--cat-pessoa-texto);
   --color-cat-coisa-texto: var(--cat-coisa-texto);
   --color-cat-lugar-texto: var(--cat-lugar-texto);
   --color-cat-ano-texto: var(--cat-ano-texto);
+  --color-cat-digital-texto: var(--cat-digital-texto);
 }
 
 @layer base {

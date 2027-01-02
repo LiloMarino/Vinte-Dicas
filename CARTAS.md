@@ -25,7 +25,7 @@ Cada tema é um arquivo em `public/data/temas/<tema>.json`. O índice (`public/d
 }
 ```
 
-- `categoria`: `pessoa`, `coisa`, `lugar` ou `ano`. Personagem de ficção é `pessoa`; filme, série, livro e jogo são `coisa`; astro (Lua, Marte, Saturno) e lugar fictício são `lugar`.
+- `categoria`: `pessoa`, `coisa`, `lugar`, `ano` ou `digital`. Personagem de ficção é `pessoa`; filme, série, livro e jogo de mesa são `coisa`; rede social, site, aplicativo, empresa de tecnologia, aparelho, peça de computador e jogo eletrônico são `digital` (a pessoa da área continua `pessoa`, e o lugar, `lugar`); astro (Lua, Marte, Saturno) e lugar fictício são `lugar`.
 - `id`: `<tema>-<resposta-sem-acento>`, só letras minúsculas, números e hífen. Não pode repetir entre temas.
 - `etiquetas`: opcional, para filtros futuros.
 - `fontes`: obrigatório. Cada item tem o endereço da página e os números (1 a 20) das dicas que ela confirma. As 20 dicas precisam estar cobertas. O site ignora este campo.
@@ -39,9 +39,9 @@ Cada tema é um arquivo em `public/data/temas/<tema>.json`. O índice (`public/d
 2. Nenhuma dica escreve a resposta nem parte dela (o `pnpm dados` barra isso). Também evite sinônimo óbvio, tradução ou apelido famoso que entregue na hora.
 3. Os jogadores pedem números em qualquer ordem, então a dificuldade fica misturada: umas 6 difíceis, 8 médias e 6 fáceis, espalhadas. Nenhuma sozinha deve entregar de cara.
 4. Escreva em primeira pessoa, como se a resposta falasse: "Nasci em…", "Fico na…", "Sou feito de…". Para ano: "Neste ano…".
-5. Só fatos verificados na web, com a fonte em `fontes`. Fato sem fonte sai. Prefira fatos estáveis a números que mudam (população, recordes vigentes).
+5. Só fatos verificados na web, com a fonte em `fontes`. Fato sem fonte sai. Prefira fatos estáveis a números que mudam (população, recordes vigentes); o que pode mudar leva a data ou vai para o passado.
 6. Uma ideia por dica, no máximo 140 caracteres.
-7. Escolha respostas que um grupo brasileiro comum tenha chance de conhecer.
+7. Escolha respostas que um grupo brasileiro comum tenha chance de conhecer. Fora das cartas de ano, não há cota de dica sobre o Brasil: o fato brasileiro entra só quando é marcante.
 8. Nenhuma resposta se repete, nem em temas diferentes (o `pnpm dados` barra isso).
 9. Cartas inéditas: nada copiado de cartas de jogos publicados.
 10. Carta de ano é um retrato do ano: acontecimentos relevantes e impactantes de áreas diversas, nunca de um assunto só. Áreas: `politica`, `guerra`, `ciencia` (e tecnologia), `musica`, `telas` (cinema, TV e games), `letras` (livros, teatro e arte), `esporte`, `sociedade` (costumes, empresas, produtos, religião e obras) e `natureza` (desastres, clima e exploração). O `pnpm dados` barra a carta que fugir disto:
