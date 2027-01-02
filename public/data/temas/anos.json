@@ -294,6 +294,973 @@
       ]
     },
     {
+      "id": "anos-1804",
+      "categoria": "ano",
+      "resposta": "1804",
+      "dicas": [
+        "Neste ano, morreu o filósofo alemão Immanuel Kant, autor da Crítica da Razão Pura.",
+        "Neste ano, o Haiti declarou independência da França, após uma revolta de escravizados.",
+        "Neste ano, um cientista francês subiu de balão a mais de 7 mil metros para estudar a atmosfera.",
+        "Neste ano, a vacina contra a varíola foi trazida ao Brasil pelo futuro marquês de Barbacena.",
+        "Neste ano, russos venceram os indígenas tlingit numa batalha pelo controle de parte do Alasca.",
+        "Neste ano, o naturalista Humboldt voltou à Europa depois de cinco anos explorando a América.",
+        "Neste ano, Beethoven, decepcionado, apagou a dedicatória a Napoleão da sua Terceira Sinfonia.",
+        "Neste ano, o líder religioso Usman dan Fodio fundou o califado de Sokoto, na atual Nigéria.",
+        "Neste ano, nasceu na França Allan Kardec, o codificador do espiritismo.",
+        "Neste ano, a Áustria virou oficialmente um império, em resposta ao novo império francês.",
+        "Neste ano, Lewis e Clark partiram para atravessar os Estados Unidos por terra até o Pacífico.",
+        "Neste ano, partiu de Santa Catarina um navio russo que levava os primeiros japoneses a pisar em solo brasileiro.",
+        "Neste ano, nasceu em Lisboa o almirante Barroso, o herói brasileiro da Batalha do Riachuelo.",
+        "Neste ano, foi criada em Londres uma sociedade dedicada a traduzir e distribuir Bíblias pelo mundo.",
+        "Neste ano, Napoleão foi coroado imperador dos franceses na catedral de Notre-Dame.",
+        "Neste ano, os sérvios se levantaram em armas contra o domínio otomano, sob a liderança de Karadjordje.",
+        "Neste ano, o vice-presidente dos Estados Unidos matou num duelo o rival Alexander Hamilton.",
+        "Neste ano, entrou em vigor na França o Código Civil que leva o nome de Napoleão.",
+        "Neste ano, estreou a peça de Schiller sobre Guilherme Tell, o arqueiro da maçã.",
+        "Neste ano, uma locomotiva a vapor puxou vagões sobre trilhos pela primeira vez, no País de Gales."
+      ],
+      "etiquetas": [
+        "anos 1800"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Immanuel_Kant",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Haitian_Declaration_of_Independence",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Joseph_Louis_Gay-Lussac",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Felisberto_Caldeira_Brant_Pontes_de_Oliveira_Horta",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Sitka",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Alexander_von_Humboldt",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Symphony_No._3_(Beethoven)",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Sokoto_Caliphate",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Allan_Kardec",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Austrian_Empire",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Lewis_and_Clark_Expedition",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Imigração_japonesa_no_Brasil",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Francisco_Manuel_Barroso_da_Silva",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/British_and_Foreign_Bible_Society",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Coronation_of_Napoleon",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Serbian_Revolution",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Burr–Hamilton_duel",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Napoleonic_Code",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/William_Tell_(play)",
+          "dicas": [
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Richard_Trevithick",
+          "dicas": [
+            20
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          2,
+          10,
+          15,
+          17,
+          18
+        ],
+        "guerra": [
+          5,
+          8,
+          13,
+          16
+        ],
+        "ciencia": [
+          3,
+          4,
+          20
+        ],
+        "musica": [
+          7
+        ],
+        "letras": [
+          1,
+          19
+        ],
+        "sociedade": [
+          9,
+          14
+        ],
+        "natureza": [
+          6,
+          11,
+          12
+        ]
+      },
+      "brasil": [
+        4,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "anos-1808",
+      "categoria": "ano",
+      "resposta": "1808",
+      "dicas": [
+        "Neste ano, nasceu em Paris o sobrinho de Napoleão que mais tarde seria o imperador Napoleão III.",
+        "Neste ano, Hipólito José da Costa lançou em Londres o jornal Correio Braziliense.",
+        "Neste ano, o povo de Madri se revoltou contra as tropas de Napoleão, num 2 de maio que Goya retratou em pintura.",
+        "Neste ano, nasceu, por decreto, o Jardim Botânico do Rio de Janeiro.",
+        "Neste ano, começou a circular a Gazeta do Rio de Janeiro, o primeiro jornal impresso no Brasil.",
+        "Neste ano, já instalado no Rio, Dom João declarou guerra à França de Napoleão.",
+        "Neste ano, foi criada em Salvador a primeira faculdade de medicina do Brasil.",
+        "Neste ano, foi criado o Banco do Brasil.",
+        "Neste ano, passou a valer nos Estados Unidos a lei que proibiu a importação de pessoas escravizadas.",
+        "Neste ano, um incêndio destruiu o teatro de Covent Garden, em Londres.",
+        "Neste ano, o príncipe regente Dom João e a família real portuguesa desembarcaram no Brasil, fugindo de Napoleão.",
+        "Neste ano, nasceu o ator João Caetano, chamado de pai do teatro brasileiro.",
+        "Neste ano, Napoleão pôs o próprio irmão José no trono da Espanha.",
+        "Neste ano, Goethe publicou a primeira parte de Fausto, o homem que faz um pacto com o diabo.",
+        "Neste ano, britânicos e portugueses venceram os franceses na batalha do Vimeiro, em Portugal.",
+        "Neste ano, caiu a proibição de abrir fábricas e manufaturas no Brasil.",
+        "Neste ano, os portos brasileiros foram abertos às nações amigas.",
+        "Neste ano, Beethoven estreou em Viena a Quinta Sinfonia, a do famoso \"tã-tã-tã-tããã\".",
+        "Neste ano, John Dalton publicou o livro que apresentou sua teoria de que a matéria é feita de átomos.",
+        "Neste ano, o químico inglês Humphry Davy isolou pela primeira vez o cálcio e o magnésio."
+      ],
+      "etiquetas": [
+        "anos 1800"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Napoleon_III",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Correio_Braziliense",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Dos_de_Mayo_Uprising",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Jardim_Botânico_do_Rio_de_Janeiro",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Gazeta_do_Rio_de_Janeiro",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/João_VI_de_Portugal",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Faculdade_de_Medicina_da_Bahia",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Banco_do_Brasil",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Act_Prohibiting_Importation_of_Slaves",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Royal_Opera_House",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Transferência_da_corte_portuguesa_para_o_Brasil",
+          "dicas": [
+            11,
+            16
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/João_Caetano",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Joseph_Bonaparte",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Faust,_Part_One",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Vimeiro",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Decreto_de_Abertura_dos_Portos_às_Nações_Amigas",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Symphony_No._5_(Beethoven)",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/John_Dalton",
+          "dicas": [
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Humphry_Davy",
+          "dicas": [
+            20
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          1,
+          11,
+          13,
+          17
+        ],
+        "guerra": [
+          3,
+          6,
+          15
+        ],
+        "ciencia": [
+          4,
+          7,
+          19,
+          20
+        ],
+        "musica": [
+          18
+        ],
+        "letras": [
+          2,
+          5,
+          10,
+          12,
+          14
+        ],
+        "sociedade": [
+          8,
+          9,
+          16
+        ]
+      },
+      "brasil": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        11,
+        12,
+        16,
+        17
+      ]
+    },
+    {
+      "id": "anos-1812",
+      "categoria": "ano",
+      "resposta": "1812",
+      "dicas": [
+        "Neste ano, a Espanha ganhou em Cádiz a sua primeira Constituição.",
+        "Neste ano, foi inaugurado em Salvador o Teatro São João, grande casa de espetáculos do Brasil da época.",
+        "Neste ano, um incêndio devorou Moscou enquanto os franceses ocupavam a cidade.",
+        "Neste ano, nasceu em Nova York o banco que hoje se chama Citibank.",
+        "Neste ano, começou a navegar num rio da Escócia o primeiro barco a vapor de passageiros de sucesso na Europa.",
+        "Neste ano, Beethoven e o poeta Goethe finalmente se conheceram, numa estação de águas.",
+        "Neste ano, um governador americano redesenhou distritos em forma de salamandra, dando nome a uma manobra eleitoral.",
+        "Neste ano, o Jardim Botânico do Rio recebeu de Macau as primeiras mudas de chá.",
+        "Neste ano, a Louisiana virou estado dos Estados Unidos.",
+        "Neste ano, nasceu o inglês Charles Dickens, que criaria Oliver Twist e o avarento Scrooge.",
+        "Neste ano, um terremoto devastou Caracas, na Venezuela, numa Quinta-Feira Santa.",
+        "Neste ano, saiu o primeiro número da revista médica que hoje se chama New England Journal of Medicine.",
+        "Neste ano, os irmãos Grimm lançaram seu primeiro livro de contos, o que traz Branca de Neve.",
+        "Neste ano, Lord Byron publicou um poema e contou que acordou famoso de uma hora para outra.",
+        "Neste ano, um primeiro-ministro britânico foi assassinado, caso único na história do país.",
+        "Neste ano, um explorador suíço revelou ao Ocidente a cidade de Petra, escavada na rocha.",
+        "Neste ano, os Estados Unidos declararam guerra à Grã-Bretanha.",
+        "Neste ano, Napoleão invadiu a Rússia com um exército de cerca de 600 mil homens.",
+        "Neste ano, um alemão criou a escala de dureza dos minerais, a que põe o diamante no topo.",
+        "Neste ano, quebrar máquinas têxteis, como faziam os ludistas, passou a dar pena de morte na Inglaterra."
+      ],
+      "etiquetas": [
+        "anos 1810"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spanish_Constitution_of_1812",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Teatro_São_João_(Salvador)",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Fire_of_Moscow_(1812)",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Citibank",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/PS_Comet",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Gerrymandering",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Jardim_Botânico_do_Rio_de_Janeiro",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Louisiana",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Charles_Dickens",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1812_Caracas_earthquake",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_New_England_Journal_of_Medicine",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Snow_White",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Childe_Harold's_Pilgrimage",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Spencer_Perceval",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Petra",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/War_of_1812",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/French_invasion_of_Russia",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mohs_scale",
+          "dicas": [
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Destruction_of_Stocking_Frames,_etc._Act_1812",
+          "dicas": [
+            20
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          1,
+          7,
+          9,
+          15,
+          20
+        ],
+        "guerra": [
+          17,
+          18
+        ],
+        "ciencia": [
+          5,
+          12,
+          19
+        ],
+        "musica": [
+          6
+        ],
+        "letras": [
+          2,
+          13,
+          14
+        ],
+        "sociedade": [
+          4,
+          8,
+          10
+        ],
+        "natureza": [
+          3,
+          11,
+          16
+        ]
+      },
+      "brasil": [
+        2,
+        8
+      ]
+    },
+    {
+      "id": "anos-1815",
+      "categoria": "ano",
+      "resposta": "1815",
+      "dicas": [
+        "Neste ano, foi criado o Reino dos Países Baixos, juntando a Holanda e a atual Bélgica.",
+        "Neste ano, o general Andrew Jackson derrotou os britânicos na batalha de Nova Orleans.",
+        "Neste ano, nasceu no Rio Martins Pena, o criador da comédia de costumes no teatro brasileiro.",
+        "Neste ano, Napoleão sofreu a derrota definitiva na batalha de Waterloo.",
+        "Neste ano, o Parlamento britânico aprovou uma lei que encarecia o pão ao barrar o trigo estrangeiro.",
+        "Neste ano, nasceu Ada Lovelace, considerada a primeira programadora de computadores.",
+        "Neste ano, os monarcas da Rússia, da Áustria e da Prússia formaram a Santa Aliança.",
+        "Neste ano, as potências da Europa encerraram o Congresso de Viena, que redesenhou o mapa do continente.",
+        "Neste ano, caiu na França um meteorito que, descobriu-se bem depois, tinha vindo de Marte.",
+        "Neste ano, o Brasil deixou de ser colônia no papel: virou reino, unido a Portugal e Algarves.",
+        "Neste ano, foi inventada uma lamparina de segurança que salvou muitos mineiros de explosões.",
+        "Neste ano, Napoleão fugiu da ilha de Elba e voltou ao poder em Paris.",
+        "Neste ano, aos 18 anos, Schubert compôs a canção Erlkönig, sobre poema de Goethe.",
+        "Neste ano, o vulcão Tambora, na Indonésia, teve uma das erupções mais violentas já registradas.",
+        "Neste ano, Napoleão foi mandado para o exílio na remota ilha de Santa Helena.",
+        "Neste ano, a inglesa Jane Austen publicou o romance Emma.",
+        "Neste ano, um príncipe alemão naturalista começou uma expedição pelo sudeste do Brasil.",
+        "Neste ano, nasceu na Itália Dom Bosco, o fundador dos salesianos.",
+        "Neste ano, a marinha dos Estados Unidos fez uma guerra-relâmpago contra os corsários de Argel.",
+        "Neste ano, o inglês William Smith publicou um mapa geológico pioneiro, que usava fósseis para datar camadas."
+      ],
+      "etiquetas": [
+        "anos 1810"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/United_Kingdom_of_the_Netherlands",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Battle_of_New_Orleans",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Martins_Pena",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Waterloo",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Corn_Laws",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ada_Lovelace",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Holy_Alliance",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Congress_of_Vienna",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Chassigny_meteorite",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Reino_Unido_de_Portugal,_Brasil_e_Algarves",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Davy_lamp",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Hundred_Days",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Erlkönig_(Schubert)",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Saint_Helena",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Emma_(novel)",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Prince_Maximilian_of_Wied-Neuwied",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/John_Bosco",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Second_Barbary_War",
+          "dicas": [
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/William_Smith_(geologist)",
+          "dicas": [
+            20
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          1,
+          7,
+          8,
+          10,
+          15
+        ],
+        "guerra": [
+          2,
+          4,
+          12,
+          19
+        ],
+        "ciencia": [
+          6,
+          9,
+          11,
+          20
+        ],
+        "musica": [
+          13
+        ],
+        "letras": [
+          3,
+          16
+        ],
+        "sociedade": [
+          5,
+          18
+        ],
+        "natureza": [
+          14,
+          17
+        ]
+      },
+      "brasil": [
+        3,
+        10,
+        17
+      ]
+    },
+    {
+      "id": "anos-1821",
+      "categoria": "ano",
+      "resposta": "1821",
+      "dicas": [
+        "Neste ano, começou a circular o Diário do Rio de Janeiro, primeiro jornal diário do país.",
+        "Neste ano, estreou em Berlim O Franco-Atirador, de Weber, marco da ópera romântica alemã.",
+        "Neste ano, Pernambuco se levantou e expulsou as tropas portuguesas, antes mesmo da independência do Brasil.",
+        "Neste ano, nasceu o russo Dostoiévski, autor de Crime e Castigo.",
+        "Neste ano, há registro do primeiro desembarque na Antártida, feito por um caçador de focas, embora haja quem conteste.",
+        "Neste ano, o atual Uruguai foi anexado ao reino português com o nome de Cisplatina.",
+        "Neste ano, entrou em vigor o tratado pelo qual a Espanha entregou a Flórida aos Estados Unidos.",
+        "Neste ano, o México conquistou a independência da Espanha.",
+        "Neste ano, o menino Louis Braille conheceu o código de pontos em relevo que inspiraria o seu alfabeto.",
+        "Neste ano, nasceu em Santa Catarina Anita Garibaldi, a \"heroína de dois mundos\".",
+        "Neste ano, Dom João voltou para Portugal e deixou o filho Pedro como regente do Brasil.",
+        "Neste ano, Portugal extinguiu oficialmente a Inquisição, que por séculos alcançou também o Brasil.",
+        "Neste ano, o general San Martín declarou em Lima a independência do Peru.",
+        "Neste ano, foi lançada a revista americana que ficaria famosa pelas capas de Norman Rockwell.",
+        "Neste ano, Constable pintou A Carroça de Feno, uma das paisagens mais queridas da Inglaterra.",
+        "Neste ano, os gregos se rebelaram contra o domínio otomano, numa luta pela independência.",
+        "Neste ano, Napoleão morreu exilado na ilha de Santa Helena.",
+        "Neste ano, saiu na Inglaterra a primeira edição do jornal hoje chamado The Guardian.",
+        "Neste ano, o indígena Sequoyah completou um sistema de escrita para a língua cherokee.",
+        "Neste ano, Faraday fez girar um fio com eletricidade, criando um precursor do motor elétrico."
+      ],
+      "etiquetas": [
+        "anos 1820"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Diário_do_Rio_de_Janeiro",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Der_Freischütz",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/1821_no_Brasil",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Fyodor_Dostoevsky",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Antarctica",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Província_Cisplatina",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Adams–Onís_Treaty",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mexican_War_of_Independence",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Louis_Braille",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Anita_Garibaldi",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/João_VI_de_Portugal",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Inquisição_em_Portugal",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/José_de_San_Martín",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Saturday_Evening_Post",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Hay_Wain",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Greek_War_of_Independence",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Napoleon",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Guardian",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Sequoyah",
+          "dicas": [
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Michael_Faraday",
+          "dicas": [
+            20
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          6,
+          7,
+          11
+        ],
+        "guerra": [
+          3,
+          8,
+          10,
+          13,
+          16,
+          17
+        ],
+        "ciencia": [
+          9,
+          20
+        ],
+        "musica": [
+          2
+        ],
+        "letras": [
+          1,
+          4,
+          15
+        ],
+        "sociedade": [
+          12,
+          14,
+          18,
+          19
+        ],
+        "natureza": [
+          5
+        ]
+      },
+      "brasil": [
+        1,
+        3,
+        6,
+        10,
+        11,
+        12
+      ]
+    },
+    {
       "id": "anos-1822",
       "categoria": "ano",
       "resposta": "1822",
@@ -446,6 +1413,1558 @@
         13,
         16,
         17,
+        19
+      ]
+    },
+    {
+      "id": "anos-1824",
+      "categoria": "ano",
+      "resposta": "1824",
+      "dicas": [
+        "Neste ano, chegaram a São Leopoldo os primeiros imigrantes alemães do Rio Grande do Sul.",
+        "Neste ano, nasceu em Londres a entidade de proteção aos animais hoje conhecida como RSPCA.",
+        "Neste ano, um inglês patenteou o cimento Portland, usado até hoje.",
+        "Neste ano, nasceu o francês Alexandre Dumas Filho, autor de A Dama das Camélias.",
+        "Neste ano, pela primeira vez um dinossauro ganhou um nome científico válido: o megalossauro.",
+        "Neste ano, o francês Lafayette, herói da independência americana, voltou aos Estados Unidos e foi recebido com festas.",
+        "Neste ano, o Brasil ganhou a sua primeira Constituição, outorgada por Dom Pedro I.",
+        "Neste ano, Montevidéu, último reduto da resistência portuguesa à nossa independência, enfim aderiu ao Brasil.",
+        "Neste ano, os britânicos entraram em guerra com a Birmânia e tomaram Rangum.",
+        "Neste ano, estourou em Pernambuco a Confederação do Equador, uma revolta republicana.",
+        "Neste ano, o poeta inglês Lord Byron morreu na Grécia, aonde fora lutar pela independência.",
+        "Neste ano, Beethoven, já surdo, estreou em Viena a Nona Sinfonia, a da Ode à Alegria.",
+        "Neste ano, Sadi Carnot publicou um estudo sobre máquinas a vapor que fundou a termodinâmica.",
+        "Neste ano, foi criada em Londres a National Gallery, um dos grandes museus de pintura do mundo.",
+        "Neste ano, a eleição presidencial dos Estados Unidos terminou sem que nenhum candidato tivesse maioria.",
+        "Neste ano, os Estados Unidos reconheceram a independência do Brasil.",
+        "Neste ano, Delacroix expôs em Paris um grande quadro sobre o massacre de gregos na ilha de Quios.",
+        "Neste ano, aos 15 anos, o jovem Louis Braille desenvolveu o seu sistema de leitura para cegos.",
+        "Neste ano, John Cadbury começou a vender chá, café e chocolate: origem da marca de chocolates Cadbury.",
+        "Neste ano, a batalha de Ayacucho, no Peru, selou o fim do domínio espanhol na América do Sul."
+      ],
+      "etiquetas": [
+        "anos 1820"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/São_Leopoldo",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Royal_Society_for_the_Prevention_of_Cruelty_to_Animals",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Portland_cement",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Alexandre_Dumas_fils",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Megalosaurus",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Gilbert_du_Motier,_Marquis_de_Lafayette",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Constituição_brasileira_de_1824",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/1824_no_Brasil",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/First_Anglo-Burmese_War",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Confederação_do_Equador",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Lord_Byron",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Symphony_No._9_(Beethoven)",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Reflections_on_the_Motive_Power_of_Fire",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/National_Gallery",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1824_United_States_presidential_election",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Brazil–United_States_relations",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Massacre_at_Chios",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Braille",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cadbury",
+          "dicas": [
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Ayacucho",
+          "dicas": [
+            20
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          7,
+          15,
+          16
+        ],
+        "guerra": [
+          8,
+          9,
+          10,
+          20
+        ],
+        "ciencia": [
+          3,
+          5,
+          13
+        ],
+        "musica": [
+          12
+        ],
+        "letras": [
+          4,
+          11,
+          14,
+          17
+        ],
+        "sociedade": [
+          1,
+          2,
+          6,
+          18,
+          19
+        ]
+      },
+      "brasil": [
+        1,
+        7,
+        8,
+        10,
+        16
+      ]
+    },
+    {
+      "id": "anos-1825",
+      "categoria": "ano",
+      "resposta": "1825",
+      "dicas": [
+        "Neste ano, foi concluído o canal que ligou os Grandes Lagos ao rio Hudson, abrindo caminho até Nova York.",
+        "Neste ano, Michael Faraday isolou pela primeira vez o benzeno.",
+        "Neste ano, nasceu no Rio o menino que seria o imperador Dom Pedro II.",
+        "Neste ano, o poeta russo Pushkin escreveu a peça Boris Godunov.",
+        "Neste ano, nasceu a Bolívia, batizada em homenagem a Simón Bolívar.",
+        "Neste ano, nasceu em Viena Johann Strauss Filho, o compositor do Danúbio Azul.",
+        "Neste ano, oficiais russos tentaram um levante em dezembro contra o novo czar e foram esmagados.",
+        "Neste ano, o Brasil entrou em guerra com Buenos Aires pela posse do atual Uruguai.",
+        "Neste ano, um francês lançou A Fisiologia do Gosto, livro clássico da gastronomia.",
+        "Neste ano, começaram em Londres as Palestras de Natal de ciência para jovens, que existem até hoje.",
+        "Neste ano, Frei Caneca, líder da Confederação do Equador, foi executado no Recife.",
+        "Neste ano, a França obrigou o Haiti a pagar uma enorme indenização para reconhecer a sua independência.",
+        "Neste ano, foi inaugurada na Inglaterra a primeira ferrovia pública do mundo a usar locomotivas a vapor.",
+        "Neste ano, Portugal finalmente reconheceu a independência do Brasil.",
+        "Neste ano, abriu em Moscou o novo prédio do Teatro Bolshoi, com um balé.",
+        "Neste ano, foi fundado o Diario de Pernambuco, o jornal mais antigo em circulação na América Latina.",
+        "Neste ano, na ilha de Java, o príncipe Diponegoro começou uma grande rebelião contra os holandeses.",
+        "Neste ano, um físico dinamarquês anunciou a descoberta do alumínio.",
+        "Neste ano, o socialista utópico Robert Owen comprou uma cidade nos Estados Unidos para criar uma comunidade ideal.",
+        "Neste ano, Rossini compôs uma ópera para festejar a coroação do rei francês Carlos X."
+      ],
+      "etiquetas": [
+        "anos 1820"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Erie_Canal",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Benzene",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Pedro_II_do_Brasil",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Boris_Godunov_(play)",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bolivia",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Johann_Strauss_II",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Decembrist_revolt",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guerra_da_Cisplatina",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Physiology_of_Taste",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Royal_Institution_Christmas_Lectures",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Frei_Caneca",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Haiti",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Stockton_and_Darlington_Railway",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tratado_do_Rio_de_Janeiro_(1825)",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bolshoi_Theatre",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Diario_de_Pernambuco",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Java_War",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Aluminium",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/New_Harmony,_Indiana",
+          "dicas": [
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Il_viaggio_a_Reims",
+          "dicas": [
+            20
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          3,
+          5,
+          7,
+          12,
+          14
+        ],
+        "guerra": [
+          8,
+          11,
+          17
+        ],
+        "ciencia": [
+          2,
+          10,
+          13,
+          18
+        ],
+        "musica": [
+          6,
+          20
+        ],
+        "letras": [
+          4,
+          9,
+          15
+        ],
+        "sociedade": [
+          1,
+          16,
+          19
+        ]
+      },
+      "brasil": [
+        3,
+        8,
+        11,
+        14,
+        16
+      ]
+    },
+    {
+      "id": "anos-1831",
+      "categoria": "ano",
+      "resposta": "1831",
+      "dicas": [
+        "Neste ano, portugueses e brasileiros brigaram nas ruas do Rio, na chamada Noite das Garrafadas.",
+        "Neste ano, nasceu o escocês Maxwell, que unificaria eletricidade, magnetismo e luz numa só teoria.",
+        "Neste ano, foi criada a Guarda Nacional, que daria a muito fazendeiro o título de coronel.",
+        "Neste ano, estreou em Milão a ópera Norma, de Bellini, a da ária Casta Diva.",
+        "Neste ano, o Brasil aprovou uma lei contra o tráfico de africanos que, ignorada, ficou conhecida como \"para inglês ver\".",
+        "Neste ano, Faraday descobriu a indução eletromagnética, o princípio dos geradores de eletricidade.",
+        "Neste ano, Dom Pedro I abdicou do trono e voltou para a Europa, deixando no Brasil um herdeiro ainda criança.",
+        "Neste ano, foi inaugurada uma nova Ponte de Londres, com a presença do rei.",
+        "Neste ano, a recém-independente Bélgica empossou o seu primeiro rei.",
+        "Neste ano, uma expedição britânica localizou pela primeira vez o polo norte magnético da Terra.",
+        "Neste ano, Mazzini fundou a Jovem Itália, movimento para unificar o país numa república.",
+        "Neste ano, a França criou a Legião Estrangeira.",
+        "Neste ano, surgiu em Boston o jornal abolicionista The Liberator, de William Lloyd Garrison.",
+        "Neste ano, o jovem Darwin embarcou no navio Beagle para uma viagem de volta ao mundo.",
+        "Neste ano, Victor Hugo publicou o romance do corcunda Quasímodo.",
+        "Neste ano, o americano Cyrus McCormick fez uma das primeiras demonstrações de sua ceifadeira mecânica.",
+        "Neste ano, Nat Turner liderou uma revolta de escravizados na Virgínia, nos Estados Unidos.",
+        "Neste ano, a melodia de Francisco Manuel da Silva, que viraria o Hino Nacional, foi tocada pela primeira vez.",
+        "Neste ano, nasceu o poeta Álvares de Azevedo, autor de Lira dos Vinte Anos.",
+        "Neste ano, foi sintetizado o clorofórmio, que depois faria fama como anestésico."
+      ],
+      "etiquetas": [
+        "anos 1830"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Noite_das_Garrafadas",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/James_Clerk_Maxwell",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guarda_Nacional_(Brasil)",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Norma_(opera)",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Lei_Feijó",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Michael_Faraday",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Abdicação_de_Pedro_I_do_Brasil",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/London_Bridge",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Leopold_I_of_Belgium",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/James_Clark_Ross",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Young_Italy",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/French_Foreign_Legion",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Liberator_(newspaper)",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Second_voyage_of_HMS_Beagle",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Hunchback_of_Notre-Dame",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cyrus_McCormick",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Nat_Turner's_Rebellion",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Hino_Nacional_Brasileiro",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Álvares_de_Azevedo",
+          "dicas": [
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Chloroform",
+          "dicas": [
+            20
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          7,
+          9,
+          11
+        ],
+        "guerra": [
+          1,
+          3,
+          12,
+          17
+        ],
+        "ciencia": [
+          2,
+          6,
+          20
+        ],
+        "musica": [
+          4,
+          18
+        ],
+        "letras": [
+          15,
+          19
+        ],
+        "sociedade": [
+          5,
+          8,
+          13,
+          16
+        ],
+        "natureza": [
+          10,
+          14
+        ]
+      },
+      "brasil": [
+        1,
+        3,
+        5,
+        7,
+        18,
+        19
+      ]
+    },
+    {
+      "id": "anos-1835",
+      "categoria": "ano",
+      "resposta": "1835",
+      "dicas": [
+        "Neste ano, o dinamarquês Andersen começou a publicar os seus contos de fadas.",
+        "Neste ano, o francês Tocqueville lançou o primeiro volume de A Democracia na América.",
+        "Neste ano, foi publicada a Kalevala, a grande epopeia da Finlândia.",
+        "Neste ano, estreou em Nápoles a ópera Lucia di Lammermoor, de Donizetti.",
+        "Neste ano, um homem tentou matar o presidente americano Andrew Jackson, mas as duas pistolas falharam.",
+        "Neste ano, foi instalada a Assembleia Legislativa da província de São Paulo, avó da atual Alesp.",
+        "Neste ano, o padre Feijó venceu a primeira eleição para regente único do Brasil.",
+        "Neste ano, nasceu o escritor Mark Twain, criador de Tom Sawyer.",
+        "Neste ano, colonos fundaram na Austrália a cidade de Melbourne.",
+        "Neste ano, estourou no Rio Grande do Sul a Revolução Farroupilha.",
+        "Neste ano, foi fundada em Niterói a primeira escola pública das Américas para formar professores.",
+        "Neste ano, um jornal de Nova York enganou leitores noticiando que havia vida na Lua.",
+        "Neste ano, africanos muçulmanos escravizados se revoltaram em Salvador, no levante dos Malês.",
+        "Neste ano, surgiu na França a Havas, primeira agência de notícias do mundo, avó da France-Presse.",
+        "Neste ano, o cometa Halley deu mais uma de suas passagens perto do Sol.",
+        "Neste ano, um enorme incêndio destruiu boa parte do centro financeiro de Nova York.",
+        "Neste ano, Madame Tussaud abriu em Londres o seu famoso museu de cera.",
+        "Neste ano, rodou o primeiro trem a vapor da Alemanha.",
+        "Neste ano, rebeldes tomaram Belém e deram início à Cabanagem.",
+        "Neste ano, Darwin chegou às ilhas Galápagos."
+      ],
+      "etiquetas": [
+        "anos 1830"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hans_Christian_Andersen",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Democracy_in_America",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Kalevala",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Lucia_di_Lammermoor",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Richard_Lawrence_(failed_assassin)",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Assembleia_Legislativa_do_Estado_de_São_Paulo",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Período_regencial_(Brasil)",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mark_Twain",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Melbourne",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Revolução_Farroupilha",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Escola_Normal_de_Niterói",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Great_Moon_Hoax",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Revolta_dos_Malês",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Havas",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Halley's_Comet",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Great_Fire_of_New_York",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Madame_Tussauds",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bavarian_Ludwig_Railway",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cabanagem",
+          "dicas": [
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Second_voyage_of_HMS_Beagle",
+          "dicas": [
+            20
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          5,
+          6,
+          7
+        ],
+        "guerra": [
+          10,
+          13,
+          19
+        ],
+        "ciencia": [
+          15,
+          18
+        ],
+        "musica": [
+          4
+        ],
+        "letras": [
+          1,
+          2,
+          3,
+          8,
+          17
+        ],
+        "sociedade": [
+          9,
+          11,
+          12,
+          14
+        ],
+        "natureza": [
+          16,
+          20
+        ]
+      },
+      "brasil": [
+        6,
+        7,
+        10,
+        11,
+        13,
+        19
+      ]
+    },
+    {
+      "id": "anos-1839",
+      "categoria": "ano",
+      "resposta": "1839",
+      "dicas": [
+        "Neste ano, um jovem Becquerel observou que a luz podia gerar eletricidade, base dos painéis solares.",
+        "Neste ano, africanos sequestrados se rebelaram e tomaram o navio negreiro Amistad.",
+        "Neste ano, Samuel Cunard ganhou o contrato do correio britânico que deu origem à famosa linha de navios Cunard.",
+        "Neste ano, começou a Guerra do Ópio entre britânicos e chineses.",
+        "Neste ano, nasceu em Alagoas Floriano Peixoto, o futuro \"Marechal de Ferro\".",
+        "Neste ano, o Instituto Histórico e Geográfico Brasileiro começou a publicar a sua revista.",
+        "Neste ano, o americano John Stephens visitou as ruínas maias de Copán, em Honduras, e ajudou a revelá-las ao mundo.",
+        "Neste ano, o alemão Theodor Schwann afirmou que os animais, como as plantas, são feitos de células.",
+        "Neste ano, nasceu no Rio o escritor Machado de Assis.",
+        "Neste ano, nasceu o pintor francês Paul Cézanne.",
+        "Neste ano, o Chile venceu a batalha de Yungay e acabou com a Confederação Peru-Boliviana.",
+        "Neste ano, os rebeldes da Balaiada tomaram a cidade de Caxias, no Maranhão.",
+        "Neste ano, Charles Goodyear descobriu a vulcanização da borracha.",
+        "Neste ano, correu-se na Inglaterra a primeira Grand National, que se tornaria uma famosa corrida de cavalos.",
+        "Neste ano, a França apresentou o daguerreótipo, o primeiro processo de fotografia a se espalhar pelo mundo.",
+        "Neste ano, Edgar Allan Poe publicou o conto A Queda da Casa de Usher.",
+        "Neste ano, em Laguna, Santa Catarina, a jovem Anita conheceu o italiano Giuseppe Garibaldi.",
+        "Neste ano, o Império Otomano proclamou um edito que abriu uma era de grandes reformas.",
+        "Neste ano, a expressão \"OK\" apareceu impressa pela primeira vez, num jornal de Boston.",
+        "Neste ano, as potências europeias assinaram o tratado que garantiu a independência e a neutralidade da Bélgica."
+      ],
+      "etiquetas": [
+        "anos 1830"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Photovoltaic_effect",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/La_Amistad",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cunard_Line",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/First_Opium_War",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Floriano_Peixoto",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Instituto_Histórico_e_Geográfico_Brasileiro",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/John_Lloyd_Stephens",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cell_theory",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Machado_de_Assis",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Paul_Cézanne",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Yungay",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Raimundo_Gomes",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Charles_Goodyear",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Grand_National",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Daguerreotype",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Fall_of_the_House_of_Usher",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Anita_Garibaldi",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Edict_of_Gülhane",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/OK",
+          "dicas": [
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Treaty_of_London_(1839)",
+          "dicas": [
+            20
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          5,
+          18,
+          20
+        ],
+        "guerra": [
+          4,
+          11,
+          12,
+          17
+        ],
+        "ciencia": [
+          1,
+          8,
+          13,
+          15
+        ],
+        "letras": [
+          9,
+          10,
+          16
+        ],
+        "esporte": [
+          14
+        ],
+        "sociedade": [
+          2,
+          3,
+          6,
+          19
+        ],
+        "natureza": [
+          7
+        ]
+      },
+      "brasil": [
+        5,
+        6,
+        9,
+        12,
+        17
+      ]
+    },
+    {
+      "id": "anos-1840",
+      "categoria": "ano",
+      "resposta": "1840",
+      "dicas": [
+        "Neste ano, a Inglaterra lançou o primeiro selo postal do mundo, o Penny Black.",
+        "Neste ano, nasceu o pintor francês Claude Monet, mestre do impressionismo.",
+        "Neste ano, o compositor Schumann enfim se casou com a pianista Clara, contra a vontade do pai dela.",
+        "Neste ano, chefes maoris e britânicos assinaram o Tratado de Waitangi, na Nova Zelândia.",
+        "Neste ano, Londres recebeu a primeira convenção mundial contra a escravidão.",
+        "Neste ano, um explorador francês, na Antártida, descobriu o pinguim-de-adélia e deu a ele o nome da mulher.",
+        "Neste ano, um cientista em Nova York fez uma das primeiras fotografias detalhadas da Lua.",
+        "Neste ano, a rainha Vitória se casou com o príncipe Albert, de vestido branco.",
+        "Neste ano, estreou em Paris a ópera A Filha do Regimento, de Donizetti.",
+        "Neste ano, terminou no Pará a Cabanagem, depois de anos de luta e milhares de mortos.",
+        "Neste ano, o futuro Duque de Caxias chegou ao Maranhão com a missão de acabar com a Balaiada.",
+        "Neste ano, o Golpe da Maioridade pôs Dom Pedro II no poder ainda adolescente.",
+        "Neste ano, começou a ser erguida em Londres a Coluna de Nelson, hoje na Trafalgar Square.",
+        "Neste ano, os restos mortais de Napoleão voltaram da ilha de Santa Helena para Paris.",
+        "Neste ano, os jardins de Kew, em Londres, viraram jardim botânico nacional.",
+        "Neste ano, a fotografia chegou ao Brasil: um abade francês mostrou o daguerreótipo ao jovem Dom Pedro II.",
+        "Neste ano, o Parlamento britânico aprovou a lei que uniu o Alto e o Baixo Canadá.",
+        "Neste ano, o suíço Agassiz publicou seu estudo sobre as geleiras, defendendo que houve uma era do gelo.",
+        "Neste ano, o francês Proudhon publicou o livro em que afirma que a propriedade é um roubo.",
+        "Neste ano, nasceu o russo Tchaikovsky, compositor de O Lago dos Cisnes."
+      ],
+      "etiquetas": [
+        "anos 1840"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Penny_Black",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Claude_Monet",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Robert_Schumann",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Treaty_of_Waitangi",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/World_Anti-Slavery_Convention",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Dumont_d'Urville",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/John_William_Draper",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Wedding_of_Queen_Victoria_and_Prince_Albert",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/La_fille_du_régiment",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cabanagem",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Luís_Alves_de_Lima_e_Silva",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Declaração_da_Maioridade",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Nelson's_Column",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Retour_des_cendres",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Kew_Gardens",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Fotografia_no_Brasil",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Act_of_Union_1840",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ice_age",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/What_Is_Property?",
+          "dicas": [
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pyotr_Ilyich_Tchaikovsky",
+          "dicas": [
+            20
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          4,
+          12,
+          14,
+          17
+        ],
+        "guerra": [
+          10,
+          11
+        ],
+        "ciencia": [
+          7,
+          15,
+          16,
+          18
+        ],
+        "musica": [
+          3,
+          9,
+          20
+        ],
+        "letras": [
+          2,
+          19
+        ],
+        "sociedade": [
+          1,
+          5,
+          8,
+          13
+        ],
+        "natureza": [
+          6
+        ]
+      },
+      "brasil": [
+        10,
+        11,
+        12,
+        16
+      ]
+    },
+    {
+      "id": "anos-1848",
+      "categoria": "ano",
+      "resposta": "1848",
+      "dicas": [
+        "Neste ano, morreu em Lisboa Martins Pena, o criador da comédia de costumes no teatro brasileiro.",
+        "Neste ano, jovens artistas ingleses fundaram a Irmandade Pré-Rafaelita.",
+        "Neste ano, começou a ser vendida a primeira goma de mascar comercial, feita de resina de árvore.",
+        "Neste ano, a França aboliu de vez a escravidão em suas colônias.",
+        "Neste ano, uma revolução em Paris derrubou o rei e proclamou a república na França.",
+        "Neste ano, aconteceu em Seneca Falls a primeira convenção pelos direitos das mulheres.",
+        "Neste ano, o sobrinho de Napoleão foi eleito presidente da França.",
+        "Neste ano, aos 18 anos, Francisco José, futuro marido de Sissi, virou imperador da Áustria.",
+        "Neste ano, um operário americano sobreviveu a uma barra de ferro que atravessou seu crânio, caso célebre da neurologia.",
+        "Neste ano, morreu Emily Brontë, a autora de O Morro dos Ventos Uivantes.",
+        "Neste ano, estourou em Pernambuco a Revolução Praieira.",
+        "Neste ano, nasceu em Guaratinguetá Rodrigues Alves, futuro presidente do Brasil.",
+        "Neste ano, terminou uma guerra em que o México perdeu para os Estados Unidos um território enorme.",
+        "Neste ano, Marx e Engels publicaram o Manifesto Comunista.",
+        "Neste ano, nos Estados Unidos, as irmãs Fox disseram ouvir batidas de espíritos, marco inicial do espiritismo moderno.",
+        "Neste ano, a Suíça virou um Estado federal, com uma nova Constituição.",
+        "Neste ano, acharam ouro na Califórnia, e começou uma famosa corrida atrás dele.",
+        "Neste ano, William Thomson, o futuro Lorde Kelvin, propôs uma escala de temperatura absoluta.",
+        "Neste ano, saiu o romance A Dama das Camélias, que inspiraria a ópera La Traviata.",
+        "Neste ano, foi criada a Biblioteca Pública de Boston, uma das pioneiras bibliotecas públicas americanas."
+      ],
+      "etiquetas": [
+        "anos 1840"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Martins_Pena",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pre-Raphaelite_Brotherhood",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Chewing_gum",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Abolitionism_in_France",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/French_Revolution_of_1848",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Seneca_Falls_Convention",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1848_French_presidential_election",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Franz_Joseph_I_of_Austria",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Phineas_Gage",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Emily_Brontë",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Revolução_Praieira",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Rodrigues_Alves",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Treaty_of_Guadalupe_Hidalgo",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Communist_Manifesto",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Fox_sisters",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Swiss_Federal_Constitution",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/California_gold_rush",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Kelvin",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/A_Dama_das_Camélias",
+          "dicas": [
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Boston_Public_Library",
+          "dicas": [
+            20
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          5,
+          7,
+          8,
+          12,
+          13,
+          16
+        ],
+        "guerra": [
+          11
+        ],
+        "ciencia": [
+          9,
+          18
+        ],
+        "letras": [
+          1,
+          2,
+          10,
+          14,
+          19
+        ],
+        "sociedade": [
+          3,
+          4,
+          6,
+          15,
+          17,
+          20
+        ]
+      },
+      "brasil": [
+        1,
+        11,
+        12
+      ]
+    },
+    {
+      "id": "anos-1850",
+      "categoria": "ano",
+      "resposta": "1850",
+      "dicas": [
+        "Neste ano, começou na China a Rebelião Taiping, uma das guerras civis mais mortais da história.",
+        "Neste ano, uma epidemia de febre amarela matou milhares de pessoas no Rio de Janeiro.",
+        "Neste ano, o alemão Reuter montou um serviço de notícias que usava pombos-correio.",
+        "Neste ano, morreu o francês Balzac, autor de A Comédia Humana.",
+        "Neste ano, o Brasil ganhou o seu Código Comercial.",
+        "Neste ano, estreou a ópera Lohengrin, de Wagner, a da marcha nupcial dos casamentos.",
+        "Neste ano, o Amazonas se separou do Pará e virou província.",
+        "Neste ano, nasceu o escocês Stevenson, autor de A Ilha do Tesouro.",
+        "Neste ano, Nathaniel Hawthorne publicou o romance A Letra Escarlate.",
+        "Neste ano, os Estados Unidos aprovaram uma lei que obrigava a devolver escravizados fugidos até dos estados livres.",
+        "Neste ano, o físico alemão Clausius lançou as bases da segunda lei da termodinâmica.",
+        "Neste ano, a Califórnia virou estado dos Estados Unidos.",
+        "Neste ano, o famoso diamante Koh-i-Noor foi entregue à rainha Vitória.",
+        "Neste ano, a Lei Eusébio de Queirós proibiu o tráfico de africanos para o Brasil.",
+        "Neste ano, uma expedição no Ártico descobriu a sonhada Passagem do Noroeste.",
+        "Neste ano, o pintor Courbet causou escândalo em Paris com o enorme quadro Um Enterro em Ornans.",
+        "Neste ano, foi fundada nos Estados Unidos a empresa American Express.",
+        "Neste ano, o doutor Hermann Blumenau chegou com colonos alemães e fundou a cidade que leva o seu nome.",
+        "Neste ano, a Lei de Terras pôs ordem na propriedade privada da terra no Brasil.",
+        "Neste ano, foi lançado o primeiro fio telegráfico sob o Canal da Mancha, entre Inglaterra e França, que logo falhou."
+      ],
+      "etiquetas": [
+        "anos 1850"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Taiping_Rebellion",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Febre_amarela",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Reuters",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Honoré_de_Balzac",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Código_Comercial_do_Brasil",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Lohengrin_(opera)",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Amazonas",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Robert_Louis_Stevenson",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Scarlet_Letter",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Fugitive_Slave_Act_of_1850",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Second_law_of_thermodynamics",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/California",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Koh-i-Noor",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Lei_Eusébio_de_Queirós",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Northwest_Passage",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/A_Burial_at_Ornans",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/American_Express",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Blumenau",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Lei_de_Terras",
+          "dicas": [
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Submarine_communications_cable",
+          "dicas": [
+            20
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          7,
+          10,
+          12,
+          19
+        ],
+        "guerra": [
+          1
+        ],
+        "ciencia": [
+          11,
+          20
+        ],
+        "musica": [
+          6
+        ],
+        "letras": [
+          4,
+          8,
+          9,
+          16
+        ],
+        "sociedade": [
+          3,
+          5,
+          13,
+          14,
+          17,
+          18
+        ],
+        "natureza": [
+          2,
+          15
+        ]
+      },
+      "brasil": [
+        2,
+        5,
+        7,
+        14,
+        18,
         19
       ]
     },
@@ -20839,7 +23358,7 @@
         "Neste ano, os brasileiros elegeram os parlamentares que escreveriam uma nova Constituição.",
         "Neste ano, o RPM lançou “Rádio Pirata ao Vivo”, um estouro de vendas.",
         "Neste ano, um reator explodiu na usina nuclear de Chernobyl, na União Soviética.",
-        "Neste ano, o cometa Halley voltou a passar perto da Terra.",
+        "Neste ano, uma sonda europeia fotografou de perto o cometa Halley, que voltava a passar pela Terra.",
         "Neste ano, a Legião Urbana lançou o álbum “Dois”, de “Eduardo e Mônica”.",
         "Neste ano, o primeiro-ministro da Suécia, Olof Palme, foi assassinado a tiros numa rua de Estocolmo.",
         "Neste ano, Xuxa estreou na Globo o “Xou da Xuxa”.",
@@ -20930,7 +23449,7 @@
           ]
         },
         {
-          "url": "https://en.wikipedia.org/wiki/Halley's_Comet",
+          "url": "https://en.wikipedia.org/wiki/Halley%27s_Comet",
           "dicas": [
             14
           ]

@@ -1,17 +1,17 @@
 {
   "versao": 1,
-  "total": 392,
+  "total": 405,
   "temas": [
     {
       "id": "anos",
       "nome": "Anos",
       "arquivo": "temas/anos.json",
-      "total": 147,
+      "total": 160,
       "porCategoria": {
         "pessoa": 0,
         "coisa": 0,
         "lugar": 0,
-        "ano": 147
+        "ano": 160
       }
     },
     {
