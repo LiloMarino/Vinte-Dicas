@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "total": 428,
+  "total": 471,
   "temas": [
     {
       "id": "anos",
@@ -30,10 +30,10 @@
       "id": "ciencia",
       "nome": "Ciência e tecnologia",
       "arquivo": "temas/ciencia.json",
-      "total": 19,
+      "total": 18,
       "porCategoria": {
         "pessoa": 6,
-        "coisa": 9,
+        "coisa": 8,
         "lugar": 4,
         "ano": 0
       }
@@ -42,11 +42,23 @@
       "id": "cultura-pop",
       "nome": "Cultura pop",
       "arquivo": "temas/cultura-pop.json",
-      "total": 20,
+      "total": 21,
       "porCategoria": {
         "pessoa": 7,
-        "coisa": 10,
+        "coisa": 11,
         "lugar": 3,
+        "ano": 0
+      }
+    },
+    {
+      "id": "digital",
+      "nome": "Digital",
+      "arquivo": "temas/digital.json",
+      "total": 43,
+      "porCategoria": {
+        "pessoa": 7,
+        "coisa": 35,
+        "lugar": 1,
         "ano": 0
       }
     },

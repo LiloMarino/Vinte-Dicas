@@ -1452,6 +1452,133 @@
           ]
         }
       ]
+    },
+    {
+      "id": "cultura-pop-programa-de-tv",
+      "categoria": "coisa",
+      "resposta": "Programa de TV",
+      "dicas": [
+        "Em 1951, um tipo meu, a primeira novela brasileira, mostrou um beijo, coisa inédita no ar por aqui.",
+        "Nos meus formatos com plateia no Brasil, ela costuma aplaudir, vaiar e participar de provas.",
+        "Nas novelas americanas, patrocinadores de sabão renderam a um tipo meu o nome de 'ópera do sabão'.",
+        "Num dos meus formatos com calouros, uma buzina de mão desclassificava quem ia mal.",
+        "Antes de existir uma série, costuma-se gravar um episódio de teste, chamado piloto.",
+        "Muitas vezes sou interrompido por intervalos de propaganda.",
+        "No Brasil, o nome de um instituto que media minha audiência virou gíria para dizer que algo faz sucesso.",
+        "Num exemplar meu, o apresentador atirava bacalhau na plateia para vender o estoque do patrocinador.",
+        "No Brasil, as reprises de um tipo meu, a novela, ganharam até título: \"Vale a Pena Ver de Novo\".",
+        "Num noticiário, eu levava no nome o de uma empresa de combustíveis e me dizia \"testemunha ocular\".",
+        "Documentários, comédias e realities são tipos de mim.",
+        "O engenheiro Charles Douglass ficou famoso por colocar em mim risadas gravadas.",
+        "O aparelhinho que permite ler o texto olhando para a câmera foi usado em mim pela primeira vez em 1950.",
+        "Posso ir ao ar ao vivo, mas quase sempre sou feito com antecedência.",
+        "Silvio Santos era um dos reis do meu tipo de auditório.",
+        "Uma sitcom dos anos 1950 foi pioneira ao ser gravada em película diante de uma plateia no estúdio.",
+        "Em 1928, uma peça de rádio virou o meu primeiro drama, visto em telinhas de poucos centímetros.",
+        "Posso ser dividido em temporadas e episódios.",
+        "O pioneiro meu no Brasil, ao vivo em 1950, quase não saiu porque uma câmera quebrou em cima da hora.",
+        "Em 1969, um telejornal brasileiro meu entrou no ar em rede nacional, com Cid Moreira."
+      ],
+      "etiquetas": [
+        "televisão"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Sua_Vida_Me_Pertence",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Programa_de_audit%C3%B3rio",
+          "dicas": [
+            2,
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Soap_opera",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Chacrinha",
+          "dicas": [
+            4,
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Television_pilot",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Television_show",
+          "dicas": [
+            6,
+            11,
+            14,
+            18
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ibope",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Reprise",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Rep%C3%B3rter_Esso",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Laugh_track",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Teleprompter",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/I_Love_Lucy",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Queen%27s_Messenger",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/TV_na_Taba",
+          "dicas": [
+            19
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Jornal_Nacional",
+          "dicas": [
+            20
+          ]
+        }
+      ]
     }
   ]
 }
