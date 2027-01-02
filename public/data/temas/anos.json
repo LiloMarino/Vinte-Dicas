@@ -152,6 +152,964 @@
       "brasil": []
     },
     {
+      "id": "anos-1755",
+      "categoria": "ano",
+      "resposta": "1755",
+      "dicas": [
+        "Neste ano, foi fundada em Genebra a Vacheron Constantin, fabricante de relógios de luxo que existe até hoje.",
+        "Neste ano, o vulcão Katla, na Islândia, entrou numa erupção que durou cerca de quatro meses.",
+        "Neste ano, o alemão Winckelmann publicou um ensaio que exaltava a arte grega como modelo a imitar.",
+        "Neste ano, os britânicos começaram a expulsar os colonos franceses da região canadense da Acádia.",
+        "Neste ano, um forte terremoto danificou centenas de prédios na cidade americana de Boston.",
+        "Neste ano, nasceu o médico inglês James Parkinson, que daria nome a uma doença.",
+        "Neste ano, um rei birmanês tomou um povoado, ampliou-o e o batizou de Rangum, ou Yangon.",
+        "Neste ano, o filósofo Kant publicou, sem assinar, um livro propondo como o Universo se formou.",
+        "Neste ano, a ilha da Córsega, rebelada contra Gênova, ganhou sua própria constituição.",
+        "Neste ano, as ondas de um tsunami nascido perto de Portugal chegaram ao litoral de Pernambuco e a Salvador.",
+        "Neste ano, um terremoto seguido de tsunami e incêndios arrasou Lisboa no Dia de Todos os Santos.",
+        "Neste ano, o jovem George Washington ajudou a salvar o que restou de um exército inglês arrasado por franceses e indígenas.",
+        "Neste ano, Samuel Johnson publicou em Londres o seu célebre dicionário da língua inglesa.",
+        "Neste ano, o filósofo Rousseau publicou seu famoso discurso sobre a origem da desigualdade entre os homens.",
+        "Neste ano, foi criada a Capitania de São José do Rio Negro, que deu origem ao atual estado do Amazonas.",
+        "Neste ano, foi fundada a Universidade de Moscou, que se tornaria a mais famosa da Rússia.",
+        "Neste ano, leis do governo português declararam livres os indígenas do Grão-Pará e Maranhão.",
+        "Neste ano, nasceu em Viena Maria Antonieta, futura rainha da França.",
+        "Neste ano, Portugal criou a Companhia do Grão-Pará e Maranhão, que teria o monopólio do comércio na região.",
+        "Neste ano, nasceu o médico alemão Samuel Hahnemann, o criador da homeopatia."
+      ],
+      "etiquetas": [
+        "terremoto de lisboa",
+        "iluminismo",
+        "século 18"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Vacheron_Constantin",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1755",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Johann_Joachim_Winckelmann",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Expulsion_of_the_Acadians",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1755_Cape_Ann_earthquake",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/James_Parkinson",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Yangon",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Universal_Natural_History_and_Theory_of_the_Heavens",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Corsican_Constitution",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Terramoto_de_Lisboa_de_1755",
+          "dicas": [
+            10,
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Braddock_Expedition",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/A_Dictionary_of_the_English_Language",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Discourse_on_Inequality",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Capitania_de_São_José_do_Rio_Negro",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Moscow_State_University",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Diretório_dos_Índios",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Marie_Antoinette",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Companhia_Geral_do_Grão-Pará_e_Maranhão",
+          "dicas": [
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Samuel_Hahnemann",
+          "dicas": [
+            20
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          9,
+          15,
+          17,
+          18
+        ],
+        "guerra": [
+          4,
+          12
+        ],
+        "ciencia": [
+          6,
+          8,
+          20
+        ],
+        "letras": [
+          3,
+          13,
+          14
+        ],
+        "sociedade": [
+          1,
+          7,
+          16,
+          19
+        ],
+        "natureza": [
+          2,
+          5,
+          10,
+          11
+        ]
+      },
+      "brasil": [
+        10,
+        15,
+        17,
+        19
+      ]
+    },
+    {
+      "id": "anos-1756",
+      "categoria": "ano",
+      "resposta": "1756",
+      "dicas": [
+        "Neste ano, a célebre fábrica francesa de porcelana mudou-se para Sèvres, por iniciativa de Madame de Pompadour.",
+        "Neste ano, portugueses e espanhóis mataram cerca de 1.500 guaranis na batalha de Caiboaté, no sul.",
+        "Neste ano, poetas portugueses fundaram em Lisboa a Arcádia Lusitana, academia literária.",
+        "Neste ano, o pai de um futuro gênio da música publicou um famoso método para aprender violino.",
+        "Neste ano, a tragédia \"Douglas\" estreou em Edimburgo com enorme sucesso, para escândalo da Igreja local.",
+        "Neste ano, o rei Frederico, o Grande, da Prússia, obrigou os camponeses a plantar batata.",
+        "Neste ano, foi criada em Londres a Marine Society, a mais antiga instituição de caridade para marinheiros.",
+        "Neste ano, nasceu o americano Aaron Burr, futuro vice-presidente dos Estados Unidos.",
+        "Neste ano, em Calcutá, prisioneiros britânicos foram trancados na cela apertada conhecida como \"Buraco Negro\".",
+        "Neste ano, nasceu em Salzburgo o compositor Wolfgang Amadeus Mozart.",
+        "Neste ano, começou a Guerra dos Sete Anos, que opôs Inglaterra e França em vários continentes.",
+        "Neste ano, o futuro Marquês de Pombal virou secretário do Reino, cargo de onde comandaria o governo de Portugal.",
+        "Neste ano, os franceses tomaram o porto de Mahón, na ilha de Minorca, de onde se diz que veio a maionese.",
+        "Neste ano, o russo Lomonosov fez uma experiência com frascos lacrados que antecipou descobertas de Lavoisier.",
+        "Neste ano, o líder guarani Sepé Tiaraju morreu lutando no atual Rio Grande do Sul.",
+        "Neste ano, Voltaire publicou um poema sobre o terremoto que havia destruído Lisboa.",
+        "Neste ano, um alvará português demarcou no vale do Douro a região que produz o vinho do Porto.",
+        "Neste ano, o químico Joseph Black publicou o estudo em que descreve o gás carbônico.",
+        "Neste ano, o Palácio de Catarina, joia do barroco russo, foi apresentado à imperatriz.",
+        "Neste ano, o sedutor Casanova fugiu pelo telhado da prisão do Palácio Ducal de Veneza."
+      ],
+      "etiquetas": [
+        "mozart",
+        "casanova",
+        "século 18"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Manufacture_nationale_de_S%C3%A8vres",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Batalha_de_Caiboaté",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Arcádia_Lusitana",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Leopold_Mozart",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Douglas_(play)",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://de.wikipedia.org/wiki/Kartoffelbefehl",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Marine_Society",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Aaron_Burr",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Black_Hole_of_Calcutta",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Seven_Years%27_War",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Sebasti%C3%A3o_Jos%C3%A9_de_Carvalho_e_Melo,_1st_Marquis_of_Pombal",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mayonnaise",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mikhail_Lomonosov",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Sepé_Tiaraju",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Po%C3%A8me_sur_le_d%C3%A9sastre_de_Lisbonne",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Douro_DOC",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1755",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Catherine_Palace",
+          "dicas": [
+            19
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Giacomo_Casanova",
+          "dicas": [
+            20
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          8,
+          12
+        ],
+        "guerra": [
+          2,
+          9,
+          11,
+          13
+        ],
+        "ciencia": [
+          14,
+          18
+        ],
+        "musica": [
+          4,
+          10
+        ],
+        "letras": [
+          3,
+          5,
+          16,
+          19
+        ],
+        "sociedade": [
+          1,
+          7,
+          15,
+          17,
+          20
+        ],
+        "natureza": [
+          6
+        ]
+      },
+      "brasil": [
+        2,
+        15
+      ]
+    },
+    {
+      "id": "anos-1763",
+      "categoria": "ano",
+      "resposta": "1763",
+      "dicas": [
+        "Neste ano, os espanhóis, comandados por Cevallos, tomaram a vila de Rio Grande, no atual Rio Grande do Sul.",
+        "Neste ano, o jornalista John Wilkes atacou um discurso do rei no número 45 do seu jornal e causou um escândalo.",
+        "Neste ano, falências espetaculares de banqueiros em Amsterdã espalharam uma crise financeira pela Europa.",
+        "Neste ano, o Tratado de Paris encerrou a Guerra dos Sete Anos, e a França entregou o Canadá aos ingleses.",
+        "Neste ano, morreu o abade Prévost, autor do romance \"Manon Lescaut\".",
+        "Neste ano, o jovem James Boswell conheceu o escritor Samuel Johnson, de quem seria o grande biógrafo.",
+        "Neste ano, foi apresentado à Royal Society o teorema de Bayes, até hoje muito usado no cálculo de probabilidades.",
+        "Neste ano, um incêndio destruiu o teatro que abrigava a Ópera de Paris.",
+        "Neste ano, a capital do Brasil foi transferida de Salvador para o Rio de Janeiro.",
+        "Neste ano, nasceu em Santos José Bonifácio, o futuro Patriarca da Independência.",
+        "Neste ano, num forte britânico cercado, deram a indígenas cobertores vindos do hospital de varíola.",
+        "Neste ano, nasceu Josefina, que se tornaria a primeira mulher de Napoleão e imperatriz dos franceses.",
+        "Neste ano, escravizados se rebelaram em Berbice, colônia holandesa que hoje faz parte da Guiana.",
+        "Neste ano, Mason e Dixon começaram a medir a famosa linha que separaria o norte e o sul dos Estados Unidos.",
+        "Neste ano, o rei da Inglaterra proibiu que seus colonos na América avançassem para o oeste.",
+        "Neste ano, a Prússia baixou um decreto pioneiro que tornava a escola obrigatória para meninos e meninas.",
+        "Neste ano, o menino Mozart partiu com a família numa grande turnê pela Europa como criança-prodígio.",
+        "Neste ano, Voltaire publicou o \"Tratado sobre a Tolerância\", que logo foi proibido.",
+        "Neste ano, o chefe indígena Pontiac atacou o forte britânico de Detroit e iniciou uma grande revolta.",
+        "Neste ano, foi inaugurada em Newport a sinagoga Touro, hoje a mais antiga de pé na América do Norte."
+      ],
+      "etiquetas": [
+        "brasil colônia",
+        "rio de janeiro",
+        "século 18"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Vice-Reino_do_Rio_da_Prata",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_North_Briton",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1763",
+          "dicas": [
+            3,
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Treaty_of_Paris_(1763)",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Antoine_Fran%C3%A7ois_Pr%C3%A9vost",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/James_Boswell",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bayes%27_theorem",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Salle_du_Palais-Royal",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Rio_de_Janeiro",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/José_Bonifácio_de_Andrada_e_Silva",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Siege_of_Fort_Pitt",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Joséphine_de_Beauharnais",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Berbice_slave_uprising",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mason%E2%80%93Dixon_line",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Prussian_education_system",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mozart_family_grand_tour",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Treatise_on_Tolerance",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pontiac%27s_War",
+          "dicas": [
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Touro_Synagogue",
+          "dicas": [
+            20
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          9,
+          10,
+          12,
+          15
+        ],
+        "guerra": [
+          1,
+          4,
+          11,
+          13,
+          19
+        ],
+        "ciencia": [
+          7,
+          14
+        ],
+        "musica": [
+          8,
+          17
+        ],
+        "letras": [
+          2,
+          5,
+          6,
+          18
+        ],
+        "sociedade": [
+          3,
+          16,
+          20
+        ]
+      },
+      "brasil": [
+        1,
+        9,
+        10
+      ]
+    },
+    {
+      "id": "anos-1769",
+      "categoria": "ano",
+      "resposta": "1769",
+      "dicas": [
+        "Neste ano, a Galeria Uffizi, em Florença, foi oficialmente aberta ao público.",
+        "Neste ano, a cidade natal de Shakespeare fez uma grande festa em homenagem ao escritor.",
+        "Neste ano, a Academia Real de Londres fez sua primeira exposição de verão, que acontece até hoje.",
+        "Neste ano, nasceu na ilha da Córsega o futuro imperador Napoleão Bonaparte.",
+        "Neste ano, uma expedição espanhola avistou pela primeira vez a baía de San Francisco.",
+        "Neste ano, o inglês Richard Arkwright patenteou uma máquina de fiar que ajudou a criar as fábricas.",
+        "Neste ano, o navegador inglês James Cook desembarcou na Nova Zelândia, só a segunda visita europeia conhecida.",
+        "Neste ano, James Watt patenteou o aperfeiçoamento que tornou a máquina a vapor muito mais econômica.",
+        "Neste ano, a França venceu a resistência e conquistou a Córsega.",
+        "Neste ano, nasceu em Berlim o naturalista Alexander von Humboldt, que exploraria a Amazônia.",
+        "Neste ano, astrônomos do mundo todo observaram Vênus passar na frente do Sol, e o capitão Cook registrou o fenômeno no Taiti.",
+        "Neste ano, nasceu o futuro duque de Wellington, o general britânico que enfrentou Napoleão em Waterloo.",
+        "Neste ano, foi fundado nos Estados Unidos o Dartmouth College, para formar missionários indígenas.",
+        "Neste ano, um raio atingiu um depósito de pólvora e devastou a cidade italiana de Brescia.",
+        "Neste ano, uma seca severa em Bengala, na Índia, deu início a uma fome que mataria milhões de pessoas.",
+        "Neste ano, um cometa brilhante cruzou o céu e depois ganhou o apelido de \"cometa de Napoleão\".",
+        "Neste ano, Basílio da Gama publicou o poema \"O Uraguai\", passado onde hoje é o Rio Grande do Sul.",
+        "Neste ano, os espanhóis fundaram San Diego, o primeiro povoado europeu na atual Califórnia.",
+        "Neste ano, o ceramista inglês Josiah Wedgwood abriu uma grande fábrica de louças chamada Etruria.",
+        "Neste ano, o francês Cugnot testou um veículo a vapor de três rodas, um antepassado do automóvel."
+      ],
+      "etiquetas": [
+        "napoleão",
+        "james cook",
+        "século 18"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Uffizi",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Shakespeare_Jubilee",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Royal_Academy_Summer_Exhibition",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Napoleon",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/San_Francisco_Bay",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Richard_Arkwright",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/First_voyage_of_James_Cook",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/James_Watt",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/French_conquest_of_Corsica",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Alexander_von_Humboldt",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1769",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Arthur_Wellesley,_1st_Duke_of_Wellington",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Dartmouth_College",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Brescia_explosion",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Great_Bengal_famine_of_1770",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Great_Comet_of_1769",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/O_Uraguai",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/San_Diego",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Josiah_Wedgwood",
+          "dicas": [
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Nicolas-Joseph_Cugnot",
+          "dicas": [
+            20
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          4
+        ],
+        "guerra": [
+          9,
+          12
+        ],
+        "ciencia": [
+          6,
+          8,
+          11,
+          16,
+          20
+        ],
+        "letras": [
+          1,
+          2,
+          3,
+          17
+        ],
+        "sociedade": [
+          13,
+          18,
+          19
+        ],
+        "natureza": [
+          5,
+          7,
+          10,
+          14,
+          15
+        ]
+      },
+      "brasil": [
+        17
+      ]
+    },
+    {
+      "id": "anos-1776",
+      "categoria": "ano",
+      "resposta": "1776",
+      "dicas": [
+        "Neste ano, saiu o primeiro volume de \"Declínio e Queda do Império Romano\", de Edward Gibbon.",
+        "Neste ano, o capitão James Cook partiu da Inglaterra na sua terceira e última grande viagem.",
+        "Neste ano, tropas portuguesas expulsaram os espanhóis da vila de Rio Grande, no atual Rio Grande do Sul.",
+        "Neste ano, foi lançada a pedra fundamental do Forte Príncipe da Beira, na atual Rondônia.",
+        "Neste ano, Adam Smith publicou \"A Riqueza das Nações\", obra fundadora da economia moderna.",
+        "Neste ano, nasceu em Moscou a companhia que viraria o famoso Balé Bolshoi.",
+        "Neste ano, o nome \"Estados Unidos\" foi adotado oficialmente pela primeira vez.",
+        "Neste ano, uma multidão derrubou em Nova York a estátua do rei George III, e o metal virou munição.",
+        "Neste ano, os espanhóis fundaram na Califórnia o forte e a missão que deram origem à cidade de San Francisco.",
+        "Neste ano, foi fundada na Baviera a sociedade secreta dos Illuminati.",
+        "Neste ano, o panfleto \"Senso Comum\", de Thomas Paine, convenceu muita gente a romper com o rei inglês.",
+        "Neste ano, um submarino de madeira chamado Tartaruga foi usado no primeiro ataque submarino de que há registro.",
+        "Neste ano, o estado de Nova Jersey adotou uma constituição que permitiu a mulheres com propriedades votar.",
+        "Neste ano, começaram a ser vendidas as primeiras máquinas a vapor aperfeiçoadas por James Watt.",
+        "Neste ano, nasceu o italiano Amedeo Avogadro, que deu nome a um famoso número da química.",
+        "Neste ano, a Espanha criou um novo vice-reino na América do Sul, o do Rio da Prata.",
+        "Neste ano, foi disputada na Inglaterra a primeira St Leger, uma das corridas de cavalos mais tradicionais do país.",
+        "Neste ano, George Washington atravessou o rio Delaware na noite de Natal para atacar de surpresa.",
+        "Neste ano, nasceu o alemão E.T.A. Hoffmann, autor do conto que inspirou o balé \"O Quebra-Nozes\".",
+        "Neste ano, as treze colônias inglesas da América declararam sua independência."
+      ],
+      "etiquetas": [
+        "estados unidos",
+        "independência",
+        "século 18"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_History_of_the_Decline_and_Fall_of_the_Roman_Empire",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Third_voyage_of_James_Cook",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Rio_Grande_(Rio_Grande_do_Sul)",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Forte_Príncipe_da_Beira",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Wealth_of_Nations",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bolshoi_Ballet",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Name_of_the_United_States",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bowling_Green_(New_York_City)",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/San_Francisco",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Illuminati",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Common_Sense",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Turtle_(submersible)",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_New_Jersey",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Watt_steam_engine",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Avogadro_constant",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Viceroyalty_of_the_R%C3%ADo_de_la_Plata",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/St_Leger_Stakes",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/George_Washington%27s_crossing_of_the_Delaware_River",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/E._T._A._Hoffmann",
+          "dicas": [
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/United_States_Declaration_of_Independence",
+          "dicas": [
+            20
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          7,
+          8,
+          13,
+          16,
+          20
+        ],
+        "guerra": [
+          3,
+          12,
+          18
+        ],
+        "ciencia": [
+          14,
+          15
+        ],
+        "musica": [
+          6
+        ],
+        "letras": [
+          1,
+          5,
+          11,
+          19
+        ],
+        "esporte": [
+          17
+        ],
+        "sociedade": [
+          4,
+          9,
+          10
+        ],
+        "natureza": [
+          2
+        ]
+      },
+      "brasil": [
+        3,
+        4
+      ]
+    },
+    {
       "id": "anos-1789",
       "categoria": "ano",
       "resposta": "1789",
@@ -291,6 +1249,396 @@
       "brasil": [
         3,
         18
+      ]
+    },
+    {
+      "id": "anos-1791",
+      "categoria": "ano",
+      "resposta": "1791",
+      "dicas": [
+        "Neste ano, Mozart morreu em Viena, aos 35 anos.",
+        "Neste ano, nasceu o inglês Michael Faraday, pioneiro do estudo da eletricidade e do magnetismo.",
+        "Neste ano, saiu em Londres o The Observer, hoje o jornal de domingo mais antigo do mundo.",
+        "Neste ano, os restos mortais de Voltaire foram levados para o Panteão de Paris.",
+        "Neste ano, os índios guaicurus, cavaleiros do Mato Grosso, assinaram um tratado de paz com os portugueses.",
+        "Neste ano, começou em São Domingos, atual Haiti, a grande revolta dos escravos.",
+        "Neste ano, a Polônia e a Lituânia aprovaram uma das primeiras constituições modernas do mundo.",
+        "Neste ano, Olympe de Gouges escreveu a Declaração dos Direitos da Mulher e da Cidadã.",
+        "Neste ano, um clérigo inglês descobriu o metal titânio, que depois ganharia o nome dos Titãs.",
+        "Neste ano, James Boswell publicou a biografia de Samuel Johnson, uma das mais famosas já escritas em inglês.",
+        "Neste ano, os deputados franceses aceitaram a proposta de adotar o sistema métrico.",
+        "Neste ano, o italiano Galvani publicou suas experiências com eletricidade e músculos de rãs.",
+        "Neste ano, uma multidão em Birmingham atacou a casa do cientista Joseph Priestley, dissidente religioso.",
+        "Neste ano, a França concedeu igualdade de direitos aos judeus, numa lei pioneira na Europa moderna.",
+        "Neste ano, o Portão de Brandemburgo, em Berlim, foi aberto à passagem pela primeira vez.",
+        "Neste ano, entraram em vigor as dez primeiras emendas à Constituição dos Estados Unidos, a Carta de Direitos.",
+        "Neste ano, uma cidade dos Estados Unidos proibiu jogar beisebol perto do salão de reuniões, para salvar as vidraças.",
+        "Neste ano, Luís XVI e Maria Antonieta tentaram fugir de Paris disfarçados, mas foram pegos.",
+        "Neste ano, estreou em Viena \"A Flauta Mágica\", ópera de Mozart.",
+        "Neste ano, a nova capital dos Estados Unidos recebeu o nome de Washington."
+      ],
+      "etiquetas": [
+        "mozart",
+        "revolução francesa",
+        "século 18"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Death_of_Mozart",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Michael_Faraday",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Observer",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Panth%C3%A9on",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guaicurus",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Haitian_Revolution",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1791",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Declaration_of_the_Rights_of_Woman_and_of_the_Female_Citizen",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Titanium",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Life_of_Samuel_Johnson",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/History_of_the_metric_system",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Luigi_Galvani",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Priestley_Riots",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Jewish_emancipation",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Brandenburg_Gate",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/United_States_Bill_of_Rights",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Origins_of_baseball",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Flight_to_Varennes",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Magic_Flute",
+          "dicas": [
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Washington,_D.C.",
+          "dicas": [
+            20
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          5,
+          7,
+          16,
+          18
+        ],
+        "guerra": [
+          6
+        ],
+        "ciencia": [
+          2,
+          9,
+          11,
+          12
+        ],
+        "musica": [
+          1,
+          19
+        ],
+        "letras": [
+          3,
+          10
+        ],
+        "esporte": [
+          17
+        ],
+        "sociedade": [
+          4,
+          8,
+          13,
+          14,
+          15,
+          20
+        ]
+      },
+      "brasil": [
+        5
+      ]
+    },
+    {
+      "id": "anos-1792",
+      "categoria": "ano",
+      "resposta": "1792",
+      "dicas": [
+        "Neste ano, os Estados Unidos criaram sua Casa da Moeda, na Filadélfia.",
+        "Neste ano, um oficial francês compôs \"A Marselhesa\", que viraria o hino da França.",
+        "Neste ano, Tiradentes foi enforcado no Rio de Janeiro.",
+        "Neste ano, uma multidão armada invadiu o Palácio das Tulherias, em Paris, onde vivia o rei Luís XVI.",
+        "Neste ano, o escocês William Murdoch começou a experimentar o gás de carvão para iluminação.",
+        "Neste ano, mais de mil negros americanos fundaram Freetown, a \"cidade livre\" que hoje é capital de Serra Leoa.",
+        "Neste ano, foi lançada a pedra fundamental da Casa Branca, em Washington.",
+        "Neste ano, foi criada no Rio uma academia militar considerada a primeira escola de engenharia das Américas.",
+        "Neste ano, Mary Wollstonecraft publicou um livro pioneiro em defesa dos direitos das mulheres.",
+        "Neste ano, nasceu o italiano Rossini, autor de \"O Barbeiro de Sevilha\".",
+        "Neste ano, a França aboliu a monarquia e proclamou sua primeira república.",
+        "Neste ano, o rei da Dinamarca anunciou o fim do tráfico de escravos em suas colônias no Caribe.",
+        "Neste ano, médicos declararam a rainha Dona Maria incapaz, e o filho, Dom João, assumiu o governo.",
+        "Neste ano, a guilhotina fez em Paris sua primeira vítima, um assaltante.",
+        "Neste ano, ladrões levaram as joias da coroa francesa, entre elas o diamante azul ligado ao famoso diamante Hope.",
+        "Neste ano, foi concluído em Veneza o teatro La Fenice, um dos mais famosos da ópera.",
+        "Neste ano, 24 corretores assinaram o acordo que deu origem à Bolsa de Nova York.",
+        "Neste ano, no Japão, o desabamento de parte de um vulcão e o tsunami que veio depois mataram cerca de 15 mil pessoas.",
+        "Neste ano, o jovem Beethoven se mudou de Bonn para Viena.",
+        "Neste ano, o rei Gustavo III da Suécia foi baleado num baile de máscaras."
+      ],
+      "etiquetas": [
+        "revolução francesa",
+        "idade moderna",
+        "século 18"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/United_States_Mint",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/A_Marselhesa",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tiradentes",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Insurrection_of_10_August_1792",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/William_Murdoch",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Freetown",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/White_House",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Real_Academia_de_Artilharia,_Fortificação_e_Desenho",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/A_Vindication_of_the_Rights_of_Woman",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Gioachino_Rossini",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/French_First_Republic",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Dano-Norwegian_slave_trade",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/João_VI_de_Portugal",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Guillotine",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Hope_Diamond",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/La_Fenice",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/New_York_Stock_Exchange",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1792_Unzen_landslide_and_tsunami",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven",
+          "dicas": [
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Assassination_of_Gustav_III",
+          "dicas": [
+            20
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          3,
+          7,
+          11,
+          12,
+          13,
+          20
+        ],
+        "guerra": [
+          4
+        ],
+        "ciencia": [
+          5,
+          8
+        ],
+        "musica": [
+          2,
+          10,
+          19
+        ],
+        "telas": [
+          16
+        ],
+        "letras": [
+          9
+        ],
+        "sociedade": [
+          1,
+          6,
+          14,
+          15,
+          17
+        ],
+        "natureza": [
+          18
+        ]
+      },
+      "brasil": [
+        3,
+        8,
+        13
       ]
     },
     {
