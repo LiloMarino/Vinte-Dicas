@@ -703,6 +703,188 @@
       ]
     },
     {
+      "id": "anos-1532",
+      "categoria": "ano",
+      "resposta": "1532",
+      "dicas": [
+        "Neste ano, o Parlamento de Paris mandou prender os mendigos e obrigá-los a limpar esgotos, acorrentados em pares.",
+        "Neste ano, uma vila do litoral paulista realizou a primeira eleição das Américas.",
+        "Neste ano, João Ramalho, português que vivia havia anos entre os índios do planalto paulista, encontrou Martim Afonso de Sousa.",
+        "Neste ano, o rei de Portugal escreveu avisando que ia repartir o Brasil em capitanias.",
+        "Neste ano, um incêndio numa capela queimou o Santo Sudário, deixando furos que aparecem até hoje no pano.",
+        "Neste ano, Cranach pintou uma Vênus nua que o metrô de Londres, séculos depois, chegou a vetar num cartaz de exposição.",
+        "Neste ano, Martim Afonso de Sousa fundou São Vicente, a primeira vila do Brasil.",
+        "Neste ano, Rabelais lançou o romance do gigante Pantagruel, assinando com um anagrama do próprio nome.",
+        "Neste ano, o jovem Calvino publicou seu primeiro livro, um comentário sobre o filósofo Sêneca.",
+        "Neste ano, na guerra entre dois irmãos pelo império inca, o exército de Huáscar foi arrasado e ele acabou preso.",
+        "Neste ano, Henrique VIII se reuniu em Calais com o rei da França para buscar apoio ao casamento com Ana Bolena.",
+        "Neste ano, com o autor já morto, foi finalmente impresso o livro “O Príncipe”, de Maquiavel.",
+        "Neste ano, começou em Paris a construção da igreja de Santo Eustáquio, que levaria cerca de um século para ficar pronta.",
+        "Neste ano, Francisco Pizarro fundou Piura, a primeira cidade espanhola do Peru.",
+        "Neste ano, Thomas More, o autor de “Utopia”, deixou o cargo de chanceler da Inglaterra.",
+        "Neste ano, um imperador prisioneiro prometeu encher um quarto de ouro pelo resgate, e a primeira remessa foi entregue.",
+        "Neste ano, a Bretanha foi oficialmente incorporada ao Reino da França.",
+        "Neste ano, o pintor Hans Holbein voltou para a Inglaterra, onde ganhou a proteção de Ana Bolena.",
+        "Neste ano, com uma tropa pequena, Francisco Pizarro armou uma emboscada e capturou o imperador inca Atahualpa.",
+        "Neste ano, Ana Bolena, ainda noiva do rei, ganhou o título de marquesa de Pembroke."
+      ],
+      "etiquetas": [
+        "incas",
+        "brasil colônia",
+        "renascimento"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1532",
+          "dicas": [
+            1,
+            16,
+            20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/São_Vicente,_São_Paulo",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/João_Ramalho",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Capitanias_do_Brasil",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Shroud_of_Turin",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://nzherald.co.nz/world/no-nude-love-goddesses-please-were-british/CLZP5FD2DWIGY5YTVUYEOLX73Q",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Martim_Afonso_de_Sousa",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pantagruel",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/John_Calvin",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Inca_Civil_War",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Henry_VIII",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Machiavelli",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Saint-Eustache,_Paris",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Piura",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Thomas_More",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Union_of_Brittany_and_France",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Hans_Holbein_the_Younger",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Cajamarca",
+          "dicas": [
+            19
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          2,
+          4,
+          11,
+          15,
+          16,
+          17
+        ],
+        "guerra": [
+          10,
+          19
+        ],
+        "letras": [
+          6,
+          8,
+          9,
+          12,
+          18
+        ],
+        "sociedade": [
+          1,
+          3,
+          7,
+          13,
+          14,
+          20
+        ],
+        "natureza": [
+          5
+        ]
+      },
+      "brasil": [
+        2,
+        3,
+        4,
+        7
+      ]
+    },
+    {
       "id": "anos-1543",
       "categoria": "ano",
       "resposta": "1543",
@@ -1062,6 +1244,578 @@
       },
       "brasil": [
         1
+      ]
+    },
+    {
+      "id": "anos-1565",
+      "categoria": "ano",
+      "resposta": "1565",
+      "dicas": [
+        "Dizem que, neste ano, o corsário inglês John Hawkins voltou da América levando para a Inglaterra o tabaco e a batata-doce.",
+        "Neste ano, a ilha de Malta resistiu a um cerco de quase quatro meses dos turcos otomanos.",
+        "Neste ano, um estudioso que servia ao duque da Baviera publicou um tratado sobre como montar o museu ideal.",
+        "Neste ano, os espanhóis criaram em Cebu seu primeiro povoado nas Filipinas.",
+        "Neste ano, um médico de Sevilha começou a publicar um livro sobre os remédios trazidos das Américas.",
+        "Neste ano, foi fundada na Flórida St. Augustine, hoje a cidade europeia mais antiga ainda habitada nos Estados Unidos continentais.",
+        "Neste ano, o imperador Akbar mandou reconstruir em arenito vermelho o Forte de Agra, na mesma cidade onde depois se ergueu o Taj Mahal.",
+        "Neste ano, Tintoretto terminou uma enorme “Crucificação” para uma confraria de Veneza.",
+        "Neste ano, Elizabeth I entregou a ilhota de Sark, onde hoje carros são proibidos, a um senhor feudal encarregado de afastar os piratas.",
+        "Neste ano, um explorador espanhol e um chefe das Filipinas selaram amizade num famoso “pacto de sangue”.",
+        "Neste ano, um naturalista suíço fez o primeiro registro conhecido do lápis.",
+        "Neste ano, um navegador espanhol achou a rota de volta pelo Pacífico, das Filipinas até o México.",
+        "Neste ano, o czar Ivan, o Terrível, criou a opríchnina, sua máquina de perseguir nobres.",
+        "Neste ano, Florença construiu em poucos meses o corredor suspenso de Vasari, para celebrar um casamento dos Médici.",
+        "Neste ano, a rainha Maria Stuart, da Escócia, se casou com o primo, Lorde Darnley.",
+        "Neste ano, Bruegel pintou o quadro de inverno “Os Caçadores na Neve”.",
+        "Neste ano, ficou pronta em Roma a Porta Pia, um portão da cidade desenhado por Michelangelo.",
+        "Neste ano, Estácio de Sá fundou a cidade de São Sebastião do Rio de Janeiro.",
+        "Neste ano, um pintor foi chamado para repintar partes nuas do “Juízo Final” de Michelangelo.",
+        "Neste ano, uma derrota militar selou o destino de Hampi, capital de um império indiano cujas ruínas hoje atraem turistas."
+      ],
+      "etiquetas": [
+        "rio de janeiro",
+        "filipinas",
+        "arte"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/John_Hawkins_(naval_commander)",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Great_Siege_of_Malta",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://de.wikipedia.org/wiki/Samuel_Quiccheberg",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1565",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Nicol%C3%A1s_Monardes",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/St._Augustine,_Florida",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Agra_Fort",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Tintoretto",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Sark",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Blood_compact",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Conrad_Gessner",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrés_de_Urdaneta",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Oprichnina",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Vasari_Corridor",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mary,_Queen_of_Scots",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Hunters_in_the_Snow",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Porta_Pia",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/História_da_cidade_do_Rio_de_Janeiro",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Daniele_da_Volterra",
+          "dicas": [
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Hampi",
+          "dicas": [
+            20
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          9,
+          10,
+          13,
+          15
+        ],
+        "guerra": [
+          2,
+          20
+        ],
+        "ciencia": [
+          3,
+          5,
+          11
+        ],
+        "letras": [
+          8,
+          16,
+          17,
+          19
+        ],
+        "sociedade": [
+          1,
+          4,
+          6,
+          7,
+          14,
+          18
+        ],
+        "natureza": [
+          12
+        ]
+      },
+      "brasil": [
+        18
+      ]
+    },
+    {
+      "id": "anos-1580",
+      "categoria": "ano",
+      "resposta": "1580",
+      "dicas": [
+        "Neste ano, um jesuíta italiano passou a servir na corte de Akbar, o grande imperador mogol.",
+        "Neste ano, frades carmelitas embarcaram para o Brasil numa frota que corsários e tempestades acabaram espalhando.",
+        "Neste ano, frades pagaram o resgate que libertou Cervantes, o futuro autor de “Dom Quixote”, do cativeiro em Argel.",
+        "Neste ano, o jovem Galileu entrou na Universidade de Pisa para estudar medicina, por insistência do pai.",
+        "Neste ano, Elizabeth I proibiu construir em volta de Londres para conter a peste, um antepassado dos cinturões verdes.",
+        "Neste ano, o espanhol Juan de Garay fundou de vez a cidade de Buenos Aires.",
+        "Neste ano, nasceu em Madri o escritor espanhol Quevedo, mestre do barroco.",
+        "Neste ano, um terremoto raro e forte no estreito de Dover foi sentido em Londres.",
+        "Neste ano, Francis Drake voltou à Inglaterra no navio Golden Hind, depois de dar a volta ao mundo.",
+        "Neste ano, a cidade japonesa de Nagasaki foi entregue ao comando dos padres jesuítas.",
+        "Neste ano, perto de Lisboa, o exército de Filipe II derrotou Dom António, o Prior do Crato.",
+        "Neste ano, foi criado o haras que deu origem aos cavalos lipizzanos, os brancos da famosa escola de equitação de Viena.",
+        "Pela data tradicional, foi neste ano que morreu Camões, autor de “Os Lusíadas”.",
+        "Neste ano, a Holanda passou a permitir o casamento civil, o que deu aos católicos um caminho para casar fora da igreja oficial.",
+        "Neste ano, morreu sem herdeiros o rei de Portugal, um cardeal, abrindo uma disputa pela coroa.",
+        "Neste ano, em Istambul, um dos maiores observatórios astronômicos da época foi destruído poucos anos depois de criado.",
+        "Neste ano, Portugal e Espanha passaram a ter o mesmo rei, e o Brasil entrou na chamada União Ibérica.",
+        "Neste ano, uma violenta pandemia de gripe se espalhou por vários continentes.",
+        "Neste ano, foi registrada em Londres uma balada chamada “Greensleeves”, nome de uma melodia que se toca até hoje.",
+        "Neste ano, Montaigne publicou pela primeira vez os seus “Ensaios”, dando nome a um gênero."
+      ],
+      "etiquetas": [
+        "união ibérica",
+        "drake",
+        "buenos aires"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rodolfo_Acquaviva",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Frutuoso_Barbosa",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Miguel_de_Cervantes",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Galileo_Galilei",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Green_belt",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Buenos_Aires",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Francisco_de_Quevedo",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1580_Dover_Straits_earthquake",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Francis_Drake",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Nagasaki",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Alcântara_(1580)",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Lipizzan",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/1580",
+          "dicas": [
+            13,
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1580",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Constantinople_observatory_of_Taqi_ad-Din",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/União_Ibérica",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1580_influenza_pandemic",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Greensleeves",
+          "dicas": [
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Essays_(Montaigne)",
+          "dicas": [
+            20
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          10,
+          15,
+          17
+        ],
+        "guerra": [
+          11
+        ],
+        "ciencia": [
+          4,
+          16
+        ],
+        "musica": [
+          19
+        ],
+        "letras": [
+          3,
+          7,
+          13,
+          20
+        ],
+        "sociedade": [
+          1,
+          2,
+          5,
+          6,
+          12,
+          14
+        ],
+        "natureza": [
+          8,
+          9,
+          18
+        ]
+      },
+      "brasil": [
+        2,
+        17
+      ]
+    },
+    {
+      "id": "anos-1582",
+      "categoria": "ano",
+      "resposta": "1582",
+      "dicas": [
+        "Neste ano, aos 18 anos, William Shakespeare se casou com Anne Hathaway, oito anos mais velha que ele.",
+        "Neste ano, nas Filipinas, soldados espanhóis em grande desvantagem numérica derrotaram piratas japoneses.",
+        "Neste ano, uma esquadra atacada de escorbuto chegou ao Rio, e o padre Anchieta organizou o socorro que deu origem à Santa Casa.",
+        "Neste ano, entrou em vigor o calendário do papa Gregório XIII, e de uma quinta-feira se pulou para uma sexta dez dias à frente.",
+        "Neste ano, Hideyoshi cercou o castelo de Takamatsu com diques, e a chuva transformou tudo em volta num lago.",
+        "Neste ano, o jesuíta Matteo Ricci desembarcou em Macau, para começar sua missão na China.",
+        "Neste ano, o samurai que traiu Oda Nobunaga foi derrotado poucos dias depois, na batalha de Yamazaki.",
+        "Neste ano, o rei James VI assinou a carta que criou a Universidade de Edimburgo.",
+        "Neste ano, o poderoso Oda Nobunaga, prestes a unificar o Japão, morreu após ser traído por um subordinado.",
+        "Neste ano, o sultão otomano festejou a circuncisão do filho com uma festa que durou 52 dias.",
+        "Neste ano, foi fundado em Salvador o Mosteiro de São Bento, o primeiro dos beneditinos nas Américas.",
+        "Neste ano, morreu a freira espanhola Teresa de Ávila, mística e reformadora, depois santa.",
+        "Neste ano, quatro jovens nobres japoneses partiram de Nagasaki numa embaixada para ver o papa.",
+        "Neste ano, o cossaco Yermak derrotou o cã Kuchum, no marco da conquista da Sibéria.",
+        "Neste ano, um terremoto arruinou Arequipa, no Peru.",
+        "Neste ano, Yasuke, o africano que virou samurai no Japão, lutou ao lado de seu senhor no dia em que este foi traído.",
+        "Neste ano, nobres escoceses sequestraram o rei James VI, de 16 anos, enquanto ele caçava.",
+        "Neste ano, o matemático Simon Stevin publicou tabelas de juros que os banqueiros até então não divulgavam.",
+        "Neste ano, o imperador Akbar, da Índia, criou uma nova religião, a “Fé Divina”.",
+        "Neste ano, foi posta numa praça de Florença a estátua de Giambologna “O Rapto das Sabinas”, hoje um cartão-postal da cidade."
+      ],
+      "etiquetas": [
+        "calendário",
+        "japão",
+        "shakespeare"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Anne_Hathaway_(wife_of_Shakespeare)",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1582_Cagayan_battles",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santa_Casa_da_Misericórdia_do_Rio_de_Janeiro",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Gregorian_calendar",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1582",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Matteo_Ricci",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Yamazaki",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/University_of_Edinburgh",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Oda_Nobunaga",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Surname-i_H%C3%BCmayun",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://www.salvadordabahia.com/?p=18513",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Teresa_of_Ávila",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Tenshō_embassy",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Yermak_Timofeyevich",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://es.wikipedia.org/wiki/Terremoto_de_Arequipa_de_1582",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Yasuke",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Raid_of_Ruthven",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Simon_Stevin",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Din-i_Ilahi",
+          "dicas": [
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Abduction_of_a_Sabine_Woman",
+          "dicas": [
+            20
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          10,
+          13,
+          17
+        ],
+        "guerra": [
+          2,
+          5,
+          7,
+          9,
+          16
+        ],
+        "ciencia": [
+          4,
+          18
+        ],
+        "letras": [
+          20
+        ],
+        "sociedade": [
+          1,
+          3,
+          8,
+          11,
+          12,
+          19
+        ],
+        "natureza": [
+          6,
+          14,
+          15
+        ]
+      },
+      "brasil": [
+        3,
+        11
       ]
     },
     {
@@ -1948,6 +2702,185 @@
       },
       "brasil": [
         10
+      ]
+    },
+    {
+      "id": "anos-1654",
+      "categoria": "ano",
+      "resposta": "1654",
+      "dicas": [
+        "Neste ano, os portugueses rebatizaram um forte holandês no Ceará, o mesmo que acabou dando nome à cidade de Fortaleza.",
+        "Neste ano, um alemão mostrou a força do ar com duas meias esferas de cobre unidas pelo vácuo.",
+        "Neste ano, Cromwell quis guiar a própria carruagem num parque de Londres, os cavalos dispararam e ele foi ao chão.",
+        "Neste ano, uma peça sobre a revolta do anjo Lúcifer estreou em Amsterdã e logo foi proibida.",
+        "Neste ano, o holandês Carel Fabritius pintou o pequeno quadro “O Pintassilgo”.",
+        "Neste ano, a rainha Cristina da Suécia abriu mão da coroa.",
+        "Neste ano, Cromwell uniu a Escócia à Inglaterra, com deputados escoceses no Parlamento inglês.",
+        "Neste ano, o padre Antônio Vieira pregou no Maranhão o famoso sermão em que fala aos peixes.",
+        "Neste ano, depois de uma forte experiência religiosa, Pascal passou a escrever sobre filosofia e teologia.",
+        "Neste ano, o governo de Cromwell proibiu as rinhas de galo, que viravam ponto de jogatina, bebedeira e briga.",
+        "Neste ano, o jovem Luís XIV, o futuro Rei Sol, foi coroado na catedral de Reims.",
+        "Neste ano, Rembrandt terminou o quadro de Betsabé no banho com uma carta na mão, hoje no Museu do Louvre.",
+        "Neste ano, a explosão de um depósito de pólvora arrasou um quarto da cidade de Delft, na Holanda.",
+        "Neste ano, os holandeses assinaram a rendição no Recife e acabou o domínio deles no Nordeste do Brasil.",
+        "Neste ano, nasceu em Pequim Kangxi, que viria a ser um dos imperadores que mais tempo governaram a China.",
+        "Neste ano, mudou-se para o Japão o monge chinês Ingen, que lá acabou virando o nome do feijão.",
+        "Neste ano, Pascal e Fermat trocaram cartas sobre jogos de azar e fizeram nascer a teoria das probabilidades.",
+        "Neste ano, judeus que saíram do Brasil chegaram a Nova Amsterdã, a futura Nova York, e formaram uma comunidade pioneira.",
+        "Neste ano, foi aberto em Oxford um café que hoje se apresenta como o mais antigo da Europa em funcionamento contínuo.",
+        "Por volta deste ano, um grão-duque de Florença, da família Médici, fez o primeiro termômetro moderno, com líquido num tubo."
+      ],
+      "etiquetas": [
+        "brasil holandês",
+        "ciência",
+        "suécia"
+      ],
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Fortaleza",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Magdeburg_hemispheres",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://www.gutenberg.org/cache/epub/51438/pg51438-images.html",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Lucifer_(play)",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Carel_Fabritius",
+          "dicas": [
+            5,
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Christina,_Queen_of_Sweden",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1654",
+          "dicas": [
+            7,
+            11
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Sermão_de_Santo_António_aos_Peixes",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Blaise_Pascal",
+          "dicas": [
+            9,
+            17
+          ]
+        },
+        {
+          "url": "https://distantreader.org/stacks/earlyprint/txt/A74509.txt",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bathsheba_at_Her_Bath_(Rembrandt)",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Insurreição_Pernambucana",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Kangxi_Emperor",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ingen",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Congregation_Shearith_Israel",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Queen's_Lane_Coffee_House",
+          "dicas": [
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Thermometer",
+          "dicas": [
+            20
+          ]
+        }
+      ],
+      "areas": {
+        "politica": [
+          3,
+          6,
+          7,
+          11,
+          15
+        ],
+        "guerra": [
+          1,
+          14
+        ],
+        "ciencia": [
+          2,
+          17,
+          20
+        ],
+        "letras": [
+          4,
+          5,
+          8,
+          12
+        ],
+        "sociedade": [
+          9,
+          10,
+          18,
+          19
+        ],
+        "natureza": [
+          13,
+          16
+        ]
+      },
+      "brasil": [
+        1,
+        8,
+        14,
+        18
       ]
     },
     {
