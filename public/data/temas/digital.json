@@ -84,7 +84,7 @@
         "Em Manchester, ganhei uma estátua num parque.",
         "Meus colegas da guerra me chamavam de \"Professor\".",
         "O maior prêmio da computação, muitas vezes chamado de \"Nobel da área\", leva meu nome.",
-        "Meu retrato está na nota de 50 libras do Banco da Inglaterra.",
+        "Em 2021, o Banco da Inglaterra lançou a nota de 50 libras com o meu retrato.",
         "Um filme com Benedict Cumberbatch contou minha história.",
         "Numa eleição da BBC em 2019, o público me escolheu o maior cientista do século 20.",
         "Propus um teste em forma de jogo para saber se uma máquina consegue se passar por gente.",
@@ -156,7 +156,7 @@
       "dicas": [
         "As primeiras fichas de biblioteca talvez tenham sido cartas de baralho, que eram brancas de um lado.",
         "Permito que vários programas consultem as mesmas informações ao mesmo tempo.",
-        "A lei brasileira apelidada de LGPD, de 2018, protege as informações pessoais que eu guardo.",
+        "Quem tem o sobrenome 'Null', que quer dizer nulo, sofre com formulários que me alimentam.",
         "Apps que descobrem o nome de uma música tocando comparam o som com milhões guardadas em mim.",
         "Dois advogados belgas criaram um arquivo com mais de 12 milhões de fichas e documentos.",
         "Quando informações minhas escapam sem autorização, fala-se em 'vazamento'.",
@@ -166,13 +166,13 @@
         "Boa parte de mim mora em grandes galpões, os data centers, que gastam muita energia elétrica.",
         "Costumo ser organizado em tabelas, com colunas.",
         "O número de onze dígitos que identifica cada brasileiro na Receita ajuda a achar cada um em mim.",
-        "No Brasil, o Cadastro Único, que reúne famílias de baixa renda, é um exemplo de mim.",
+        "O IMDb, site com fichas de filmes, séries e atores, é um exemplo famoso de mim.",
         "Antes do computador, fichas, pastas e arquivos de aço faziam o meu papel.",
         "No censo americano de 1890, cartões furados e máquinas de Herman Hollerith encurtaram a contagem.",
         "No caso Cambridge Analytica, informações de até 87 milhões de perfis do Facebook foram coletadas.",
         "No Brasil, quem se cadastra para doar medula óssea vai parar num de mim.",
         "No Brasil, a Serasa me alimenta para ajudar a decidir quem consegue crédito.",
-        "No Brasil, desde 2015, o cartório já pode registrar o bebê em mim ao emitir a certidão, com CPF.",
+        "O gênio do jogo Akinator, que adivinha em quem você pensou, usa um de mim que cresce quando ele erra.",
         "Os sistemas de reserva de passagem de avião dependem de mim."
       ],
       "etiquetas": [
@@ -195,7 +195,7 @@
           ]
         },
         {
-          "url": "https://pt.wikipedia.org/wiki/Lei_Geral_de_Prote%C3%A7%C3%A3o_de_Dados_Pessoais",
+          "url": "https://www.bbc.com/future/article/20160325-the-names-that-break-computer-systems",
           "dicas": [
             3
           ]
@@ -239,12 +239,11 @@
         {
           "url": "https://pt.wikipedia.org/wiki/Cadastro_de_Pessoas_F%C3%ADsicas",
           "dicas": [
-            12,
-            19
+            12
           ]
         },
         {
-          "url": "https://pt.wikipedia.org/wiki/Cadastro_%C3%9Anico",
+          "url": "https://en.wikipedia.org/wiki/IMDb",
           "dicas": [
             13
           ]
@@ -271,6 +270,12 @@
           "url": "https://pt.wikipedia.org/wiki/Serasa_Experian",
           "dicas": [
             18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Akinator",
+          "dicas": [
+            19
           ]
         },
         {
@@ -350,7 +355,7 @@
       "resposta": "Bitcoin",
       "dicas": [
         "Quem recebeu de mim o primeiro envio da história foi um programador chamado Hal Finney.",
-        "Em 2022, o Brasil ganhou uma lei de criptoativos que foi apelidada com o meu nome.",
+        "Em 2021, a Tesla passou a me aceitar na venda de carros e desistiu menos de dois meses depois.",
         "Em 2021, o meu criador ganhou um busto em Budapeste, mesmo sem ninguém saber quem ele é.",
         "Meu primeiro bloco traz a manchete de um jornal inglês sobre o socorro aos bancos.",
         "Quem ajuda a criar novas unidades de mim é chamado de minerador.",
@@ -362,7 +367,7 @@
         "Em 2013, um sujeito perdeu 7.500 de mim ao jogar fora, sem querer, um disco rígido.",
         "Quem perde a chave secreta da carteira perde o acesso a mim para sempre, sem ter a quem reclamar.",
         "A recompensa de quem me \"garimpa\" cai pela metade de tempos em tempos.",
-        "Já teve startup brasileira, a Yubb, que colocou parte do balanço em mim.",
+        "Fui a moeda do Silk Road, um mercado clandestino da internet que o FBI fechou em 2013.",
         "Em 2021, El Salvador me transformou em moeda oficial, junto com o dólar.",
         "Uma grande corretora minha no Japão, a Mt. Gox, quebrou em 2014 em meio a um sumiço milionário.",
         "Gasto tanta energia para ser produzido que viro briga ambiental.",
@@ -385,12 +390,9 @@
           ]
         },
         {
-          "url": "https://pt.wikipedia.org/wiki/Bitcoin",
+          "url": "https://en.wikipedia.org/wiki/Tesla,_Inc.",
           "dicas": [
-            2,
-            6,
-            14,
-            15
+            2
           ]
         },
         {
@@ -415,9 +417,22 @@
           ]
         },
         {
+          "url": "https://pt.wikipedia.org/wiki/Bitcoin",
+          "dicas": [
+            6,
+            15
+          ]
+        },
+        {
           "url": "https://decrypt.co/43923/bitcoins-logo-the-story-of-the-big-orange-b",
           "dicas": [
             9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Silk_Road_(marketplace)",
+          "dicas": [
+            14
           ]
         }
       ]
@@ -430,11 +445,11 @@
         "Meu primeiro modelo à venda levava umas 10 horas para carregar e só aguentava meia hora de conversa.",
         "No fim dos anos 1990, passei a ser vendido no Brasil em versão pré-paga, sem conta no fim do mês.",
         "Minha primeira ligação em público foi feita numa calçada de Nova York, em 1973.",
-        "A primeira ligação de teste no Brasil, em 1990, partiu do Aterro do Flamengo para um ministro.",
+        "O engenheiro que me criou se inspirou no relógio comunicador do detetive Dick Tracy, dos quadrinhos.",
         "Quem fez minha primeira ligação em público ligou justamente para o rival, na empresa concorrente.",
         "Meus torpedos tinham que caber em 160 caracteres.",
         "Uma lei brasileira de 2025 me barrou nas escolas, até na hora do recreio.",
-        "Me segurar enquanto dirige é infração gravíssima no Brasil.",
+        "Em 2016, o Brasil passou a tratar como infração gravíssima me segurar enquanto se dirige.",
         "Em 1994, a IBM lançou um modelo meu com tela de toque, que mandava fax e e-mail.",
         "Tenho um modo com nome de meio de transporte, que corta todos os meus sinais.",
         "Um jogo em que uma cobrinha vai crescendo virou febre em mim no fim dos anos 1990.",
@@ -473,10 +488,9 @@
           ]
         },
         {
-          "url": "https://www.mobiletime.com.br/museu-movel/27/01/2023/motorola-pt-550-o-primeiro-celular-do-brasil/",
+          "url": "https://whyy.org/segments/father-of-cell-phone-reflects-on-making-first-call-and-history-50-years-ago",
           "dicas": [
-            4,
-            19
+            4
           ]
         },
         {
@@ -553,6 +567,12 @@
           ]
         },
         {
+          "url": "https://www.mobiletime.com.br/museu-movel/27/01/2023/motorola-pt-550-o-primeiro-celular-do-brasil/",
+          "dicas": [
+            19
+          ]
+        },
+        {
           "url": "https://en.wikipedia.org/wiki/Nokia_tune",
           "dicas": [
             20
@@ -580,9 +600,9 @@
         "Um site de perguntas de programadores, o Stack Overflow, me proibiu poucos dias depois da estreia.",
         "Fui lançado no finzinho de novembro de 2022.",
         "Dois meses depois de nascer, já tinha 100 milhões de usuários.",
-        "O governo da Albânia fechou acordo para me usar na tradução de documentos da União Europeia.",
+        "Em 2024, uma das minhas vozes foi desligada por lembrar demais a da atriz Scarlett Johansson.",
         "Você me faz um pedido escrito ou falado, e eu respondo em texto.",
-        "Meu aplicativo para Android estreou em 2023, e o Brasil estava entre os primeiros países a recebê-lo.",
+        "Em 2023, o chefe da empresa que me criou foi demitido e voltou ao cargo em menos de uma semana.",
         "Em 2023, a Itália me bloqueou por um tempo, por causa da proteção de dados.",
         "Em 2025, virou febre me pedir para redesenhar fotos no estilo dos filmes do Studio Ghibli."
       ],
@@ -602,9 +622,7 @@
             11,
             12,
             13,
-            15,
-            16,
-            18
+            15
           ]
         },
         {
@@ -626,6 +644,18 @@
           ]
         },
         {
+          "url": "https://en.wikipedia.org/wiki/GPT-4o",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Removal_of_Sam_Altman_from_OpenAI",
+          "dicas": [
+            18
+          ]
+        },
+        {
           "url": "https://en.wikipedia.org/wiki/GPT_Image",
           "dicas": [
             20
@@ -640,7 +670,7 @@
       "dicas": [
         "Um pioneiro meu, o Z3, foi destruído num bombardeio a Berlim em 1943.",
         "Em 1969, Gilberto Gil cantou que eu faço quase tudo, mas sou mudo.",
-        "Por causa de uma reserva de mercado para quem me fabricava, os EUA ameaçaram o Brasil com sanções em 1987.",
+        "No filme '2001', de 1968, um de mim chamado HAL tenta matar os astronautas que pensam em desligá-lo.",
         "Um inglês do século XIX, Charles Babbage, é chamado de meu pai.",
         "Seis mulheres foram escolhidas para programar um gigante pioneiro meu e, em geral, ficaram sem crédito.",
         "Um companheiro meu de mesa ganhou o nome de um bicho, porque o fio parecia um rabo.",
@@ -676,7 +706,7 @@
           ]
         },
         {
-          "url": "https://www.reaganlibrary.gov/research/speeches/111387a",
+          "url": "https://en.wikipedia.org/wiki/HAL_9000",
           "dicas": [
             3
           ]
@@ -963,7 +993,7 @@
       "dicas": [
         "Ganhei um longa de animação em 2017, e a crítica detonou.",
         "Minha berinjela ganhou um duplo sentido que ninguém explica na mesa de jantar.",
-        "Num levantamento internacional de 2016, os três meus preferidos dos brasileiros incluíam o coração.",
+        "Um juiz do Canadá decidiu que um joinha meu, mandado por mensagem, valia como aceite de um contrato.",
         "O escritor Nabokov disse numa entrevista que devia existir um sinal tipográfico especial para o sorriso.",
         "Pareço ter parentesco com a palavra inglesa para \"emoção\", mas é pura coincidência.",
         "Ganhei um mosquito para ajudar a alertar sobre doenças como a dengue.",
@@ -975,7 +1005,7 @@
         "Em 2016, a Apple trocou meu revólver por uma pistola d'água.",
         "A Biblioteca do Congresso dos EUA tem uma versão do romance Moby Dick escrita comigo.",
         "Meu pêssego é usado muito mais para falar de bumbum do que de fruta.",
-        "Meu calendário, nos aparelhos da Apple, sempre marca 17 de julho.",
+        "O meu dia mundial é 17 de julho por causa da data desenhada no meu calendário do iPhone.",
         "O museu de arte moderna de Nova York guarda no acervo uma coleção minha de 1999.",
         "Um conjunto japonês de 1997, em preto e branco, já trazia um cocô.",
         "Antes de mim, o povo fazia carinhas com dois pontos, traço e parêntese.",
@@ -999,7 +1029,6 @@
             12,
             13,
             14,
-            15,
             16,
             17,
             19,
@@ -1007,14 +1036,25 @@
           ]
         },
         {
+          "url": "https://www.abajournal.com/news/article/thumbs-up-emoji-constituted-acceptance-of-texted-contract-canadian-judge-rules",
+          "dicas": [
+            3
+          ]
+        },
+        {
           "url": "https://pt.wikipedia.org/wiki/Emoji",
           "dicas": [
-            3,
             4,
             5,
             7,
             9,
             18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/World_Emoji_Day",
+          "dicas": [
+            15
           ]
         }
       ]
@@ -1043,7 +1083,7 @@
         "A história da minha criação virou filme em 2010, dirigido por David Fincher.",
         "O espaço do perfil em que os amigos deixavam recados ganhou o nome de Mural.",
         "Em 2006, deixei de ser só para estudantes e abri o cadastro para o público em geral.",
-        "Em mim existe o \"Cutucar\", um botão que não serve para nada específico."
+        "Lancei um botão chamado \"Cutucar\", que não tinha nenhuma finalidade específica."
       ],
       "etiquetas": [
         "redes sociais"
@@ -1112,7 +1152,7 @@
       "resposta": "Google",
       "dicas": [
         "Em 2010, transformei meu logotipo num Pac-Man que dava para jogar.",
-        "Minha primeira compra no Brasil foi uma empresa de busca de Belo Horizonte, em 2005.",
+        "Já escondi brincadeiras: escrevendo uma certa frase em inglês, a página inteira dava uma cambalhota na tela.",
         "Meu primeiro logotipo enfeitado, em 1998, avisava que os fundadores tinham ido ao festival Burning Man.",
         "Num Primeiro de Abril, fingi trocar meu nome pelo de uma cidade do Kansas: Topeka.",
         "Num dos meus primeiros passos, meu escritório foi a garagem de uma amiga dos fundadores, Susan Wojcicki.",
@@ -1145,7 +1185,7 @@
           ]
         },
         {
-          "url": "https://en.wikipedia.org/wiki/Akwan_Information_Technologies",
+          "url": "https://en.wikipedia.org/wiki/List_of_Google_Easter_eggs",
           "dicas": [
             2
           ]
@@ -1304,7 +1344,7 @@
         "No começo dos anos 1990, instalar um Windows podia exigir uma dúzia de disquetes meus ou mais.",
         "Um disco meu de 1956 tinha o tamanho de duas geladeiras grandes e guardava só 3,75 megabytes.",
         "Em 2022, o mundo jogou fora 62 milhões de toneladas de lixo eletrônico, cheio de partes minhas.",
-        "Uma lei brasileira de 2010 manda dar destino correto ao que sobra de mim quando viro lixo.",
+        "Um dos meus avós famosos, o primeiro mouse, era uma caixinha de madeira com duas rodas de metal.",
         "Quando a tela falha na hora de ligar, alguns computadores avisam o meu defeito com apitos.",
         "Costumo ter ventoinhas para não esquentar demais."
       ],
@@ -1400,7 +1440,7 @@
           ]
         },
         {
-          "url": "https://pt.wikipedia.org/wiki/Lixo_eletr%C3%B4nico",
+          "url": "https://en.wikipedia.org/wiki/Douglas_Engelbart",
           "dicas": [
             18
           ]
@@ -1434,12 +1474,12 @@
         "Quando comecei a aceitar vídeos, em 2013, eles podiam ter no máximo 15 segundos.",
         "Antes de ganhar meu nome atual, eu me chamava Burbn e servia até para combinar o fim de semana.",
         "O Facebook me comprou em 2012 por cerca de 1 bilhão de dólares.",
-        "Brasileiros me adoram: em 2016, três em cada quatro internautas do país já estavam em mim.",
+        "Em 2019, a foto de um simples ovo virou a mais curtida da minha história até então.",
         "Em 2012, mudei o contrato como se pudesse vender as fotos dos usuários, e tive de voltar atrás.",
         "Uma foto de julho de 2010, das primeiras que guardei, mostra um cachorro numa barraca de tacos no México.",
         "Nasci em 2010 só para aparelhos da Apple e só cheguei aos Android em 2012.",
         "As hashtags chegaram a mim em 2011, para ajudar a descobrir fotos e pessoas.",
-        "O Brasil foi o primeiro lugar escolhido para estrear os meus Reels, em 2019.",
+        "Quando comecei a testar esconder o número de curtidas das fotos, o Brasil entrou no teste.",
         "Um paulista, Mike Krieger, é um dos meus dois criadores.",
         "Meu nome mistura \"câmera instantânea\" com \"telegrama\".",
         "Em 2011, eu já tinha quase 4 milhões de usuários e só quatro funcionários.",
@@ -1461,7 +1501,6 @@
             8,
             9,
             10,
-            11,
             12,
             14,
             17,
@@ -1475,14 +1514,25 @@
             2,
             4,
             15,
-            16,
             18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Instagram_egg",
+          "dicas": [
+            11
           ]
         },
         {
           "url": "https://www.guinnessworldrecords.com/world-records/453679-first-photograph-uploaded-to-instagram",
           "dicas": [
             13
+          ]
+        },
+        {
+          "url": "https://tecnoblog.net/noticias/instagram-comeca-a-esconder-numero-de-likes-no-brasil/",
+          "dicas": [
+            16
           ]
         }
       ]
@@ -1503,7 +1553,7 @@
         "A primeira mensagem na minha precursora foi só \"lo\", o começo de uma palavra incompleta.",
         "Fotos e vídeos de gatos estão entre as coisas mais vistas em mim.",
         "Quase todo o tráfego de dados entre oceanos passa por cabos no fundo do mar, que me carregam.",
-        "No Brasil, uma lei de 2014 chamada Marco Civil estabelece regras para o meu uso.",
+        "O famoso 'erro 404', de página não encontrada, é um aviso que muita gente já viu em mim.",
         "Cheguei ao uso comercial no Brasil em 1995.",
         "Um programador escolheu o arroba para separar o nome da pessoa do nome da máquina no correio que viaja por mim.",
         "Tim Berners-Lee criou, no CERN, um sistema de páginas que funciona sobre mim.",
@@ -1586,7 +1636,7 @@
           ]
         },
         {
-          "url": "https://pt.wikipedia.org/wiki/Marco_Civil_da_Internet",
+          "url": "https://en.wikipedia.org/wiki/HTTP_404",
           "dicas": [
             12
           ]
@@ -1641,16 +1691,16 @@
       "resposta": "LAN house",
       "dicas": [
         "Muita gente ia até mim para entrar no MSN e no Orkut e imprimir trabalho.",
-        "Em 2006, o estado do Rio proibiu abrir novas de mim a menos de um quilômetro de escolas.",
+        "“Tem duas máquinas juntas?” era o que dois amigos já perguntavam no meu balcão.",
         "Em 2007, a maioria dos meus clientes era de homens das classes C, D e E.",
         "Em mim, a turma trocava tiro virtual até num mapa feito em casa que imitava a vila do Chaves.",
         "Em mim, o normal é pagar pela hora ou pelo minuto de uso.",
         "Não dá para falar de mim no Brasil sem lembrar do jogo de tiro Counter-Strike.",
-        "No Norte e no Nordeste, em 2007, cheguei a responder por quase 70% dos acessos à internet.",
+        "“Para de telar!” era o grito em mim contra quem espiava o monitor do adversário.",
         "Jogos como Ragnarök faziam a garotada comprar mais uma hora só para o personagem evoluir.",
         "Quem mais batia ponto em mim eram os jovens de 16 a 24 anos.",
-        "Em 2009, na zona rural, mais da metade dos brasileiros que navegavam passava por mim.",
-        "A Level Up, uma publicadora de jogos online, chegou a trabalhar com mais de 10 mil de mim no Brasil.",
+        "No GTA, bastava travar numa missão para surgir um palpiteiro atrás da minha cadeira pedindo: “me dá aqui”.",
+        "Teve de mim que dava meia hora extra para quem levasse um amigo.",
         "Fiz sucesso quando banda larga e computador bom para jogar ainda eram raros nas casas.",
         "A primeira de mim no Brasil, a Monkey, abriu em São Paulo em 1998.",
         "Tenho um parente com cafezinho: um dos pioneiros, o Cyberia, abriu em Londres em 1994.",
@@ -1672,21 +1722,22 @@
           "dicas": [
             1,
             8,
-            11,
             12
           ]
         },
         {
-          "url": "https://www.migalhas.com.br/quentes/26630/lei-sancionada-pela-governadora-rosinha-garotinho-proibe-abertura-de-lan-houses-a-menos-de-mil-metros-de-escolas",
+          "url": "https://www.legiaodosherois.com.br/lista/17-jogos-que-lotavam-as-lan-houses.html",
           "dicas": [
-            2
+            2,
+            7,
+            10,
+            11
           ]
         },
         {
           "url": "https://pt.wikipedia.org/wiki/Lan_house",
           "dicas": [
             3,
-            7,
             13
           ]
         },
@@ -1709,7 +1760,6 @@
           "url": "https://www.camara.leg.br/noticias/212181-maioria-de-acessos-a-internet-em-area-rural-e-feita-em-lan-houses/",
           "dicas": [
             9,
-            10,
             17
           ]
         },
@@ -1748,7 +1798,7 @@
         "Uma secretária criou, misturando tinta no liquidificador, o corretivo que apagava os erros feitos em mim.",
         "O meu arranjo de letras, o QWERTY, continua nos teclados de computador.",
         "Quem me usava só com dois dedos ganhava o apelido de 'catador de milho'.",
-        "A fábrica brasileira da Olivetti, em Guarulhos, parou de me produzir em 1996.",
+        "Em 'O Iluminado', o pai da família enche páginas e páginas em mim com a mesma frase.",
         "Um padre paraibano mostrou no Rio, em 1861, um parente meu com jeito de piano e 16 teclas.",
         "Na Índia, fiquei em escritórios de beira de rua, em parte porque a energia elétrica falhava.",
         "Com uma folha de papel carbono, eu fazia o original e a cópia de uma vez só.",
@@ -1797,7 +1847,7 @@
           ]
         },
         {
-          "url": "https://pt.wikipedia.org/wiki/M%C3%A1quina_de_escrever",
+          "url": "https://en.wikipedia.org/wiki/The_Shining_(film)",
           "dicas": [
             5
           ]
@@ -1950,7 +2000,7 @@
       "resposta": "Meme",
       "dicas": [
         "A menina que sorri diante de uma casa em chamas vendeu a foto, anos depois, como NFT por quase meio milhão de dólares.",
-        "A Universidade Federal Fluminense tem um museu dedicado a mim.",
+        "Pesquisadores da Universidade Federal Fluminense criaram um museu dedicado a mim.",
         "Um vídeo na piscina de um hotel, em 2010, me deu o bordão dos \"bons drink\".",
         "Meu nome vem de uma palavra grega que quer dizer imitação.",
         "Numa hora posso ser imagem, noutra vídeo ou GIF, e vou passando de celular em celular.",
@@ -1982,7 +2032,7 @@
           ]
         },
         {
-          "url": "https://museudememes.com.br/",
+          "url": "https://pt.wikipedia.org/wiki/Museu_de_Memes",
           "dicas": [
             2
           ]
@@ -2086,7 +2136,7 @@
         "Um italiano que estudava direito em Londres inventou em 1874 uma forma pioneira de mim.",
         "O professor preparava a prova numa folha especial, o estêncil, que me servia de matriz.",
         "Nas escolas brasileiras, as folhas saíam de mim com um cheiro forte de álcool.",
-        "Um dos primeiros fanzines do Brasil, o 'Ficção', de 1965, começou a ser impresso em mim.",
+        "Nos anos 1960, fãs de Jornada nas Estrelas me usavam para imprimir revistinhas sobre a série.",
         "Estudantes brasileiros me usavam para fazer jornais e espalhar suas ideias.",
         "Na Segunda Guerra, a resistência belga me usava para fazer jornais e panfletos clandestinos.",
         "Para preparar minha matriz na máquina de escrever, era preciso desativar a fita, e o tipo batia direto no papel.",
@@ -2142,7 +2192,7 @@
           ]
         },
         {
-          "url": "https://pt.wikipedia.org/wiki/Fanzine",
+          "url": "https://en.wikipedia.org/wiki/Spockanalia",
           "dicas": [
             15
           ]
@@ -2290,7 +2340,7 @@
         "Só em 2023 parei de enviar DVDs pelo correio.",
         "Antes de existir, testaram a ideia mandando um CD de música pelo correio, para ver se chegava inteiro.",
         "Comecei alugando filmes em discos que iam e voltavam pelo correio.",
-        "Desde 2021, também ofereço jogos de celular aos assinantes.",
+        "Em 2021, comecei a oferecer jogos de celular aos assinantes.",
         "Em 2007, o meu DVD de número 1 bilhão foi uma cópia do filme \"Babel\", enviada ao Texas.",
         "Em 2019, o filme Roma, que distribuí, teve 10 indicações ao Oscar.",
         "Meu primeiro envelope de DVD era branco, e não vermelho.",
@@ -2375,16 +2425,16 @@
         "Em mim, um texto carinhoso sobre um amigo só aparecia no perfil dele se ele aceitasse.",
         "No Brasil, o Facebook acabou me ultrapassando.",
         "Antes de mim, meu criador fez o Club Nexus, uma rede só para a Universidade de Stanford.",
-        "Uma empresa pagou R$ 2 mil a um jovem carioca para assumir a comunidade \"Eu AMO Floripa\", hospedada em mim.",
+        "Quando eu dava erro, vinha uma bronca em inglês: servidor malvado, nada de rosquinha para você!",
         "Nasci como um projeto paralelo de um funcionário do Google.",
         "Os recados que as pessoas deixavam na página umas das outras se chamavam scraps.",
         "Quem entrava em mim era recebido pela \"sorte do dia\".",
         "Em mim, muita gente cuidou da própria fazenda no jogo Colheita Feliz.",
         "O Google me desligou em 2014.",
         "Dava para descobrir quem tinha visitado o seu perfil em mim.",
-        "Depois de mim, meu criador lançou outra rede social, chamada Hello, que chegou ao Brasil.",
+        "No começo, só entrava em mim quem recebesse um convite de alguém que já estava lá.",
         "No começo, cada álbum meu aceitava só 12 fotos.",
-        "Em 2008, deixei de ser tocado na Califórnia e passei a ser operado pelo Google Brasil.",
+        "Muita gente criava em mim um bonequinho 3D parecido consigo, no aplicativo BuddyPoke.",
         "Se duas pessoas se colocassem em segredo na lista de paqueras, eu avisava que o interesse era mútuo.",
         "Minha comunidade de troca de músicas, a Discografias, passou de 900 mil membros antes de ser desativada.",
         "Herdei o nome do engenheiro turco que me projetou.",
@@ -2413,9 +2463,8 @@
           "dicas": [
             3,
             5,
-            7,
             12,
-            16,
+            14,
             18,
             19
           ]
@@ -2423,8 +2472,13 @@
         {
           "url": "https://canaltech.com.br/redes-sociais/quem-e-orkut-buyukkokten/",
           "dicas": [
-            6,
-            14
+            6
+          ]
+        },
+        {
+          "url": "https://www.seroundtable.com/archives/000945.html",
+          "dicas": [
+            7
           ]
         },
         {
@@ -2433,6 +2487,12 @@
             8,
             9,
             20
+          ]
+        },
+        {
+          "url": "https://tecnoblog.net/noticias/orkut-e-buddypoke-voltam-a-tona-com-avatares-do-facebook/",
+          "dicas": [
+            16
           ]
         }
       ]
@@ -2445,7 +2505,7 @@
         "Em 2023, o povo fez mais de 35 milhões de mim no valor de um centavo só.",
         "Um ganhador do Nobel de Economia disse que o Brasil, comigo, pode ter inventado o futuro do dinheiro.",
         "O engenheiro Carlos Eduardo Brandt, que chefiou minha equipe técnica, ganhou o apelido de meu \"pai\".",
-        "Em algumas lojas da Argentina, turista brasileiro paga comigo e escapa de trocar dinheiro.",
+        "Já teve loja na Argentina deixando turista brasileiro pagar comigo, sem precisar trocar dinheiro.",
         "Comigo dá até para sacar dinheiro vivo numa loja e receber troco.",
         "Meu nome não é sigla: remete a coisas da tecnologia, como o pixel.",
         "Quem me criou e me oferece no Brasil é o Banco Central.",
@@ -2530,8 +2590,8 @@
         "Há versões minhas dentro dos celulares e dos tablets.",
         "Um dos primeiros de mim à venda nasceu de uma encomenda japonesa para fazer calculadoras.",
         "Sou feito de transistores, pecinha cujo primeiro modelo, de 1947, rendeu um Nobel aos inventores.",
-        "Um dos meus nomes mais conhecidos pelo público é Pentium.",
-        "Em Porto Alegre, uma estatal que me desenvolvia ficou conhecida pelo 'chip do boi'.",
+        "Pentium foi um dos meus nomes mais conhecidos pelo público.",
+        "O robô Perseverance, em Marte, leva um de mim parente do que equipava o primeiro iMac.",
         "Sou fabricado numa sala milhares de vezes mais limpa que uma sala de cirurgia.",
         "Na pandemia, faltou tanto chip no mundo que até a fabricação de carros sofreu.",
         "Em 1994, um professor de matemática descobriu que um modelo meu errava certas divisões.",
@@ -2599,7 +2659,7 @@
           ]
         },
         {
-          "url": "https://pt.wikipedia.org/wiki/Ceitec",
+          "url": "https://en.wikipedia.org/wiki/PowerPC_7xx",
           "dicas": [
             12
           ]
@@ -2664,7 +2724,7 @@
         "Num cinema antigo, era preciso usar dois de mim para trocar de rolo sem parar o filme.",
         "Um modelo meu de slides, o Carousel, da Kodak, virou tema de um episódio da série \"Mad Men\".",
         "Nos anos 1950, virou moda me usar em casa para mostrar slides à família e aos amigos.",
-        "Hoje sou comum em salas de reunião, para mostrar apresentações.",
+        "Virei peça comum em salas de reunião, para mostrar apresentações.",
         "O holandês que descobriu a maior lua de Saturno é apontado como inventor da minha avó, a lanterna mágica.",
         "Antes da eletricidade, eu me virava com velas e lamparinas a óleo, e a imagem saía bem fraca."
       ],
@@ -2774,10 +2834,10 @@
       "categoria": "digital",
       "resposta": "QR Code",
       "dicas": [
-        "A empresa que me criou tem a patente, mas decidiu não cobrar pelo meu uso.",
+        "A empresa que me criou tinha a patente, mas preferiu não cobrar pelo uso do meu padrão.",
         "No Brasil, apareço na notinha de compra para o cliente consultar a nota no site da Fazenda.",
-        "Desde 2010, apareço impresso em passagens de trem na China.",
-        "No Brasil, meu primeiro anúncio publicitário saiu em 2007, de uma loja chamada Fast Shop.",
+        "Em 2010, comecei a aparecer impresso em passagens de trem na China.",
+        "Um anúncio no Super Bowl, comigo quicando pela tela, atraiu tanta gente que o aplicativo caiu.",
         "Na pandemia, virei o cardápio das mesas de restaurante.",
         "A proporção dos meus quadrados de canto foi escolhida por ser a que menos aparecia em material impresso.",
         "Bancos centrais já me imprimiram em cédulas comemorativas, como uma de Gana.",
@@ -2800,23 +2860,9 @@
       ],
       "fontes": [
         {
-          "url": "https://pt.wikipedia.org/wiki/C%C3%B3digo_QR",
-          "dicas": [
-            1,
-            4,
-            13,
-            17
-          ]
-        },
-        {
-          "url": "https://goias.gov.br/economia/sefaz-disponibiliza-consulta-da-nota-fiscal-eletronica-do-consumidor-por-qr-code/",
-          "dicas": [
-            2
-          ]
-        },
-        {
           "url": "https://en.wikipedia.org/wiki/QR_code",
           "dicas": [
+            1,
             3,
             5,
             6,
@@ -2833,6 +2879,25 @@
             19,
             20
           ]
+        },
+        {
+          "url": "https://goias.gov.br/economia/sefaz-disponibiliza-consulta-da-nota-fiscal-eletronica-do-consumidor-por-qr-code/",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://www.theverge.com/2022/2/13/22932397/coinbases-qr-code-super-bowl-ad-app-crash",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/C%C3%B3digo_QR",
+          "dicas": [
+            13,
+            17
+          ]
         }
       ]
     },
@@ -2846,7 +2911,7 @@
         "Quem fez um dos primeiros de mim, em 1839, teve de ficar parado um minuto ou mais diante da lente.",
         "Em 2013, o dicionário de Oxford me elegeu a palavra do ano.",
         "As cabines japonesas de adesivos com foto, dos anos 1990, são antepassadas minhas.",
-        "No Brasil, não dá para me fazer na hora de votar: a lei barra celular e câmera na cabine.",
+        "Em 2009, uma lei brasileira me barrou na hora do voto: nada de celular nem câmera na cabine.",
         "Minha busca pelo resultado perfeito inclui esticar o pescoço para fugir do queixo duplo.",
         "Um macaco apertou o botão da câmera de um fotógrafo e me fez, o que gerou briga na Justiça.",
         "Um videogame portátil da Nintendo teve talvez a primeira câmera virada para quem segurava o aparelho.",
@@ -2858,7 +2923,7 @@
         "Antes do Facebook dominar, eu bombava no MySpace.",
         "Um de mim com um monte de astros na festa do Oscar de 2014 virou o tuíte mais repassado até então.",
         "Num dos primeiros registros do meu nome, em 2002, um sujeito mostrava o lábio machucado num tombo depois de beber.",
-        "O bastão que me ajuda a caber mais gente chegou a ser proibido no sambódromo de São Paulo.",
+        "Em 2015, Kim Kardashian lançou um livro de mais de 300 páginas só com fotos minhas.",
         "Um astronauta que depois pisaria na Lua me fez do lado de fora da nave, em 1966.",
         "Muita gente me faz e posta esperando ganhar curtidas."
       ],
@@ -2896,13 +2961,13 @@
           ]
         },
         {
-          "url": "https://jovempan.com.br/politica/por-que-o-eleitor-nao-pode-levar-o-celular-para-a-cabine-de-votacao/",
+          "url": "https://jus.com.br/artigos/99952/celulares-cameras-filmadoras-e-votacao",
           "dicas": [
             6
           ]
         },
         {
-          "url": "https://exame.com/tecnologia/pau-de-selfie-esta-proibido-no-sambodromo-do-anhembi",
+          "url": "https://en.wikipedia.org/wiki/Kim_Kardashian",
           "dicas": [
             18
           ]
@@ -2914,7 +2979,7 @@
       "categoria": "digital",
       "resposta": "Sistema operacional",
       "dicas": [
-        "Uma versão brasileira minha foi batizada com a palavra tupi para 'menino': Kurumin.",
+        "No filme 'Ela', de 2013, um escritor solitário se apaixona por um de mim que fala com ele.",
         "O jogo Paciência que vinha comigo, e ensinou muita gente a usar o mouse, foi feito por um estagiário.",
         "Numa das minhas famílias mais usadas em casa, o nome quer dizer \"janelas\".",
         "Em muitos celulares, eu me chamo Android.",
@@ -2940,7 +3005,7 @@
       ],
       "fontes": [
         {
-          "url": "https://pt.wikipedia.org/wiki/Kurumin_Linux",
+          "url": "https://en.wikipedia.org/wiki/Her_(2013_film)",
           "dicas": [
             1
           ]
@@ -3071,7 +3136,7 @@
         "Quem me copia sem permissão é acusado de pirataria.",
         "Às vezes me deixam testar de graça por um tempo, e depois é preciso pagar para eu funcionar por inteiro.",
         "Uma sonda da NASA se perdeu em Marte porque uma parte de mim usava libras, e não o sistema métrico.",
-        "Em 2000, Porto Alegre começou a receber um grande fórum dedicado à minha versão \"livre\".",
+        "Em 2015, descobriram que a Volkswagen usava em mim um truque para enganar testes de poluição.",
         "Um clipe de papel falante, que vivia oferecendo ajuda no Office, era parte de mim e virou piada.",
         "Um matemático que também batizou o \"bit\" é apontado como o primeiro a usar o meu nome, em 1958.",
         "Na versão \"livre\" de mim, qualquer um pode estudar, modificar e repassar. Livre não quer dizer grátis.",
@@ -3137,7 +3202,7 @@
           ]
         },
         {
-          "url": "https://pt.wikipedia.org/wiki/Hist%C3%B3ria_do_software_livre_no_Brasil",
+          "url": "https://en.wikipedia.org/wiki/Volkswagen_emissions_scandal",
           "dicas": [
             11
           ]
@@ -3206,18 +3271,18 @@
         "Em 2017, anunciei uma vaga de \"presidente de playlists\", feita sob medida para Barack Obama.",
         "Sou grátis com anúncios, mas quem paga ouve sem propaganda.",
         "Meu nome surgiu quando um criador entendeu errado uma palavra gritada pelo outro, de outra sala.",
-        "No fim do ano, mostro a cada pessoa o que ela mais ouviu, numa retrospectiva chamada Wrapped.",
+        "Em 2016, lancei a retrospectiva Wrapped, para cada um rever o que andou ouvindo no ano.",
         "Em 2015, ganhei um modo que escolhia músicas no ritmo das passadas de quem estava correndo.",
         "Fui pensado como uma alternativa legal à pirataria de música.",
         "Uma banda lançou em mim um disco só de silêncio para juntar dinheiro e fazer shows de graça.",
-        "Cheguei ao Brasil em 2014.",
+        "Em 2022, o Camp Nou, estádio do Barcelona, ganhou o meu nome num acordo de patrocínio.",
         "Nasci na Suécia, em 2006.",
         "Meu logotipo é um círculo verde com três riscos curvos que lembram ondas de som.",
         "Em mim, as pessoas criam playlists e compartilham com os amigos.",
-        "Toda segunda-feira, monto para cada um a lista \"Descobertas da Semana\".",
+        "Em 2015, lancei a lista 'Descobertas da Semana', renovada toda segunda-feira.",
         "Além de música, também toco podcasts e audiolivros.",
         "Não pago um valor fixo por música: divido o dinheiro pela fatia de cada artista nas reproduções.",
-        "Desde 2014, dá para dividir um plano com a família inteira."
+        "Em 2014, lancei uma assinatura para a família inteira."
       ],
       "etiquetas": [
         "streaming",
@@ -3265,11 +3330,9 @@
           ]
         },
         {
-          "url": "https://pt.wikipedia.org/wiki/Spotify",
+          "url": "https://en.wikipedia.org/wiki/Spotify_Wrapped",
           "dicas": [
-            9,
-            13,
-            19
+            9
           ]
         },
         {
@@ -3279,9 +3342,21 @@
           ]
         },
         {
+          "url": "https://en.wikipedia.org/wiki/Camp_Nou",
+          "dicas": [
+            13
+          ]
+        },
+        {
           "url": "https://1000logos.net/spotify-logo/",
           "dicas": [
             15
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Spotify",
+          "dicas": [
+            19
           ]
         }
       ]
@@ -3358,11 +3433,11 @@
         "A Índia me baniu em 2020, depois de um confronto de fronteira com a China.",
         "As gêmeas alemãs Lisa e Lena ficaram famosas dublando músicas em mim e no aplicativo que absorvi.",
         "Fãs criaram em mim, cena por cena, um musical do filme Ratatouille.",
-        "Em 2025, comecei a vender produtos em vídeos e lives no Brasil, com uma loja própria.",
+        "Khaby Lame, que debocha de truques complicados sem dizer nada, virou em 2022 meu criador mais seguido.",
         "Em 2018, o apresentador Jimmy Fallon foi um dos famosos que começaram a me usar nos Estados Unidos.",
         "Na China eu tenho uma versão irmã, com outro nome: Douyin.",
         "Por minha causa, Memórias Póstumas de Brás Cubas fez sucesso lá fora depois da resenha de uma americana.",
-        "Já tive um serviço próprio só de músicas, que funcionou no Brasil e fechou em 2024.",
+        "A dança de 'Envolver', da Anitta, virou febre em mim em 2022 e ajudou a música a estourar no mundo.",
         "Minha turma que fala de livros, o BookTok, faz editoras e livrarias correrem atrás dos títulos.",
         "Os vídeos que me fizeram famoso são curtos e, na maioria das vezes, cheios de música e dança.",
         "Um vídeo de skate em mim fez a música \"Dreams\", do Fleetwood Mac, voltar às paradas depois de 43 anos.",
@@ -3384,9 +3459,7 @@
           "url": "https://pt.wikipedia.org/wiki/TikTok",
           "dicas": [
             1,
-            5,
             8,
-            9,
             10,
             11,
             16,
@@ -3414,6 +3487,18 @@
           ]
         },
         {
+          "url": "https://en.wikipedia.org/wiki/Khaby_Lame",
+          "dicas": [
+            5
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Envolver_(can%C3%A7%C3%A3o)",
+          "dicas": [
+            9
+          ]
+        },
+        {
           "url": "https://www.creativebloq.com/news/tiktok-logo-history",
           "dicas": [
             14
@@ -3438,7 +3523,7 @@
         "Passei mais de um mês bloqueado no Brasil em 2024.",
         "Em 2009, fui muito usado pela oposição nos protestos da eleição presidencial do Irã.",
         "Em 2023, troquei o nome e o desenho do logotipo por uma única letra.",
-        "Em 2009, uma construtora brasileira anunciou ter vendido por mim um apartamento de meio milhão de reais.",
+        "Em 2017, um rapaz pediu repasses para ganhar um ano de nuggets de graça e bateu um recorde em mim.",
         "No começo, meu nome era escrito sem nenhuma vogal.",
         "Lancei os \"Fleets\", publicações que sumiam em 24 horas, e desisti deles em menos de um ano.",
         "Quando eu ficava sobrecarregado, aparecia o desenho de uma baleia erguida por passarinhos.",
@@ -3481,7 +3566,7 @@
           ]
         },
         {
-          "url": "https://www.baguete.com.br/noticias/tecnisa-vende-apartamento-via-twitter",
+          "url": "https://en.wikipedia.org/wiki/Carter_Wilkerson",
           "dicas": [
             7
           ]
@@ -3506,7 +3591,7 @@
       "dicas": [
         "Fiz entregas de compras de mercado depois de comprar uma empresa forte na América Latina, a Cornershop.",
         "Depois da corrida, passageiro e motorista podem dar nota um ao outro, de uma a cinco estrelas.",
-        "Já tive um programa de rádio para os meus motoristas no Brasil.",
+        "No Dia do Gato, já levei filhotes de gato até as pessoas para quinze minutos de carinho.",
         "Nasci em São Francisco, na Califórnia.",
         "Desisti da China em 2016, vendendo a operação para a rival Didi.",
         "Fui criado em 2009 por Garrett Camp e Travis Kalanick.",
@@ -3514,15 +3599,15 @@
         "Minha estreia no Brasil foi no Rio de Janeiro, em 2014.",
         "Você me chama pelo celular, e um carro com motorista vai te buscar.",
         "Em 2014, comecei também a entregar comida.",
-        "Houve época em que o Brasil era meu segundo maior mercado no mundo.",
+        "Em 2022, minha história virou a série 'Super Pumped', com Joseph Gordon-Levitt no papel do chefe.",
         "Tive um projeto de aeronaves que decolam na vertical, que acabei vendendo em 2020.",
         "Em 2013, ofereci voo de helicóptero de Nova York até os Hamptons por 3 mil dólares.",
         "Meus criadores acharam caro demais pagar 800 dólares por um motorista particular num Ano-Novo.",
         "No começo, eu era um táxi de luxo, com carros como Mercedes e Escalade.",
         "Em 2016, comprei uma empresa de caminhões que andam sozinhos.",
-        "Quem inaugurou meu serviço em São Paulo foi a modelo Alessandra Ambrosio.",
+        "Meu nome vem do alemão e passa a ideia de algo 'acima' dos outros.",
         "Taxistas protestaram contra mim em várias partes do mundo.",
-        "Em 2016, um decreto do prefeito Fernando Haddad me regularizou na cidade de São Paulo.",
+        "Já usei um programa secreto para evitar dar corrida a fiscais em lugares onde eu era ilegal.",
         "O preço das minhas corridas muda conforme há mais ou menos motoristas para a procura."
       ],
       "etiquetas": [
@@ -3539,7 +3624,8 @@
             10,
             12,
             14,
-            16
+            16,
+            19
           ]
         },
         {
@@ -3549,25 +3635,39 @@
           ]
         },
         {
+          "url": "https://www.uber.com/en-US/blog/i-can-has-uberkittens",
+          "dicas": [
+            3
+          ]
+        },
+        {
           "url": "https://pt.wikipedia.org/wiki/Uber",
           "dicas": [
-            3,
             4,
             6,
             8,
             9,
-            11,
             15,
-            17,
             18,
-            19,
             20
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Pumped",
+          "dicas": [
+            11
           ]
         },
         {
           "url": "https://ca.news.yahoo.com/3-000-burn-uber-fly-154400179.html",
           "dicas": [
             13
+          ]
+        },
+        {
+          "url": "https://en.wiktionary.org/wiki/Uber",
+          "dicas": [
+            17
           ]
         }
       ]
@@ -3641,15 +3741,15 @@
       "resposta": "WhatsApp",
       "dicas": [
         "Em 2024, aprendi a transformar áudio em texto, para quem não pode ouvir na hora.",
-        "Para transferir dinheiro por mim, o Brasil teve de esperar: o Banco Central barrou a função em 2020.",
+        "Em 2021, uma pane me tirou do ar no mundo todo por umas seis horas, junto com o Instagram.",
         "Ganhei as mensagens de voz em 2013.",
         "A ideia inicial era só mostrar na agenda do celular se a pessoa estava no trabalho ou numa ligação.",
         "Meu cadastro usa o número do telefone, e puxo os contatos direto da agenda.",
         "As figurinhas chegaram a mim em 2018.",
         "Para me programar, meus criadores acharam um desenvolvedor russo num site de freelancers.",
         "Quando ganhei as reações, eram só seis, entre elas o joinha e as mãos juntas.",
-        "Tenho um recurso em que o áudio só pode ser ouvido uma vez e depois desaparece.",
-        "Dá para ouvir o áudio recebido em mim com o dobro da velocidade.",
+        "Em 2023, ganhei o áudio que só pode ser ouvido uma vez e depois desaparece.",
+        "Em 2021, passei a deixar o áudio recebido tocar com o dobro da velocidade.",
         "Nas primeiras versões eu travava tanto que um dos criadores pensou em desistir e procurar emprego.",
         "Já cobrei uma assinatura de 1 dólar por ano, depois do primeiro ano grátis.",
         "Em 2017, passei a mostrar no mapa, em tempo real, por onde a pessoa está andando.",
@@ -3670,15 +3770,19 @@
           "url": "https://pt.wikipedia.org/wiki/WhatsApp",
           "dicas": [
             1,
-            2,
             5,
             7,
             8,
-            9,
             10,
             13,
             16,
             19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2021_Facebook_outage",
+          "dicas": [
+            2
           ]
         },
         {
@@ -3687,6 +3791,7 @@
             3,
             4,
             6,
+            9,
             11,
             12,
             15,
@@ -3735,7 +3840,7 @@
         "Fiz de \"Hello\", da Adele, uma paródia sobre a senha do wi-fi.",
         "Sou comediante e meus shows de stand-up rodam o Brasil.",
         "Dublei o personagem Roger num filme da série A Era do Gelo.",
-        "Costumo gravar sem camisa, num quarto bagunçado e quase sem edição.",
+        "Fiquei conhecido por gravar sem camisa, num quarto bagunçado e quase sem edição.",
         "Em 2016, meu canal passou o Porta dos Fundos e virou o brasileiro com mais inscritos.",
         "Nasci em 1995 em Palmeira do Piauí."
       ],
@@ -3793,7 +3898,7 @@
         "Três países disputam minha invenção: Austrália, Estados Unidos e Holanda.",
         "Meu nome foi escolhido em parte por soar como aquele usado em aparelhos de som de alta qualidade.",
         "Um protótipo meu entrou numa exposição australiana que conta a história do mundo em 100 objetos.",
-        "Piraí, no interior do Rio, ficou conhecida por cobrir quase todo o município comigo, em obra da prefeitura.",
+        "A atriz Hedy Lamarr ajudou a inventar uma técnica de rádio que é vista como precursora de sinais como o meu.",
         "Meu nome foi criado por uma consultoria de marcas, a partir de uma lista de dez opções.",
         "Dá para entrar numa rede minha sem digitar a senha, só apontando a câmera para um quadradinho.",
         "Ajudo a descobrir onde um aparelho está quando o sinal de satélite falha.",
@@ -3835,7 +3940,7 @@
           ]
         },
         {
-          "url": "https://jornaldebrasilia.com.br/economia/projeto-pirai-digital-atraiu-empresas-e-impulsionou-economia-da-cidade/",
+          "url": "https://en.wikipedia.org/wiki/Hedy_Lamarr",
           "dicas": [
             7
           ]
@@ -3862,9 +3967,9 @@
       "dicas": [
         "Sou publicada em centenas de línguas diferentes.",
         "A Turquia bloqueou o meu acesso em 2017, e o bloqueio só caiu em 2020.",
-        "Minha versão em português começou em maio de 2001.",
+        "Em 2019, uma cópia da minha versão em inglês foi parar na Lua, numa nave israelense que se espatifou.",
         "Saí do ar por um dia em inglês, em 2012, para protestar contra um projeto de lei americano.",
-        "O primeiro editor da minha versão em português foi um engenheiro nascido em Moçambique.",
+        "Uma guerra totalmente inventada durou anos em mim e até ganhou selo de artigo bom.",
         "Muitos professores não deixam o aluno me citar como fonte no trabalho.",
         "Em 2014, ganhei um monumento numa cidade da Polônia.",
         "Em cada peça do meu logotipo há um sinal de um sistema de escrita diferente.",
@@ -3872,7 +3977,7 @@
         "Um artista calculou que minha versão em inglês daria mais de 7 mil livros de 700 páginas.",
         "Um apresentador de TV pediu ao público que escrevesse em mim que os elefantes africanos tinham triplicado.",
         "Sou escrita por voluntários.",
-        "Já propuseram separar minha versão em português numa só para o Brasil, mas a ideia não passou.",
+        "Um asteroide foi batizado em minha homenagem.",
         "De vez em quando, coloco um aviso no alto da página pedindo doações aos leitores.",
         "Meu símbolo é um globo de quebra-cabeça que ainda tem peças faltando.",
         "Meu fundador garantiu que eu nunca teria anúncios.",
@@ -3903,18 +4008,18 @@
           ]
         },
         {
-          "url": "https://pt.wikipedia.org/wiki/Wikip%C3%A9dia_em_portugu%C3%AAs",
+          "url": "https://en.wikipedia.org/wiki/Wikipedia",
           "dicas": [
             3,
-            5,
+            6,
+            10,
             13
           ]
         },
         {
-          "url": "https://en.wikipedia.org/wiki/Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_hoaxes_on_Wikipedia",
           "dicas": [
-            6,
-            10
+            5
           ]
         },
         {
@@ -3943,7 +4048,7 @@
       "categoria": "digital",
       "resposta": "YouTube",
       "dicas": [
-        "Minha primeira transmissão ao vivo no Brasil foi um show sertanejo, com Michel Teló e Luan Santana.",
+        "Um empresário descobriu Justin Bieber por acaso, ao ver em mim um vídeo do menino cantando.",
         "Meus três criadores trabalhavam juntos no PayPal.",
         "O Google me comprou em 2006 por 1,65 bilhão de dólares.",
         "Em 2006, uma empresa de tubos ficou fora do ar porque muita gente confundia o endereço dela com o meu.",
@@ -3951,17 +4056,17 @@
         "Meu contador costumava travar no número 301 enquanto eu conferia se as visualizações eram de verdade.",
         "Em 2020, lancei vídeos curtos na vertical para competir com o TikTok, os Shorts.",
         "Meu primeiro vídeo mostra um dos meus criadores num zoológico.",
-        "Canal que chega a 100 mil inscritos ganha de mim uma placa de prata.",
+        "Criei placas de premiação, e a de prata foi pensada para canais com 100 mil inscritos.",
         "Em 2021, escondi do público a contagem de \"não gostei\".",
         "A ideia original era ser um site de namoro em que cada pessoa se apresentava em vídeo.",
         "Um dos meus criadores se inspirou em não achar vídeos de um escândalo no Super Bowl e do tsunami de 2004.",
         "Em 2015, ganhei um aplicativo separado só para crianças.",
         "O clipe de um cantor coreano passou de 2 bilhões de exibições e estourou o limite do meu contador.",
         "Enquanto o vídeo carregava, dava para jogar o jogo da cobrinha usando as setas do teclado.",
-        "Quem paga a minha assinatura Premium assiste sem propaganda.",
+        "Lancei uma assinatura chamada Premium para quem queria assistir sem propaganda.",
         "Um anúncio em que Ronaldinho Gaúcho acerta a trave várias vezes foi o primeiro vídeo meu com 1 milhão de exibições.",
         "Num Primeiro de Abril, os destaques da minha página levavam todos a um clipe de Rick Astley.",
-        "No Brasil, ganhei um canal só de educação, em parceria com o Instituto Lemann.",
+        "Em 2020, a música infantil 'Baby Shark' virou o vídeo mais visto da minha história.",
         "A revista Time me elegeu a melhor invenção de 2006."
       ],
       "etiquetas": [
@@ -3970,16 +4075,20 @@
       ],
       "fontes": [
         {
+          "url": "https://en.wikipedia.org/wiki/Justin_Bieber",
+          "dicas": [
+            1
+          ]
+        },
+        {
           "url": "https://pt.wikipedia.org/wiki/YouTube",
           "dicas": [
-            1,
             2,
             3,
             4,
             8,
             15,
             16,
-            19,
             20
           ]
         },
@@ -4017,6 +4126,356 @@
           "url": "https://en.wikipedia.org/wiki/Ronaldinho",
           "dicas": [
             17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Baby_Shark",
+          "dicas": [
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "id": "digital-amazon",
+      "categoria": "digital",
+      "resposta": "Amazon",
+      "dicas": [
+        "Criei um site de pequenas tarefas pagas com o nome de um falso robô que jogava xadrez.",
+        "No começo, um aviso sonoro tocava a cada pedido, mas as vendas vieram tão depressa que tiveram de desligar.",
+        "A assistente de voz que lancei foi inspirada no computador da nave de Jornada nas Estrelas.",
+        "Comprei uma fabricante de robôs que levam coisas de um lado para outro dentro dos galpões.",
+        "Vendo tanta coisa que me apelidaram de \"a loja de tudo\".",
+        "Comecei vendendo livros pela internet.",
+        "Meu primeiro nome foi Cadabra, trocado porque um advogado ouviu e entendeu \"cadáver\", em inglês.",
+        "Antes de escolher meu nome, meu fundador registrou o endereço \"relentless.com\", \"implacável\", que passou a levar ao meu site.",
+        "Lancei o Kindle, um aparelho para ler livros digitais.",
+        "Patenteei a compra com um só clique, e até a Apple pagou para usar essa ideia.",
+        "Meu logotipo tem uma seta em forma de sorriso que vai do A ao Z.",
+        "Comecei na garagem de uma casa alugada, perto de Seattle.",
+        "Escolheram para mim um nome com \"A\", em parte para aparecer no topo das listas em ordem alfabética.",
+        "O primeiro livro que vendi foi um estudo sobre computadores e o pensamento, de Douglas Hofstadter.",
+        "Fiz na Inglaterra a minha primeira entrega a um cliente por drone.",
+        "Já lancei um botãozinho para grudar pela casa e pedir de novo produtos, como sabão em pó, num toque.",
+        "Comprei a MGM, o estúdio de cinema conhecido pelo leão que ruge.",
+        "Muita gente paga uma assinatura minha que junta entrega rápida com filmes e séries.",
+        "Na minha sede há três grandes esferas com cerca de 40 mil plantas.",
+        "No começo, as mesas dos meus funcionários eram portas com pés, porque saíam mais baratas."
+      ],
+      "etiquetas": [
+        "empresas",
+        "compras"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Amazon_Mechanical_Turk",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://www.aboutamazon.com/news/workplace/first-amazon-office-jeff-bezos-garage",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Amazon_Alexa",
+          "dicas": [
+            3
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/History_of_Amazon",
+          "dicas": [
+            4,
+            5,
+            7,
+            9,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Amazon_(company)",
+          "dicas": [
+            6
+          ]
+        },
+        {
+          "url": "https://www.mentalfloss.com/article/654621/why-relentless-redirects-amazon",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1-Click",
+          "dicas": [
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Amazon_Dash",
+          "dicas": [
+            16
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Amazon_Prime",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Amazon_Spheres",
+          "dicas": [
+            19
+          ]
+        },
+        {
+          "url": "https://www.aboutamazon.com/news/workplace/how-a-door-became-a-desk-and-a-symbol-of-amazon",
+          "dicas": [
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "id": "digital-ibm",
+      "categoria": "digital",
+      "resposta": "IBM",
+      "dicas": [
+        "Em 1994, lancei um celular com tela de toque, o Simon, apontado como o primeiro smartphone.",
+        "Para vender meu computador pessoal, usei em anúncios o Carlitos, personagem de Chaplin.",
+        "Antes dos computadores de hoje, vendi balanças e até fatiadores de queijo e de carne.",
+        "Em inglês, meu apelido é \"Big Blue\", a grande azul.",
+        "Meus funcionários tinham um livro de canções e cantavam hinos em homenagem à empresa.",
+        "Ajudei a criar o código de barras que o caixa do supermercado lê nos produtos.",
+        "Meu lema de uma só palavra, \"Think\" (\"Pense\"), virou plaquinha nas mesas dos funcionários.",
+        "Meu logotipo é todo cortado por listras.",
+        "Trabalhei com a NASA no programa Apollo, que levou o homem à Lua.",
+        "Criei a tarja magnética que fica atrás dos cartões de banco.",
+        "Em 2011, um computador meu venceu campeões de um famoso programa de perguntas da TV americana.",
+        "O desenho do meu famoso notebook preto foi inspirado no bentô, a marmita japonesa.",
+        "Meu computador pessoal virou padrão, e os parecidos de outras marcas eram chamados de \"compatíveis\".",
+        "Há quem jure que o nome de HAL, o computador de \"2001\", esconde o meu em código, mas os criadores negam.",
+        "O campeão de xadrez Garry Kasparov perdeu para uma máquina que eu construí.",
+        "Na Segunda Guerra, cheguei a fabricar fuzis para o esforço de guerra americano.",
+        "Nos anos 1960, numa experiência nos Laboratórios Bell, um computador meu aprendeu a cantar \"Daisy Bell\".",
+        "Contratei Jim Henson, o criador dos Muppets, para fazer filminhos engraçados para meus vendedores.",
+        "Inventei o disquete.",
+        "Meus cientistas escreveram o nome da empresa movendo 35 átomos, um por um."
+      ],
+      "etiquetas": [
+        "empresas",
+        "computador"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/IBM_Simon",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/IBM_Personal_Computer",
+          "dicas": [
+            2
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/History_of_IBM",
+          "dicas": [
+            3,
+            6,
+            9,
+            10,
+            15,
+            16,
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Big_Blue",
+          "dicas": [
+            4
+          ]
+        },
+        {
+          "url": "https://thenewstack.io/how-ibms-corporate-culture-evolved-work-songs-muppets-and-ai/",
+          "dicas": [
+            5,
+            18
+          ]
+        },
+        {
+          "url": "https://www.ibm.com/history/think",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Paul_Rand",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/IBM_Watson",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/ThinkPad",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/IBM_PC_compatible",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/HAL_9000",
+          "dicas": [
+            14
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Daisy_Bell",
+          "dicas": [
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/IBM_(atoms)",
+          "dicas": [
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "id": "digital-windows",
+      "categoria": "digital",
+      "resposta": "Windows",
+      "dicas": [
+        "A letra Comic Sans, pensada para os balões de um cachorro de desenho, acabou virando uma fonte extra minha.",
+        "Um sucesso dos Rolling Stones, \"Start Me Up\", embalou o comercial de uma versão minha.",
+        "Na minha primeira versão, os programas ficavam lado a lado: um não podia ficar por cima do outro.",
+        "Antes de ganhar meu nome, fui chamado por um tempo de \"Interface Manager\", o gerenciador de interface.",
+        "Jennifer Aniston e Matthew Perry, de Friends, estrelaram um vídeo em forma de seriado para me apresentar.",
+        "Travei ao vivo diante da imprensa quando ligaram um scanner, e Bill Gates brincou: \"por isso ainda não lançamos\".",
+        "A foto das colinas que usei era tão cara que nenhuma transportadora quis levar: o fotógrafo foi de avião entregar.",
+        "Sou feito pela mesma empresa do Xbox, do Word e do Excel.",
+        "Meu logotipo já foi uma bandeirinha tremulante com quadradinhos coloridos.",
+        "Algumas versões minhas dos anos 1990 podiam travar se ficassem 49,7 dias ligadas sem parar.",
+        "Em 2006, o prefeito de Nova York viu o meu Paciência aberto na tela de um funcionário, que acabou demitido.",
+        "Muitos teclados têm uma tecla com o meu logotipo.",
+        "Já vim com um joguinho de fliperama de tema espacial, em que você era um cadete subindo de patente.",
+        "Em 1995, teve gente fazendo fila na porta das lojas para comprar uma cópia minha.",
+        "Um sistema rival tinha nome tão parecido com o meu que minha dona foi à Justiça e acabou pagando para ele mudar.",
+        "Numa versão de 1995, ganhei o botão \"Iniciar\" num canto da tela.",
+        "No lançamento de uma versão minha, em 1995, o Empire State foi iluminado com as cores do meu logotipo.",
+        "Por décadas, não deixei criar uma pasta chamada \"CON\", um nome reservado desde o velho DOS.",
+        "Paint, Bloco de Notas e Calculadora já vinham comigo na primeira versão.",
+        "Um protetor de tela meu passeava sozinho por um labirinto de tijolos, com um rato e uma carinha sorridente."
+      ],
+      "etiquetas": [
+        "computador",
+        "programas"
+      ],
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Microsoft_Bob",
+          "dicas": [
+            1
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Windows_95",
+          "dicas": [
+            2,
+            5,
+            14,
+            16,
+            17
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Windows_1.0",
+          "dicas": [
+            3,
+            4,
+            19
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Windows_98",
+          "dicas": [
+            6,
+            10
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bliss_(image)",
+          "dicas": [
+            7
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Microsoft",
+          "dicas": [
+            8
+          ]
+        },
+        {
+          "url": "https://1000logos.net/windows-logo/",
+          "dicas": [
+            9
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Microsoft_Solitaire",
+          "dicas": [
+            11
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Windows_key",
+          "dicas": [
+            12
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/3D_Pinball",
+          "dicas": [
+            13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Lindows",
+          "dicas": [
+            15
+          ]
+        },
+        {
+          "url": "https://www.windowslatest.com/2026/10/19/why-windows-11-still-wont-let-you-name-a-file-con-and-microsofts-explanation-goes-back-to-ms-dos/",
+          "dicas": [
+            18
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/3D_Maze",
+          "dicas": [
+            20
           ]
         }
       ]

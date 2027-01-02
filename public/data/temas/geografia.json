@@ -275,7 +275,7 @@
         "Uma técnica minha conserta cerâmica quebrada deixando as emendas douradas à mostra.",
         "Entre os macacos que vivem aqui, alguns aprenderam a lavar a batata-doce antes de comer.",
         "Além das ilhas principais, tenho mais de 14 mil ilhas menores.",
-        "Depois da Segunda Guerra tive um surto de nascimentos, e hoje tenho poucos.",
+        "Depois da Segunda Guerra tive um surto de nascimentos, seguido de uma queda na natalidade.",
         "Minha monarquia é a mais antiga monarquia hereditária contínua do mundo.",
         "O curry é tão comido aqui que pode ser chamado de prato nacional.",
         "Em 2019, meu imperador abdicou e o filho assumiu o trono.",
@@ -383,8 +383,8 @@
         "Aqui se dirige pelo lado esquerdo da rua.",
         "Um bicho meu, o vombate, faz cocô em forma de cubo.",
         "Vive em mim um mamífero com bico de pato que bota ovos.",
-        "Já sediei os Jogos Olímpicos de verão duas vezes.",
-        "Apesar de não ficar na Europa, disputo o Eurovision, o festival da canção, desde 2015.",
+        "Sediei os Jogos Olímpicos de verão em 1956 e em 2000.",
+        "Apesar de não ficar na Europa, estreei em 2015 no Eurovision, o festival da canção.",
         "O inglês é o meu idioma na prática, mas nenhuma lei o declara oficial.",
         "Em 1932, meu exército foi à guerra contra emus, com resultado quase nulo.",
         "Aqui o voto é obrigatório, como no Brasil.",
@@ -1045,7 +1045,7 @@
         "Em 1957, quando eu fazia parte de outro país, saiu daqui o primeiro satélite artificial.",
         "Um engenheiro de programas criou aqui, nos anos 1980, o jogo Tetris, nas horas vagas.",
         "Na Sibéria, já fez 71 graus abaixo de zero no meu território.",
-        "Tenho onze fusos horários.",
+        "Em 2014, uma mudança na lei me deixou com onze fusos horários.",
         "Um czar meu criou um imposto para quem quisesse continuar de barba.",
         "Faço fronteira terrestre com 14 países.",
         "Uma ferrovia de cerca de 9 mil quilômetros me atravessa até o Extremo Oriente.",
@@ -1054,7 +1054,7 @@
         "O primeiro ser humano a ir ao espaço era um cosmonauta meu.",
         "Fui o centro de uma superpotência que disputou a Guerra Fria com os Estados Unidos.",
         "Minha segunda maior cidade já se chamou Petrogrado e Leningrado.",
-        "Sediei uma Copa do Mundo de futebol neste século.",
+        "Sediei a Copa do Mundo de futebol de 2018.",
         "Em 1908, uma explosão na minha Sibéria derrubou florestas inteiras, provavelmente por um objeto vindo do espaço.",
         "Tenho um lago que guarda mais de um quinto da água doce de superfície do mundo.",
         "Os montes Urais são a divisa tradicional entre as minhas partes em dois continentes.",
@@ -1073,7 +1073,6 @@
             3,
             4,
             6,
-            7,
             9,
             10,
             11,
@@ -1093,6 +1092,12 @@
           "url": "https://en.wikipedia.org/wiki/Tetris",
           "dicas": [
             5
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Time_in_Russia",
+          "dicas": [
+            7
           ]
         },
         {
@@ -1860,7 +1865,7 @@
       "resposta": "Chichén Itzá",
       "dicas": [
         "Quem bate palmas diante da minha pirâmide ouve um eco comparado ao canto de uma ave, o quetzal.",
-        "Desde 2006 ninguém pode mais subir a minha pirâmide: uma turista de 80 anos caiu e morreu.",
+        "Em 2006, proibiram subir a minha pirâmide principal depois que uma turista de 80 anos caiu e morreu.",
         "Uma obra de pista de pouso revelou, perto do meu poço sagrado, restos de mais de cem crianças.",
         "Tenho um prédio redondo apelidado de \"O Caracol\", por causa da escada em espiral.",
         "Fui uma das maiores cidades dos maias.",
@@ -2223,7 +2228,7 @@
         "Tenho uma estação de esqui coberta, com neve e até pinguins.",
         "Tenho um hotel de luxo com o formato de uma vela de barco.",
         "Antes dos arranha-céus, eu era um povoado que vivia de pérolas e de pesca.",
-        "Minha polícia tem carros como Lamborghini e Bugatti.",
+        "Minha polícia já pôs na frota carros como Lamborghini e Bugatti.",
         "Um lago artificial no meu centro tem fontes que “dançam” em espetáculos coreografados.",
         "Aqui fica o Burj Khalifa, o prédio mais alto do mundo quando inaugurado, em 2010.",
         "Tenho um mirante de 150 metros de altura em forma de moldura gigante.",
@@ -2758,7 +2763,7 @@
       "resposta": "Tóquio",
       "dicas": [
         "A estátua do cão Hachiko lembra um animal que esperava o dono numa estação minha.",
-        "Tenho a estação de trem mais movimentada do mundo.",
+        "Em 2018, minha estação de Shinjuku, com 3,59 milhões de pessoas por dia, era a mais movimentada do mundo.",
         "O monstro Godzilla já destruiu meus prédios nos filmes.",
         "No meu mercado de Tsukiji, visitantes acordavam cedo para ver o leilão de atum.",
         "Em 1990, o terreno do palácio que fica no meu centro valia, numa estimativa, mais que a Califórnia inteira.",
@@ -2790,17 +2795,9 @@
           ]
         },
         {
-          "url": "https://en.wikipedia.org/wiki/Tokyo",
+          "url": "https://en.wikipedia.org/wiki/Shinjuku_Station",
           "dicas": [
-            2,
-            5,
-            7,
-            9,
-            10,
-            16,
-            17,
-            19,
-            20
+            2
           ]
         },
         {
@@ -2813,6 +2810,19 @@
           "url": "https://en.wikipedia.org/wiki/Tsukiji_fish_market",
           "dicas": [
             4
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Tokyo",
+          "dicas": [
+            5,
+            7,
+            9,
+            10,
+            16,
+            17,
+            19,
+            20
           ]
         },
         {

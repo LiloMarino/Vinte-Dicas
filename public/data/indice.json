@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "total": 471,
+  "total": 474,
   "temas": [
     {
       "id": "anos",
@@ -58,13 +58,13 @@
       "id": "digital",
       "nome": "Digital",
       "arquivo": "temas/digital.json",
-      "total": 43,
+      "total": 46,
       "porCategoria": {
         "pessoa": 7,
         "coisa": 3,
         "lugar": 1,
         "ano": 0,
-        "digital": 32
+        "digital": 35
       }
     },
     {

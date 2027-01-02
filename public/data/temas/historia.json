@@ -724,7 +724,7 @@
         "Tinha 80 entradas, para encher e esvaziar depressa.",
         "A minha construção foi paga com os tesouros saqueados do Templo de Jerusalém.",
         "Debaixo da minha arena havia túneis, jaulas e elevadores.",
-        "Toda Sexta-feira Santa, o papa conduz uma Via Sacra até mim.",
+        "Em 1964, o papa Paulo VI retomou de vez o costume de fazer aqui a Via Sacra da Sexta-feira Santa.",
         "Os ingressos eram cacos de cerâmica numerados, que indicavam o setor e a fileira.",
         "Em 1643 fizeram um catálogo das plantas que cresciam em mim; desde então, contaram 684 espécies.",
         "Apareço nas moedas italianas de 5 centavos de euro.",
@@ -755,13 +755,18 @@
             10,
             11,
             12,
-            13,
             14,
             15,
             17,
             18,
             19,
             20
+          ]
+        },
+        {
+          "url": "https://aleteia.org/2024/03/26/how-the-vaticans-way-of-the-cross-got-to-the-colosseum/",
+          "dicas": [
+            13
           ]
         },
         {
@@ -782,7 +787,7 @@
         "Na pandemia, quando fechei, abriram uma exceção para um único turista japonês que tinha ficado preso.",
         "Fico a cerca de 2.400 metros de altitude.",
         "Fui eleita uma das Novas Sete Maravilhas do Mundo.",
-        "Recebo tanta gente que o governo limita o número de visitantes por dia.",
+        "Passei a receber tanta gente que o governo precisou limitar o número de visitantes por dia.",
         "Minhas melhores paredes são de pedra cortada e encaixada sem argamassa.",
         "Nos anos 1980, mudaram uma rocha da minha praça central para abrir um pouso de helicópteros.",
         "Provavelmente fui uma propriedade real do imperador Pachacuti.",
@@ -908,20 +913,20 @@
       "dicas": [
         "Depois da Independência, Dom Pedro I me deu o título de Imperial Cidade.",
         "O Aleijadinho projetou a entrada de uma das minhas igrejas mais celebradas.",
-        "Um trem turístico me liga à cidade vizinha de Mariana.",
+        "Em 2006, ganhei um trem turístico que me liga à vizinha Mariana.",
         "As repúblicas onde moram meus estudantes seguem uma tradição vinda de Coimbra, em Portugal.",
         "Já me chamei Vila Rica.",
         "Sou conhecida como um museu a céu aberto, cheia de casario colonial.",
         "Na igreja de São Francisco de Assis, o Mestre Ataíde pintou no teto da nave sua obra mais famosa.",
         "Os bandeirantes se guiavam por picos como o Itacolomi para chegar até mim.",
-        "Na minha antiga Casa de Câmara e Cadeia funciona hoje um museu.",
+        "Minha antiga Casa de Câmara e Cadeia virou um museu.",
         "Todo ano, divido com uma vizinha um festival de inverno.",
         "Fui o centro da grande corrida em busca de riquezas no Brasil do século 18.",
         "Fui capital de Minas Gerais até 1897.",
         "Uma das minhas antigas minas abertas a visitas leva o nome de Chico Rei.",
         "Em 1980, fui o primeiro lugar do Brasil a entrar na lista de Patrimônio Mundial.",
         "Por volta de 1730, já tinha cerca de 40 mil moradores e era uma das cidades mais populosas da América.",
-        "Tenho o teatro em funcionamento mais antigo da América Latina, a Casa da Ópera.",
+        "Em 1770, ganhei um teatro, a Casa da Ópera, apontado como o mais antigo do continente.",
         "Na década de 1920, os modernistas ajudaram a redescobrir o valor das minhas igrejas e casarões.",
         "Fico a cerca de 100 km de Belo Horizonte.",
         "Nasci da fusão de vários arraiais, elevada a vila em 1711.",
@@ -937,7 +942,6 @@
           "url": "https://pt.wikipedia.org/wiki/Ouro_Preto",
           "dicas": [
             1,
-            3,
             5,
             6,
             8,
@@ -945,7 +949,6 @@
             10,
             12,
             15,
-            16,
             17,
             18,
             19,
@@ -960,6 +963,12 @@
           ]
         },
         {
+          "url": "https://pt.wikipedia.org/wiki/Trem_da_Vale",
+          "dicas": [
+            3
+          ]
+        },
+        {
           "url": "https://en.wikipedia.org/wiki/Ouro_Preto",
           "dicas": [
             4,
@@ -971,6 +980,12 @@
           "dicas": [
             11,
             14
+          ]
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Teatro_Municipal_de_Ouro_Preto",
+          "dicas": [
+            16
           ]
         }
       ]

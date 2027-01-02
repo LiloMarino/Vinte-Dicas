@@ -8,7 +8,7 @@
       "resposta": "Albert Einstein",
       "dicas": [
         "Nasci em Ulm, no Império Alemão, em 1879.",
-        "Estive no Brasil em 1925 e elogiei, por escrito, o céu luminoso do país.",
+        "Para criticar a teoria quântica, eu dizia que Deus não joga dados.",
         "O patologista que fez minha autópsia guardou meu cérebro sem a permissão da família.",
         "Além da cidadania com que nasci, tive a suíça e a americana.",
         "Minha foto mostrando a língua virou um ícone.",
@@ -37,7 +37,6 @@
           "url": "https://pt.wikipedia.org/wiki/Albert_Einstein",
           "dicas": [
             1,
-            2,
             6,
             7,
             12,
@@ -51,6 +50,7 @@
         {
           "url": "https://en.wikipedia.org/wiki/Albert_Einstein",
           "dicas": [
+            2,
             3,
             4,
             8,
@@ -84,7 +84,7 @@
         "Antes de virar cientista, trabalhei como governanta para pagar as contas.",
         "Fui a primeira mulher a ganhar um Prêmio Nobel.",
         "Nasci polonesa e também me naturalizei francesa.",
-        "Sou a única pessoa a ganhar o Nobel em duas ciências diferentes.",
+        "Fui a primeira pessoa da história a ganhar o Nobel duas vezes.",
         "Meu marido morreu atropelado por uma carroça numa rua de Paris.",
         "Eu carregava tubos com material radioativo no bolso e admirava o brilho deles no escuro.",
         "Nasci em Varsóvia, na Polônia, em 1867.",
@@ -94,7 +94,7 @@
         "Fui a primeira mulher sepultada no Panteão de Paris por méritos próprios.",
         "Tentei doar minhas medalhas de ouro do Nobel para o esforço de guerra, mas o banco recusou.",
         "Na Primeira Guerra, montei veículos com raio X que ganharam um apelido em minha homenagem.",
-        "Fiz uma viagem para dar palestras que incluiu o Brasil.",
+        "Numa foto célebre de 1927, com Einstein e outros gênios da física, sou a única mulher.",
         "Uma antiga unidade de medida de radioatividade tem o meu sobrenome.",
         "Fui a primeira mulher a dar aula como professora na Universidade de Paris.",
         "Meu marido dividiu comigo meu primeiro Nobel.",
@@ -118,6 +118,7 @@
           "dicas": [
             2,
             4,
+            5,
             7,
             13,
             14
@@ -127,13 +128,11 @@
           "url": "https://pt.wikipedia.org/wiki/Marie_Curie",
           "dicas": [
             3,
-            5,
             8,
             9,
             10,
             11,
             12,
-            15,
             17,
             18,
             19,
@@ -144,6 +143,12 @@
           "url": "https://en.wikipedia.org/wiki/Pierre_Curie",
           "dicas": [
             6
+          ]
+        },
+        {
+          "url": "https://mymodernmet.com/the-solvay-conference-photo/",
+          "dicas": [
+            15
           ]
         },
         {
@@ -456,7 +461,7 @@
         "Sou alimentado pelas artérias coronárias.",
         "Um americano chamado David recebeu, no meu lugar, o de um porco geneticamente modificado.",
         "O aparelho que o médico usa para me ouvir foi inventado em 1816 por um francês.",
-        "No Brasil, o primeiro transplante de mim foi feito por Zerbini.",
+        "O polvo tem três de mim.",
         "Num adulto em repouso, bato de 60 a 100 vezes por minuto.",
         "Meu ritmo é comandado por um grupo de células chamado nó sinoatrial.",
         "Em 1967, na África do Sul, Louis Washkansky ganhou um novo exemplar de mim e viveu mais 18 dias.",
@@ -513,7 +518,7 @@
           ]
         },
         {
-          "url": "https://pt.wikipedia.org/wiki/Euryclides_de_Jesus_Zerbini",
+          "url": "https://en.wikipedia.org/wiki/Octopus",
           "dicas": [
             7
           ]
@@ -862,8 +867,8 @@
         "Foram centenas de tentativas até Edison achar o filamento de bambu que me fez vender bem.",
         "O russo Lodygin patenteou versões minhas com filamentos de metais raros, como o tungstênio.",
         "Minha embalagem costuma trazer a potência em watts.",
-        "Muitos países, o Brasil entre eles, proibiram a venda das minhas versões antigas.",
-        "Uma de nós, num quartel de bombeiros na Califórnia, está acesa desde 1901.",
+        "Três cientistas japoneses ganharam um Nobel em 2014 por criar a luz azul que permitiu minha versão branca de LED.",
+        "Em 2001, uma de nós, num quartel de bombeiros da Califórnia, ganhou festa por completar 100 anos de uso.",
         "Existe uma piada sobre quantas pessoas são necessárias para me trocar."
       ],
       "etiquetas": [
@@ -879,8 +884,7 @@
             5,
             7,
             12,
-            16,
-            18
+            16
           ]
         },
         {
@@ -932,6 +936,12 @@
           "url": "https://en.wikipedia.org/wiki/Phoebus_cartel",
           "dicas": [
             13
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Blue_LED",
+          "dicas": [
+            18
           ]
         },
         {
@@ -1152,7 +1162,7 @@
         "Sou o quinto maior satélite natural do Sistema Solar.",
         "Um astronauta improvisou um taco e bateu bolas de golfe em mim.",
         "A China foi a primeira a pousar uma nave no meu lado que não se vê da Terra.",
-        "Doze astronautas já estiveram aqui na minha superfície.",
+        "Até 1972, doze astronautas já tinham estado na minha superfície.",
         "As cinzas do geólogo Eugene Shoemaker foram mandadas para mim.",
         "Estou me afastando da Terra uns 3,8 centímetros por ano.",
         "Quando entro na sombra da Terra, ganho o apelido de \"de sangue\".",
@@ -1248,7 +1258,7 @@
         "Um programa de rádio de 1938 fingiu uma invasão vinda de mim.",
         "O robô Curiosity, da NASA, andou pelo meu solo.",
         "Tenho calotas de gelo nos dois polos.",
-        "A empresa de foguetes de Elon Musk tem entre seus planos levar gente para morar aqui.",
+        "Em 2016, Elon Musk e sua empresa de foguetes apresentaram um plano para levar gente para morar aqui.",
         "Sou um planeta rochoso, com paisagem parecida com os desertos da Terra.",
         "Tenho duas luas pequenas, batizadas com nomes que significam pânico e terror.",
         "Uma sonda instalada no meu solo registrou centenas de tremores."
@@ -1344,7 +1354,7 @@
         "Uma versão minha, franco-britânica, voava com o dobro da velocidade do som.",
         "Minha descarga do banheiro costuma funcionar a vácuo.",
         "Antes da decolagem, costumam ensinar aos meus passageiros como usar máscaras de oxigênio.",
-        "Nos Estados Unidos, meu banheiro tem de ter cinzeiro na porta, mesmo com o fumo proibido."
+        "Nos Estados Unidos, mesmo depois de proibirem o fumo a bordo, seguiram exigindo cinzeiro na porta do meu banheiro."
       ],
       "etiquetas": [
         "transporte",
